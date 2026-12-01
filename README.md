@@ -43,7 +43,29 @@ npm.cmd --prefix unsloth/studio/frontend run dev -- --host 127.0.0.1
 L'indirizzo è `http://localhost:5173`. L'opzione `--host 127.0.0.1` va mantenuta: senza, il
 server di sviluppo è raggiungibile anche dalla rete.
 
+## Runtime llama.cpp per i modelli GGUF
+
+Per caricare modelli GGUF serve il runtime llama.cpp (`llama-server`), che l'installer di
+Unsloth mette in `%USERPROFILE%\.unsloth\llama.cpp`. Su Windows, se i percorsi lunghi non
+sono abilitati (`LongPathsEnabled = 0`), l'installazione fallisce con
+`archive member escaped destination`, perché alcuni file estratti nella cartella temporanea
+superano i 260 caratteri.
+
+[scripts/install_llama_runtime.py](scripts/install_llama_runtime.py) esegue l'installer
+ufficiale, non modificato, con la cartella temporanea nella forma estesa di Windows, che non
+ha quel limite. Non servono diritti di amministratore. Lo stesso comando serve per installare
+e per aggiornare il runtime, dalla cartella del progetto:
+
+```powershell
+python scripts\install_llama_runtime.py
+```
+
+In alternativa si possono abilitare i percorsi lunghi di Windows, da un terminale aperto
+come amministratore; in quel caso funziona anche l'aggiornamento lanciato dall'applicazione.
+
 ## Stato
 
-In modalità sviluppo sono state verificate le schermate di primo accesso. Le pagine interne,
-la chat con i modelli, il training e la build di produzione non sono ancora stati verificati.
+In modalità sviluppo sono state verificate le schermate di primo accesso. Il runtime
+llama.cpp è stato verificato avviandolo direttamente con un modello GGUF, su GPU. Il
+caricamento dei modelli dall'applicazione, le pagine interne, il training e la build di
+produzione non sono ancora stati verificati.
