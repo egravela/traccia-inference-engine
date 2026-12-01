@@ -296,13 +296,13 @@
 	/* Shared by toasts; palettes may override it. */
 	--composer-shadow: 0 2px 8px -2px rgba(0, 0, 0, 0.16);
 
-	--background: #fefefd;
+	--background: #fbfbfd;
 	--foreground-base: #0f1114;
 	--card-base: oklch(1 0 0);
 	--card-foreground-base: oklch(0.1281 0 0);
 	--popover-base: oklch(1 0 0);
 	--popover-foreground-base: oklch(0.1281 0 0);
-	--primary: #17b88b;
+	--primary: #2f7ab8;
 	--primary-foreground: oklch(1 0 0);
 	--secondary-base: #f2f2f2;
 	--secondary-foreground-base: #262626;
@@ -328,7 +328,7 @@
 	   Focus/hover uses soft; selected uses the deeper one. */
 	--ring-soft: color-mix(in srgb, var(--foreground) 22%, var(--border));
 	--ring-select: color-mix(in srgb, var(--foreground) 48%, var(--border));
-	--chart-1: #17b88b;
+	--chart-1: #2f7ab8;
 	--chart-2: oklch(0.694 0.1395 136.6059);
 	--chart-3: oklch(0.7014 0.1193 197.5897);
 	--chart-4: oklch(0.6926 0.1112 346.5775);
@@ -337,7 +337,7 @@
 	   the separator now that the right-edge divider is gone. */
 	--sidebar-base: #ffffff;
 	--sidebar-foreground-base: oklch(0.1281 0 0);
-	--sidebar-primary: #17b88b;
+	--sidebar-primary: #2f7ab8;
 	--sidebar-primary-foreground: oklch(1 0 0);
 	--sidebar-accent-base: #ececec;
 	--sidebar-accent-foreground-base: #262626;
@@ -408,7 +408,7 @@
 	/* Status color for meaning-carrying marks (verified badges, token
 	   indicators). Pinned to the brand green in every palette and mode so
 	   the signal never changes with the theme. */
-	--verified: #17b88b;
+	--verified: #2f7ab8;
 
 	/* Base 16px, default 15px. The browser multiplies in --ui-interface-scale; desktop zooms
 	   the webview. */
@@ -490,7 +490,7 @@ html.client-mac {
 	--card-foreground-base: #fcfcfc;
 	--popover-base: #272727;
 	--popover-foreground-base: #fcfcfc;
-	--primary: #17b88b;
+	--primary: #2f7ab8;
 	--primary-foreground: oklch(1 0 0);
 	--secondary-base: #303030;
 	--secondary-foreground-base: #fcfcfc;
@@ -518,7 +518,7 @@ html.client-mac {
 	/* Matches --card, so every elevated surface reads as one plane. */
 	--sidebar-base: #272727;
 	--sidebar-foreground-base: #fcfcfc;
-	--sidebar-primary: #17b88b;
+	--sidebar-primary: #2f7ab8;
 	--sidebar-primary-foreground: oklch(1 0 0);
 	--sidebar-accent-base: #3a3a3a;
 	--sidebar-accent-foreground-base: #fcfcfc;

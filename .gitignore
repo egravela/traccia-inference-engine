@@ -1,0 +1,4 @@
+# Configurazioni locali della singola macchina
+.claude/
+
+__pycache__/

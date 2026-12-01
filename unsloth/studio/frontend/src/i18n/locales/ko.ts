@@ -73,7 +73,7 @@ export const ko = {
     materialLiquid3d: "Liquid Glass 3D",
     materialMacos: "macOS 시스템 유리",
     materialMacosNote: "macOS의 반투명 창 재질을 사용하므로 데스크톱이 비쳐 보입니다.",
-    materialNativeFailed: "이 버전의 Unsloth Desktop에서는 macOS 재질을 사용할 수 없습니다. 켜려면 앱을 업데이트하세요.",
+    materialNativeFailed: "이 버전의 Traccia Engine Desktop에서는 macOS 재질을 사용할 수 없습니다. 켜려면 앱을 업데이트하세요.",
     glassTheme: "유리 테마",
     materialStyle: "스타일",
     materialMenus: "유리 메뉴",
@@ -87,18 +87,18 @@ export const ko = {
   },
 
   linkMenu: {
-    openInBrowser: "Unsloth 브라우저에서 열기",
+    openInBrowser: "Traccia Engine 브라우저에서 열기",
     openExternal: "외부 브라우저에서 열기",
     copyLink: "링크 복사",
     saveLinkAs: "다른 이름으로 링크 저장…",
-    alwaysInBrowser: "링크를 항상 Unsloth 브라우저에서 열기",
+    alwaysInBrowser: "링크를 항상 Traccia Engine 브라우저에서 열기",
     linkCopied: "링크를 복사했습니다",
     copyFailed: "복사하지 못했습니다.",
     saveFailed: "파일을 저장하지 못했습니다.",
     openFile: "파일 열기",
     openDefaultApp: "기본 앱에서 열기",
     openWith: "다음으로 열기",
-    unslothBrowser: "Unsloth 브라우저",
+    unslothBrowser: "Traccia Engine 브라우저",
     newChat: "새 채팅",
     browserTab: "새 브라우저 탭",
     saveAs: "다른 이름으로 저장…",
@@ -292,7 +292,7 @@ export const ko = {
     openLinksSetting: "링크 열기 위치",
     openLinksSettingDescription: "채팅의 링크를 여는 위치입니다. 기본 브라우저 또는 대화 옆의 브라우저 탭 중에서 선택합니다. 로컬 주소 링크는 항상 기본 브라우저에서 열립니다.",
     linkDestinationDefault: "기본 브라우저",
-    linkDestinationPanel: "Unsloth 브라우저",
+    linkDestinationPanel: "Traccia Engine 브라우저",
     openFilesSetting: "파일을 브라우저에서 열기",
     openFilesSettingDescription: "PDF, Office 파일, HTML, 텍스트 등 첨부한 문서를 미리보기 창 대신 대화 옆의 브라우저 탭에서 엽니다.",
     searchEngineSetting: "검색 엔진",
@@ -529,7 +529,7 @@ export const ko = {
       pathCopied: "경로를 복사했습니다",
       openFailed: "{name}을(를) 열 수 없습니다.",
       wrap: "줄 바꿈",
-      reactNeedsNode: "React 미리 보기에는 Node.js 20.19 이상이 필요합니다. 없으면 설치한 다음 Unsloth 설정을 다시 실행하세요.",
+      reactNeedsNode: "React 미리 보기에는 Node.js 20.19 이상이 필요합니다. 없으면 설치한 다음 Traccia Engine 설정을 다시 실행하세요.",
       reactFailed: "이 미리 보기를 준비하지 못했습니다. 다시 실행해 재시도하세요.",
     },
     pages: {
@@ -609,7 +609,7 @@ export const ko = {
       botCheckTitle: "이 사이트는 실제 브라우저인지 확인합니다",
       botCheckDescription: "{host}에서 방문자에게 사람임을 증명하도록 요청하지만, 앱 내 보기에서는 여기서 할 수 없습니다. 브라우저에서 여세요.",
       botCheckDescriptionWeb: "{host}에서 방문자에게 사람임을 증명하도록 요청하지만, 앱 내 보기에서는 여기서 할 수 없습니다. 브라우저에서 열거나, 이 사이트를 열 수 있는 {app}에서 여세요.",
-      desktopApp: "Unsloth Desktop",
+      desktopApp: "Traccia Engine",
       resubmit: "이 페이지는 양식 제출 결과입니다. 다시 불러오면 양식이 다시 전송되어 같은 작업이 반복될 수 있습니다.",
       upload: "이 보기에서는 파일 업로드가 작동하지 않습니다. 보내려면 시스템 브라우저에서 페이지를 여세요.",
       scriptNavigation: "이 페이지가 스크립트로 다른 주소로 이동하려 했지만 이 보기에서는 따라갈 수 없습니다. 시스템 브라우저에서 여세요.",
@@ -624,7 +624,7 @@ export const ko = {
       notMarked: "{name}이(가) 저장되었지만 인터넷에서 다운로드한 파일로 표시하지 못해 열기 전에 시스템이 경고하지 않습니다.",
       blocked: "이 주소는 브라우저 패널에서 열 수 없습니다. 공개 웹사이트만 열 수 있습니다.",
       blockedLocal: "이 로컬 주소는 여기에서 열 수 없습니다. 열려면 주소 표시줄에 입력하세요.",
-      studioAddress: "Unsloth 자체의 주소이므로 브라우저 패널에서 열 수 없습니다.",
+      studioAddress: "Traccia Engine 자체의 주소이므로 브라우저 패널에서 열 수 없습니다.",
       clearDataSettingDescription: "방문 기록, 다운로드 기록, 캐시된 페이지, 사이트 쿠키와 데이터를 삭제합니다. 사이트에서 로그아웃됩니다.",
       clearDataDescription: "방문 기록, 다운로드 기록, 캐시된 페이지, 사이트 쿠키와 데이터를 삭제하며 사이트에서 로그아웃됩니다. 다운로드한 파일은 컴퓨터에 남아 있습니다.",
       clearDataFailed: "사이트 데이터를 삭제하지 못했습니다. 다시 시도하세요.",
@@ -651,7 +651,7 @@ export const ko = {
       anyApp: "컴퓨터 사용",
       anyAppDescription: "모델이 화면을 보고 <b>마우스와 키보드</b>를 제어하도록 허용합니다. 채팅은 시작하기 전, 새 앱을 쓰기 전, 위험할 수 있는 작업 전에 확인을 요청합니다. 스크린샷은 대화 중인 모델로 전송됩니다.",
       browser: "브라우저",
-      desktopOnlyDescription: "컴퓨터 사용은 Unsloth 데스크톱 앱에서 작동합니다. 켜려면 앱에서 이 설정을 여세요.",
+      desktopOnlyDescription: "컴퓨터 사용은 Traccia Engine 데스크톱 앱에서 작동합니다. 켜려면 앱에서 이 설정을 여세요.",
       browserDescription: "모델이 Unsloth의 브라우저 패널에서 페이지를 열어 읽고, 대신 클릭하고 입력하도록 허용합니다.",
       screen: "화면 보기",
       screenDescription: "macOS의 '화면 및 시스템 오디오 녹음'에서 권한을 요청합니다.",
@@ -715,7 +715,7 @@ export const ko = {
     seedHelp: "엔진의 난수 시드를 설정합니다. 동시에 진행되는 채팅 때문에 샘플링된 답변이 달라질 수 있습니다.",
     default: "기본값",
     installRequired: "설치 필요",
-    ownerRequired: "Unsloth 소유자에게 이 엔진 설치를 요청하세요.",
+    ownerRequired: "Traccia Engine 소유자에게 이 엔진 설치를 요청하세요.",
     cancelInstall: "설치 취소",
     installed: "{version} 설치됨",
     repair: "복구",
@@ -984,7 +984,7 @@ export const ko = {
       troubleshooting: "문제 해결",
       systemStatus: "시스템 상태",
       sendFeedback: "피드백 보내기",
-      about: "Unsloth 정보",
+      about: "Traccia Engine 정보",
     },
     find: {
       label: "페이지에서 찾기",
@@ -1004,7 +1004,7 @@ export const ko = {
     },
     beta: "BETA",
     brand: "unsloth",
-    product: "Unsloth",
+    product: "Traccia Engine",
     accountMenu: "{name} 계정 메뉴",
     updateAvailable: "업데이트 사용 가능",
     resize: {
@@ -1013,7 +1013,7 @@ export const ko = {
       drag: "드래그하여 크기 조절",
     },
     aria: {
-      home: "Unsloth 홈",
+      home: "Traccia Engine 홈",
       closeSidebar: "사이드바 닫기",
       openSidebar: "사이드바 열기",
       resizeSidebar: "사이드바 크기 조절 또는 접기",
@@ -1250,7 +1250,7 @@ export const ko = {
       signInNameDescription: "이 설치에 계정이 둘 이상일 때 로그인할 때 입력하는 이름입니다. unsloth도 항상 사용할 수 있습니다. 비워 두면 unsloth만 사용합니다.",
       signInNameSave: "이름 저장",
       title: "계정",
-      description: "개별 Unsloth 계정을 만듭니다. 새 사용자는 일회용 설정 코드로 로그인한 뒤 비밀번호를 정합니다.",
+      description: "개별 Traccia Engine 계정을 만듭니다. 새 사용자는 일회용 설정 코드로 로그인한 뒤 비밀번호를 정합니다.",
       username: "사용자 이름",
       create: "계정 만들기",
       createDescription: "설정 코드를 전달하면 본인이 비밀번호를 정할 수 있습니다.",
@@ -1299,7 +1299,7 @@ export const ko = {
     title: "설정",
     dialog: {
       title: "설정",
-      description: "Unsloth 환경설정을 관리합니다.",
+      description: "Traccia Engine 환경설정을 관리합니다.",
       closeAriaLabel: "설정 닫기",
       searchPlaceholder: "설정 검색…",
       searchNoResults: "설정을 찾을 수 없습니다.",
@@ -1363,7 +1363,7 @@ export const ko = {
       storageOpen: "열기",
       storageError: "라이브러리 저장 공간을 읽지 못했습니다.",
       locationsSection: "디스크의 파일",
-      locationsDescription: "Unsloth가 각 종류의 파일을 저장하는 위치입니다. 라이브러리 폴더는 Unsloth 안의 라벨이며 디스크의 폴더가 아닙니다. 파인튜닝 모델과 내보내기는 학습과 채팅이 경로로 참조하므로 그대로 유지됩니다.",
+      locationsDescription: "Unsloth가 각 종류의 파일을 저장하는 위치입니다. 라이브러리 폴더는 Traccia Engine 안의 라벨이며 디스크의 폴더가 아닙니다. 파인튜닝 모델과 내보내기는 학습과 채팅이 경로로 참조하므로 그대로 유지됩니다.",
       locationUploads: "라이브러리 업로드",
       locationExports: "내보내기",
       revealFailed: "파일 관리자를 열 수 없습니다",
@@ -1697,7 +1697,7 @@ export const ko = {
       loadError: "샌드박스 상태를 불러오지 못했습니다",
       saveError: "샌드박스 설정을 저장하지 못했습니다",
       prepareError: "이 PC를 준비하지 못했습니다",
-      unsupported: "이 Unsloth 서버는 아직 샌드박스 상태를 보고하지 않습니다. 여기서 관리하려면 Unsloth를 업데이트하세요.",
+      unsupported: "이 Traccia Engine 서버는 아직 샌드박스 상태를 보고하지 않습니다. 여기서 관리하려면 Unsloth를 업데이트하세요.",
       windowsSection: "Windows 샌드박스 (미리 보기)",
       windowsDescription: "Microsoft의 MXC 샌드박스입니다. Windows에 기본 제공되는 컨테이너를 사용하며, 이 컨테이너가 없는 Windows 버전에서는 대체 샌드박스를 사용합니다.",
       builtinLabel: "기본 제공 컨테이너",
@@ -1709,7 +1709,7 @@ export const ko = {
       disclosure: "대체 샌드박스에는 한 번만 하는 관리자 단계인 이 PC 준비가 필요하며, 다시 시작할 때마다 반복해야 합니다. 도구가 실행되는 동안 Unsloth는 필요한 폴더에 대한 임시 액세스 권한을 부여합니다. MXC는 아직 미리 보기이며 보안 경계가 아닙니다.",
       lockedDacl: "UNSLOTH_MXC_ALLOW_DACL_FALLBACK으로 설정됨",
       grantsLabel: "더 빠른 도구 시작",
-      grantsDescription: "호출 사이에 Unsloth 자체 런타임 폴더에 대한 읽기 전용 액세스를 유지합니다. 끄면 각 호출이 몇 초 더 느리게 시작됩니다.",
+      grantsDescription: "호출 사이에 Traccia Engine 자체 런타임 폴더에 대한 읽기 전용 액세스를 유지합니다. 끄면 각 호출이 몇 초 더 느리게 시작됩니다.",
       lockedGrants: "UNSLOTH_MXC_PERSISTENT_READ_GRANTS로 설정됨",
       memoryLabel: "메모리 한도",
       memoryDescription: "샌드박스에서 Python 또는 Terminal 호출 한 번이 예약할 수 있는 최대 메모리입니다. 다음 호출부터 적용됩니다. 기본값은 {defaultSize} GB입니다.",
@@ -1756,11 +1756,11 @@ export const ko = {
       levelHigh: "높음",
       levelLow: "낮음",
       levelHighShort: "Python과 터미널을 OS 샌드박스에서도 실행",
-      editorMcpWarning: "{name} MCP는 샌드박스 수준이 높음이어도 Unsloth 샌드박스 외부에서 앱의 권한으로 코드를 실행합니다. 이 코드는 프로젝트 외부의 파일에 접근할 수 있습니다.",
+      editorMcpWarning: "{name} MCP는 샌드박스 수준이 높음이어도 Traccia Engine 샌드박스 외부에서 앱의 권한으로 코드를 실행합니다. 이 코드는 프로젝트 외부의 파일에 접근할 수 있습니다.",
       levelLowShort: "소프트웨어 샌드박스만 사용. 위험한 코드는 먼저 확인",
       levelFullAccessNote: "전체 액세스는 샌드박스를 끕니다. 다른 수준을 선택하면 이 설정이 다시 적용됩니다.",
       learnMore: "자세히 알아보기",
-      managedNote: "OS 샌드박스는 이 Unsloth 서버의 소유자가 설정합니다.",
+      managedNote: "OS 샌드박스는 이 Traccia Engine 서버의 소유자가 설정합니다.",
       trustedFoldersTitle: "신뢰할 수 있는 폴더",
       trustedFoldersLabel: "묻지 않고 실행",
       trustedFoldersDescription: "Python과 터미널은 내 채팅에서만 이 폴더의 파일을 승인 없이 읽고 실행할 수 있습니다. 폴더에 쓰는 작업은 계속 확인을 요청합니다. 한 줄에 폴더 하나씩 입력하세요.",
@@ -1772,7 +1772,7 @@ export const ko = {
       trustedFoldersInvalidPathError: "경로에 줄바꿈이나 앞뒤 공백이 포함된 폴더는 추가할 수 없습니다.",
     },
     debugging: {
-      description: "앱을 벗어나지 않고 Unsloth 로그를 확인하세요.",
+      description: "앱을 벗어나지 않고 Traccia Engine 로그를 확인하세요.",
       logSection: "로그 파일",
       source: "로그 파일",
       sourceHint: "모델 실행기는 별도의 로그를 기록하므로, 모델 로드나 생성 실패 원인은 서버 로그보다 해당 로그에서 확인되는 경우가 많습니다.",
@@ -1814,8 +1814,8 @@ export const ko = {
       openLogsFolder: "로그 폴더 열기",
       openLogsFolderFailed: "로그 폴더를 열 수 없습니다.",
       exportFailed: "로그를 다운로드할 수 없습니다.",
-      exportTooOld: "실행 중인 Unsloth 백엔드가 너무 오래되어 로그를 내보낼 수 없습니다. 해당 백엔드를 업데이트한 뒤 다시 시작하세요.",
-      exportForbidden: "모든 로그를 다운로드하려면 로그인된 Unsloth 세션이 필요합니다. API 키만으로는 할 수 없습니다.",
+      exportTooOld: "실행 중인 Traccia Engine 백엔드가 너무 오래되어 로그를 내보낼 수 없습니다. 해당 백엔드를 업데이트한 뒤 다시 시작하세요.",
+      exportForbidden: "모든 로그를 다운로드하려면 로그인된 Traccia Engine 세션이 필요합니다. API 키만으로는 할 수 없습니다.",
       keywords: "디버그 디버깅 로그 오류 에러 충돌 스택 추적 진단 문제 해결 debug log logs error",
     },
     voice: {
@@ -1824,15 +1824,15 @@ export const ko = {
       dictation: {
         audioUploadTitle: "녹음으로 받아쓰기",
         audioUploadDescription:
-          "Unsloth에서 직접 녹음하려면 브라우저에 보안 연결(HTTPS)이 필요합니다. 이 HTTP 연결에서는 휴대폰 녹음기를 사용하거나 저장된 녹음을 선택하세요. Unsloth 서버가 오디오를 텍스트로 변환하여 메시지에 추가합니다.",
+          "Unsloth에서 직접 녹음하려면 브라우저에 보안 연결(HTTPS)이 필요합니다. 이 HTTP 연결에서는 휴대폰 녹음기를 사용하거나 저장된 녹음을 선택하세요. Traccia Engine 서버가 오디오를 텍스트로 변환하여 메시지에 추가합니다.",
         audioUploadChooseFile: "녹음 선택",
         audioUploadRecord: "오디오 녹음",
         audioUploadIphoneHint:
           "iPhone에서는 Voice Memos 또는 다른 녹음 앱에서 녹음을 저장한 다음 여기에서 선택하세요.",
         audioUploadServerModelNote:
-          "일반 받아쓰기가 다른 엔진을 사용하더라도 이 녹음에는 Unsloth 서버에서 위에 표시된 로컬 모델이 사용됩니다.",
+          "일반 받아쓰기가 다른 엔진을 사용하더라도 이 녹음에는 Traccia Engine 서버에서 위에 표시된 로컬 모델이 사용됩니다.",
         audioUploadAutomatic: "자동",
-        audioUploadModelReady: "이 Unsloth 서버에서 준비됨",
+        audioUploadModelReady: "이 Traccia Engine 서버에서 준비됨",
         audioUploadRetryTitle: "{file}을(를) 전사하지 못했습니다",
         audioUploadRetry: "전사 다시 시도",
         audioUploadChooseModel:
@@ -1936,7 +1936,7 @@ export const ko = {
           "장치 이름을 표시하려면 마이크 접근을 허용하세요",
         allowMicrophone: "마이크 허용",
         micAccessBlocked:
-          "마이크 접근이 차단되었습니다. 이 Unsloth 페이지에 마이크 접근을 허용한 뒤 다시 시도하세요.",
+          "마이크 접근이 차단되었습니다. 이 Traccia Engine 페이지에 마이크 접근을 허용한 뒤 다시 시도하세요.",
         micAccessBlockedDesktop:
           "마이크 접근이 차단되었습니다. 다시 시도하여 허용을 선택하거나 시스템 개인 정보 보호 설정에서 마이크를 켜세요.",
         micAccessUnsupported:
@@ -2010,7 +2010,7 @@ export const ko = {
         engineSystemDescription: "기기 내장 음성",
         engineStudioDescription: "오디오 › 텍스트 음성 변환에서 로드한 모델로 읽어 줍니다",
         engineSystem: "시스템 음성",
-        engineStudio: "Unsloth 모델",
+        engineStudio: "Traccia Engine 모델",
         engineCustom: "사용자 지정 엔드포인트",
         engineCustomDescription:
           "연결에 저장된 OpenAI 호환 TTS 서버 (예: Kokoro)",
@@ -2058,7 +2058,7 @@ export const ko = {
       checkingToken: "토큰 확인 중...",
       tokenValidated: "토큰이 확인되었습니다",
       password: "비밀번호",
-      passwordDescription: "이 Unsloth 계정의 비밀번호를 변경합니다.",
+      passwordDescription: "이 Traccia Engine 계정의 비밀번호를 변경합니다.",
       passwordDialog: {
         trigger: "비밀번호 변경",
         title: "비밀번호 변경",
@@ -2067,7 +2067,7 @@ export const ko = {
         setTrigger: "원격 비밀번호 설정",
         setTitle: "원격 비밀번호 설정",
         setDescription:
-          "원격 브라우저가 unsloth 계정으로 로그인할 때 사용할 비밀번호를 선택하세요(최소 {minLength}자). Unsloth 데스크톱 앱은 계속 자동으로 로그인합니다.",
+          "원격 브라우저가 unsloth 계정으로 로그인할 때 사용할 비밀번호를 선택하세요(최소 {minLength}자). Traccia Engine 데스크톱 앱은 계속 자동으로 로그인합니다.",
         setSubmit: "비밀번호 설정",
         setting: "설정 중...",
         setDone: "비밀번호가 설정되었습니다.",
@@ -2247,7 +2247,7 @@ export const ko = {
       },
       startup: {
         sectionTitle: "시작",
-        launchAtLogin: "로그인 시 Unsloth 실행",
+        launchAtLogin: "로그인 시 Traccia Engine 실행",
         launchAtLoginDescription:
           "로그인하면 Unsloth를 백그라운드에서 시작합니다. 열기 전까지 메뉴 막대 또는 시스템 트레이에 남아 있습니다.",
 
@@ -2258,7 +2258,7 @@ export const ko = {
 
         menuBarIcon: "메뉴 막대에 표시",
         menuBarIconDescription:
-          "macOS 메뉴 막대에 Unsloth 아이콘을 표시합니다. 숨기면 로그인 시 시작된 경우를 포함해 Unsloth는 Dock에 남아 있습니다.",
+          "macOS 메뉴 막대에 Traccia Engine 아이콘을 표시합니다. 숨기면 로그인 시 시작된 경우를 포함해 Unsloth는 Dock에 남아 있습니다.",
         menuBarIconSaveError: "메뉴 막대 아이콘 설정을 업데이트하지 못했습니다.",
         loadError: "로그인 시 실행 설정을 불러오지 못했습니다.",
         saveError: "로그인 시 실행 설정을 업데이트하지 못했습니다.",
@@ -2275,7 +2275,7 @@ export const ko = {
       hub: {
         source: "모델 소스",
         sourceDescription: "모델 허브가 검색하고 다운로드하는 곳입니다. 네트워크에서 Hugging Face가 차단되었거나 느리면 ModelScope를 선택하세요.",
-        sourceFallback: "ModelScope를 시작할 수 없어 Hugging Face를 사용하고 있습니다. Unsloth 로그를 확인하세요.",
+        sourceFallback: "ModelScope를 시작할 수 없어 Hugging Face를 사용하고 있습니다. Traccia Engine 로그를 확인하세요.",
         autoSourceTitle: "모델 소스를 ModelScope로 전환했습니다",
         autoSourceDescription: "현재 지역에서는 Hugging Face가 느리거나 차단되는 경우가 많아 Unsloth가 이제 ModelScope에서 모델을 다운로드합니다.",
         autoSourceAction: "모델 소스 설정 열기",
@@ -2516,7 +2516,7 @@ export const ko = {
         exportCsv: "CSV 내보내기",
         exportError: "토큰 사용량을 내보낼 수 없습니다",
         privacyNote:
-          "통계는 Unsloth 설치에 저장된 로컬 채팅, API 사용 및 학습 기록을 바탕으로 계산됩니다. 통계를 위해 API 프롬프트, 응답 또는 키를 저장하지 않습니다. Unsloth나 제3자에게 아무것도 전송하지 않습니다.",
+          "통계는 Traccia Engine 설치에 저장된 로컬 채팅, API 사용 및 학습 기록을 바탕으로 계산됩니다. 통계를 위해 API 프롬프트, 응답 또는 키를 저장하지 않습니다. Unsloth나 제3자에게 아무것도 전송하지 않습니다.",
         emptyChats:
           "아직 채팅 또는 API 사용 기록이 없습니다. 대화를 시작하거나 인증된 로컬 API 요청을 보내세요.",
         lifetimeTokens: "누적 토큰",
@@ -2548,7 +2548,7 @@ export const ko = {
         tokensIn: "보낸 토큰",
         tokensOut: "생성된 토큰",
         totalTokens: "전체 토큰",
-        studioChatTokens: "Unsloth Chat 토큰",
+        studioChatTokens: "Traccia Engine Chat 토큰",
         apiTokens: "API 토큰",
         cachedTokens: "캐시된 토큰",
         cachedValue: "{tokens}(입력의 {percent}%)",
@@ -2607,7 +2607,7 @@ export const ko = {
         undone: "이전 외관으로 복원했습니다",
         undoneWithoutBackground: "이전 모양으로 되돌렸지만 배경 이미지는 되돌리지 못했습니다.",
         fileTooLarge: "이 파일은 테마로 쓰기에는 너무 큽니다.",
-        fileInvalid: "이 파일은 올바른 Unsloth 테마가 아닙니다.",
+        fileInvalid: "이 파일은 올바른 Traccia Engine 테마가 아닙니다.",
         change: {
           palette: "색상 테마",
           colors: "색상 및 대비",
@@ -2658,7 +2658,7 @@ export const ko = {
       },
       palette: {
         label: "테마",
-        description: "라이트 모드와 다크 모드에서 Unsloth 전반에 쓰이는 색상입니다.",
+        description: "라이트 모드와 다크 모드에서 Traccia Engine 전반에 쓰이는 색상입니다.",
         standard: "표준",
         moreThemes: "더 많은 테마",
       },
@@ -2751,7 +2751,7 @@ export const ko = {
         },
         uiFontSize: {
           label: "UI 글꼴 크기",
-          description: "Unsloth UI에 쓰이는 기본 크기를 조정합니다.",
+          description: "Traccia Engine UI에 쓰이는 기본 크기를 조정합니다.",
         },
         codeFontSize: {
           label: "코드 글꼴 크기",
@@ -2815,11 +2815,11 @@ export const ko = {
     },
     resources: {
       title: "시스템 및 엔진",
-      description: "이 Unsloth 서버의 하드웨어와 저장소를 모니터링합니다.",
+      description: "이 Traccia Engine 서버의 하드웨어와 저장소를 모니터링합니다.",
       liveUpdates: "실시간 업데이트",
       floatingWindow: "플로팅 창",
       showFloatingWindow: "플로팅 창 표시",
-      showFloatingWindowDescription: "Unsloth 위에 CPU, RAM, GPU 사용량을 계속 표시합니다.",
+      showFloatingWindowDescription: "Traccia Engine 위에 CPU, RAM, GPU 사용량을 계속 표시합니다.",
       liveMonitor: {
         title: "실시간 모니터",
         apiTitle: "API 모니터",
@@ -2855,15 +2855,15 @@ export const ko = {
         refreshRate: "새로 고침 빈도",
         refreshRateDescription: "플로팅 모니터가 열려 있는 동안 메모리와 GPU 사용량을 읽는 빈도입니다.",
         refreshEvery: "{seconds}초마다",
-        unsloth: "Unsloth",
+        unsloth: "Traccia Engine",
         otherApps: "다른 앱",
         otherInUse: "기타 사용",
         freeLabel: "여유",
-        unslothApp: "Unsloth 앱",
-        unslothShare: "Unsloth 사용량 표시",
-        unslothShareDescription: "메모리를 Unsloth, 다른 앱, 여유 공간으로 나눠 보여줍니다.",
+        unslothApp: "Traccia Engine 앱",
+        unslothShare: "Traccia Engine 사용량 표시",
+        unslothShareDescription: "메모리를 Traccia Engine, 다른 앱, 여유 공간으로 나눠 보여줍니다.",
         modelBreakdown: "모델별로 나누기",
-        modelBreakdownDescription: "메모리 막대의 Unsloth 부분을 로드된 각 모델과 나머지 앱으로 나눠 보여줍니다.",
+        modelBreakdownDescription: "메모리 막대의 Traccia Engine 부분을 로드된 각 모델과 나머지 앱으로 나눠 보여줍니다.",
       },
       gpu: {
         title: "GPU 장치",
@@ -3067,7 +3067,7 @@ export const ko = {
             numba: "Numba 컴파일 캐시",
             matplotlib: "Matplotlib 폰트 캐시",
             vllm: "vLLM 캐시",
-            unslothCompiled: "Unsloth 컴파일된 모듈",
+            unslothCompiled: "Traccia Engine 컴파일된 모듈",
             hfXet: "Hugging Face 전송 캐시",
             hfAssets: "Hugging Face 에셋 캐시",
             hfDatasets: "Hugging Face 데이터셋 캐시",
@@ -3151,7 +3151,7 @@ export const ko = {
       subagent: {
         title: "로컬 모델을 서브에이전트로 사용",
         description:
-          "{agent}는 현재 모델을 유지한 채, 선택한 작업만 이 로컬 Unsloth 모델에 위임합니다.",
+          "{agent}는 현재 모델을 유지한 채, 선택한 작업만 이 로컬 Traccia Engine 모델에 위임합니다.",
         setupCommand: "설정 명령",
         copySetupCommand: "서브에이전트 설정 명령 복사",
         usagePrompt: "그런 다음 {agent}에서 다음과 같이 입력하세요:",
@@ -3181,7 +3181,7 @@ export const ko = {
       options: {
         title: "주요 옵션",
         description:
-          "Unsloth 플래그가 먼저 처리되고, 인식되지 않은 값은 그대로 에이전트에 전달됩니다.",
+          "Traccia Engine 플래그가 먼저 처리되고, 인식되지 않은 값은 그대로 에이전트에 전달됩니다.",
         model:
           "모델을 선택합니다. --model이 없으면 unsloth start는 Unsloth에 현재 로드된 모델을 사용하며, 로드된 모델이 없으면 오류가 납니다.",
         contextLength:
@@ -3196,7 +3196,7 @@ export const ko = {
         asSubagent:
           "상위 에이전트는 현재 모델을 유지하고 Unsloth를 로컬 서브에이전트로 등록합니다(Claude Code, Codex, OpenCode, Pi).",
         apiKey:
-          "Unsloth API 키를 지정합니다(또는 UNSLOTH_API_KEY 환경 변수를 설정합니다).",
+          "Traccia Engine API 키를 지정합니다(또는 UNSLOTH_API_KEY 환경 변수를 설정합니다).",
         reasoning:
           "채팅에서 추론 사용 여부: on, off, auto. auto는 모델의 채팅 템플릿을 따르며 보통 on입니다.",
         reasoningEffort:
@@ -3211,7 +3211,7 @@ export const ko = {
       passthrough: {
         title: "에이전트에 인자 전달",
         description:
-          "Unsloth 플래그 뒤의 인자는 에이전트 자체로 전달되므로 resume 같은 기본 명령도 그대로 동작합니다:",
+          "Traccia Engine 플래그 뒤의 인자는 에이전트 자체로 전달되므로 resume 같은 기본 명령도 그대로 동작합니다:",
       },
       dryRun: {
         title: "실행하지 않고 미리 보기",
@@ -3697,20 +3697,20 @@ export const ko = {
         "로컬 네트워크나 임시 공개 URL을 통해 다른 기기에서 이 Unsloth에 접속합니다.",
     },
     mcp: {
-      title: "Unsloth MCP",
-      keyHint: "에이전트는 Unsloth API 키로 로그인합니다.",
+      title: "Traccia Engine MCP",
+      keyHint: "에이전트는 Traccia Engine API 키로 로그인합니다.",
       createKey: "API 키 만들기",
       tools: {
         title: "도구",
         count: "{total}개 중 {on}개 켜짐",
         choose: "도구 선택",
-        dialogTitle: "Unsloth MCP 도구",
+        dialogTitle: "Traccia Engine MCP 도구",
         allTools: "모든 도구",
         selectAll: "모두 선택",
         selectNone: "선택 안 함",
         description:
           "켜 둔 도구는 모두 에이전트가 시작 전에 읽는 내용에 더해지므로, 필요 없는 도구는 끄세요. 꺼진 도구는 에이전트에게 보이지 않으며 호출도 거부됩니다. 이미 연결된 에이전트는 다시 연결할 때 변경 사항을 봅니다.",
-        saveError: "Unsloth MCP 도구 설정을 저장하지 못했습니다.",
+        saveError: "Traccia Engine MCP 도구 설정을 저장하지 못했습니다.",
         groups: {
           models: "모델",
           generate: "생성",
@@ -3802,7 +3802,7 @@ export const ko = {
       expiresInDaysHint: "{n}일 후 만료",
       accessFull: "전체 액세스",
       accessInference: "추론 전용",
-      accessFullHint: "모델 로드, 다운로드, 삭제를 포함해 Unsloth API 전체를 사용할 수 있습니다",
+      accessFullHint: "모델 로드, 다운로드, 삭제를 포함해 Traccia Engine API 전체를 사용할 수 있습니다",
       accessInferenceHint: "로드된 모델과 채팅하고 목록을 볼 수 있지만, 모델을 로드, 언로드, 다운로드하거나 설정을 변경할 수 없습니다",
       accessInferenceBadge: "추론",
       accessError: "이 키의 액세스를 변경할 수 없습니다",
@@ -3955,12 +3955,12 @@ export const ko = {
         title: "에이전트 액세스 (MCP)",
         description: "Claude Code, Codex 같은 코딩 에이전트가 MCP로 Unsloth를 사용하게 합니다.",
         enable: "에이전트 연결 허용",
-        enableDescription: "Unsloth API 키가 있는 요청에 /mcp/를 제공합니다.",
+        enableDescription: "Traccia Engine API 키가 있는 요청에 /mcp/를 제공합니다.",
         lockedByEnv: "{name}(으)로 설정됨.",
         loadError: "에이전트 액세스 설정을 불러오지 못했습니다.",
         saveError: "에이전트 액세스 설정을 저장하지 못했습니다.",
         agent: "에이전트",
-        exportKeyHint: "에이전트를 시작하기 전에 {name}에 Unsloth API 키를 설정하세요.",
+        exportKeyHint: "에이전트를 시작하기 전에 {name}에 Traccia Engine API 키를 설정하세요.",
         configFileHint: "이 내용을 {path}에 추가하세요.",
         keywords: "mcp model context protocol agents claude codex tools 에이전트 도구 모델 컨텍스트 프로토콜",
       },
@@ -3970,7 +3970,7 @@ export const ko = {
     about: {
       title: "정보",
       description: "문서, 릴리스 노트, 피드백 및 빌드 정보입니다.",
-      studioVersion: "Unsloth 버전",
+      studioVersion: "Traccia Engine 버전",
       packageVersion: "패키지 버전",
       desktopAppVersion: "데스크톱 앱 버전",
       desktopAppVersionUnavailable: "확인할 수 없음",
@@ -3990,7 +3990,7 @@ export const ko = {
         updatesAvailable: "업데이트 있음",
         checking: "업데이트 확인 중...",
         checkFailed: "업데이트를 확인할 수 없습니다. 나중에 다시 시도하세요.",
-        unsupported: "이 설치의 엔진은 Unsloth 외부에서 관리됩니다.",
+        unsupported: "이 설치의 엔진은 Traccia Engine 외부에서 관리됩니다.",
         checkForUpdates: "업데이트 확인",
         update: "업데이트",
         updating: "업데이트 중...",
@@ -4012,26 +4012,26 @@ export const ko = {
       reportIssue: "문제 보고",
       license: {
         sectionTitle: "라이선스",
-        studioLabel: "Unsloth",
+        studioLabel: "Traccia Engine",
         studioLicense: "AGPL-3.0",
         studioDescription: "GNU AGPL v3.0에 따라 공개된 오픈 소스입니다.",
-        libraryLabel: "Unsloth Core",
+        libraryLabel: "Traccia Engine Core",
         libraryLicense: "Apache-2.0",
         libraryDescription: "Apache 2.0 라이선스에 따라 배포됩니다.",
       },
       dangerZone: "위험 구역",
-      shutDownStudio: "Unsloth 종료",
+      shutDownStudio: "Traccia Engine 종료",
       shutDownStudioDescription:
-        "Unsloth 서버를 중지하고 세션을 종료합니다.",
+        "Traccia Engine 서버를 중지하고 세션을 종료합니다.",
       shutDown: "종료",
       update: {
-        title: "Unsloth 업데이트",
+        title: "Traccia Engine 업데이트",
         commandText: "{label} 텍스트",
         copied: "복사됨",
         copyCommand: "명령 복사",
         commandCopied: "{label} 복사됨",
         copyNamedCommand: "{label} 복사",
-        checkingInstall: "Unsloth 설치 방식을 확인하는 중...",
+        checkingInstall: "Traccia Engine 설치 방식을 확인하는 중...",
         installIntro: "Unsloth를 설치하거나 업데이트하려면:",
         localUpdateHeading: "로컬 업데이트",
         installCommandUnix: "macOS/Linux 설치 명령",
@@ -4056,7 +4056,7 @@ export const ko = {
         desktopAvailableDescription:
           "지금 업데이트하면 완료 후 데스크톱 앱이 다시 시작됩니다.",
         desktopExternalServer:
-          "이 앱이 시작하지 않은 포트 {port}의 Unsloth 서버(예: 터미널의 `unsloth studio`)에 연결되어 있습니다. 서버를 시작한 곳에서 중지한 다음 앱을 종료하고 다시 열어 업데이트하세요.",
+          "이 앱이 시작하지 않은 포트 {port}의 Traccia Engine 서버(예: 터미널의 `unsloth studio`)에 연결되어 있습니다. 서버를 시작한 곳에서 중지한 다음 앱을 종료하고 다시 열어 업데이트하세요.",
         desktopManualInstall:
           "릴리스 페이지를 열어 최신 Linux 패키지를 설치하세요.",
         desktopCheckFailed: "업데이트를 확인하지 못했습니다",
@@ -4071,7 +4071,7 @@ export const ko = {
         updateNow: "지금 업데이트",
         openReleasePage: "릴리스 페이지 열기",
         unknownInstall:
-          "Unsloth 설치 방식을 감지할 수 없습니다. 설치 프로그램 또는 PyPI 설치의 경우 위 명령을 사용하세요.",
+          "Traccia Engine 설치 방식을 감지할 수 없습니다. 설치 프로그램 또는 PyPI 설치의 경우 위 명령을 사용하세요.",
         localCheckout:
           "로컬 체크아웃 설치의 경우 해당 체크아웃에서 로컬 설치 프로그램을 실행하세요:",
         docs: "설치 문서:",
@@ -4730,7 +4730,7 @@ export const ko = {
         decisionColumnsMissing:
           "판단 모델에는 state, questions, gold(또는 answers) 열이 필요합니다. 누락된 열: {columns}",
         decisionOwnerOnly:
-          "판단 모델은 Unsloth 소유자만 파인튜닝할 수 있습니다.",
+          "판단 모델은 Traccia Engine 소유자만 파인튜닝할 수 있습니다.",
         hfDatasetRequired: "Hugging Face 데이터셋을 먼저 선택하세요.",
         hfDatasetSplitRequired: "먼저 학습 분할을 선택하거나 입력하세요.",
         localDatasetRequired: "로컬 데이터셋을 먼저 선택하세요.",
@@ -5246,7 +5246,7 @@ export const ko = {
       noModel: "로드된 모델이 없었습니다. 채팅에서 모델을 로드한 다음 작업을 다시 실행하세요.",
       modelNotLoaded: "작업의 모델이 로드되지 않았습니다. 채팅에서 로드한 후 다시 실행하세요.",
       modelLoadFailed: "작업의 모델을 로드하지 못했습니다. Model Hub에 아직 다운로드되어 있는지 확인하세요.",
-      modelBusy: "Unsloth 사용 중이어서 건너뛰었고 모델은 그대로 두었습니다.",
+      modelBusy: "Traccia Engine 사용 중이어서 건너뛰었고 모델은 그대로 두었습니다.",
       connectionUnavailable: "작업의 연결이 없거나 꺼져 있습니다. 연결에서 확인하세요.",
       timeout: "모델이 응답하는 데 너무 오래 걸렸습니다.",
       cancelled: "실행이 완료되기 전에 중지되었습니다.",
@@ -5988,7 +5988,7 @@ export const ko = {
       preparingDetail: "이 컴퓨터에 필요한 항목을 확인하는 중입니다.",
       downloading: "필요한 구성 요소를 다운로드하는 중...",
       downloadingDetail: "로컬 환경을 만드는 중입니다.",
-      installing: "Unsloth 설치 중...",
+      installing: "Traccia Engine 설치 중...",
       installingDetail: "로컬 AI 도구를 설정하는 중...",
       finishing: "설정을 마무리하는 중...",
       finishingDetail: "모든 준비를 마치는 중입니다.",
@@ -6013,7 +6013,7 @@ export const ko = {
       upgradeFailed: "전체 설치로 업그레이드할 수 없습니다",
       updateFailed: "업데이트 실패",
     },
-    closing: "Unsloth Desktop을 닫는 중...",
+    closing: "Traccia Engine Desktop을 닫는 중...",
     closingDetail: "백엔드를 종료하는 중입니다.",
     diskFull: "디스크 공간 부족",
     setupFailed: "설정 중 문제가 발생했습니다",
@@ -6024,7 +6024,7 @@ export const ko = {
       packages: "다음 시스템 패키지를 설치해야 합니다:",
       allow: "허용",
     },
-    starting: "Unsloth 시작 중...",
+    starting: "Traccia Engine 시작 중...",
     loadingProjects: "프로젝트를 불러오는 중...",
     loadingModels: "모델을 불러오는 중...",
     nearlyDone: "거의 완료되었습니다...",
@@ -6056,7 +6056,7 @@ export const ko = {
     banner: {
       dismiss: "앱 업데이트 알림 닫기",
       failedTitle: "앱 업데이트 실패",
-      newVersion: "새 Unsloth 버전",
+      newVersion: "새 Traccia Engine 버전",
       backendRecovered: "백엔드가 복구되었습니다. 진단 정보는 계속 확인할 수 있습니다.",
       linuxManual: "GitHub 릴리스 페이지를 열어 Linux 패키지를 설치하세요",
       available: "새 앱 업데이트를 사용할 수 있습니다",
@@ -6177,7 +6177,7 @@ export const ko = {
     },
   },
   onboarding: {
-    dialogTitle: "Unsloth 설정",
+    dialogTitle: "Traccia Engine 설정",
     close: "닫기",
     back: "뒤로",
     continue: "계속",

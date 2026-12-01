@@ -73,7 +73,7 @@ export const cs = {
     materialLiquid3d: "Liquid Glass 3D",
     materialMacos: "Systémové sklo macOS",
     materialMacosNote: "Používá průsvitný materiál oken macOS, takže je vidět vaše plocha.",
-    materialNativeFailed: "Tato verze Unsloth Desktop nemůže použít materiál macOS. Pro zapnutí aplikaci aktualizujte.",
+    materialNativeFailed: "Tato verze Traccia Engine nemůže použít materiál macOS. Pro zapnutí aplikaci aktualizujte.",
     glassTheme: "Skleněný motiv",
     materialStyle: "Styl",
     materialMenus: "Skleněné nabídky",
@@ -86,18 +86,18 @@ export const cs = {
     lensShrink: "Zmenšit",
   },
   linkMenu: {
-    openInBrowser: "Otevřít v prohlížeči Unsloth",
+    openInBrowser: "Otevřít v prohlížeči Traccia Engine",
     openExternal: "Otevřít v externím prohlížeči",
     copyLink: "Kopírovat odkaz",
     saveLinkAs: "Uložit odkaz jako…",
-    alwaysInBrowser: "Vždy otevírat odkazy v prohlížeči Unsloth",
+    alwaysInBrowser: "Vždy otevírat odkazy v prohlížeči Traccia Engine",
     linkCopied: "Odkaz byl zkopírován",
     copyFailed: "Kopírování se nezdařilo.",
     saveFailed: "Soubor se nepodařilo uložit.",
     openFile: "Otevřít soubor",
     openDefaultApp: "Otevřít ve výchozí aplikaci",
     openWith: "Otevřít v aplikaci",
-    unslothBrowser: "Prohlížeč Unsloth",
+    unslothBrowser: "Prohlížeč Traccia Engine",
     newChat: "Nový chat",
     browserTab: "Nová karta prohlížeče",
     saveAs: "Uložit jako…",
@@ -185,22 +185,22 @@ export const cs = {
       siteInvalid: "Zadejte web, například example.com nebo *.example.com.",
     },
     agent: {
-      working: "Unsloth v této kartě prohlíží web",
-      waiting: "Unsloth potřebuje vaši odpověď v prohlížeči (chat: {chat})",
+      working: "Traccia Engine v této kartě prohlíží web",
+      waiting: "Traccia Engine potřebuje vaši odpověď v prohlížeči (chat: {chat})",
       otherChat: "jiný chat",
       show: "Zobrazit",
       stop: "Zastavit",
       allow: "Povolit",
       deny: "Zamítnout",
       ask: {
-        open: "Povolit Unsloth otevřít {host}?",
-        signIn: "Povolit Unsloth přihlásit se na webu {host}?",
-        submit: "Povolit Unsloth odeslat tento formulář na webu {host}?",
-        click: "Povolit Unsloth kliknout na „{name}“ na webu {host}?",
-        history: "Povolit Unsloth číst vaši historii prohlížení?",
-        script: "Povolit Unsloth spustit tento skript na webu {host}?",
+        open: "Povolit Traccia Engine otevřít {host}?",
+        signIn: "Povolit Traccia Engine přihlásit se na webu {host}?",
+        submit: "Povolit Traccia Engine odeslat tento formulář na webu {host}?",
+        click: "Povolit Traccia Engine kliknout na „{name}“ na webu {host}?",
+        history: "Povolit Traccia Engine číst vaši historii prohlížení?",
+        script: "Povolit Traccia Engine spustit tento skript na webu {host}?",
         pointer:
-          "Povolit Unsloth klikat na části webu {host} bez popisku, například na plátno?",
+          "Povolit Traccia Engine klikat na části webu {host} bez popisku, například na plátno?",
       },
       step: {
         open: "Otevírání: {detail}",
@@ -305,7 +305,7 @@ export const cs = {
     openLinksSettingDescription:
       "Kde se otevírají odkazy z chatu: ve výchozím prohlížeči, nebo na kartě prohlížeče vedle konverzace. Odkazy na místní adresy se vždy otevírají ve výchozím prohlížeči.",
     linkDestinationDefault: "Výchozí prohlížeč",
-    linkDestinationPanel: "Prohlížeč Unsloth",
+    linkDestinationPanel: "Prohlížeč Traccia Engine",
     openFilesSetting: "Otevírat soubory v prohlížeči",
     openFilesSettingDescription:
       "Připojené dokumenty, například PDF, soubory Office, HTML a text, se otevírají na kartě prohlížeče vedle konverzace místo v okně náhledu.",
@@ -362,7 +362,7 @@ export const cs = {
     importBookmarksDoneMany: "Importované záložky: {count}.",
     importBookmarksNone: "V tomto souboru nejsou žádné nové záložky.",
     importBookmarksPartial:
-      "Importováno: {count}. Dalších {leftOut} se nevešlo: Unsloth uchovává nejvýše {max} záložek.",
+      "Importováno: {count}. Dalších {leftOut} se nevešlo: Traccia Engine uchovává nejvýše {max} záložek.",
     importBookmarksFailed:
       "Tento soubor se nepodařilo přečíst. Vyberte soubor HTML se záložkami exportovaný z prohlížeče.",
     downloadsTitle: "Stahování",
@@ -411,7 +411,7 @@ export const cs = {
     importHistoryDoneOne: "Importována {count} návštěva.",
     importHistoryDoneMany: "Importováno návštěv: {count}.",
     importHistoryNone: "V tomto souboru nejsou žádné nové návštěvy.",
-    importHistoryPartial: "Importováno {count}, ale {leftOut} starších návštěv bylo vynecháno: jsou mimo období nebo počet návštěv, které Unsloth uchovává.",
+    importHistoryPartial: "Importováno {count}, ale {leftOut} starších návštěv bylo vynecháno: jsou mimo období nebo počet návštěv, které Traccia Engine uchovává.",
     importHistoryFailed: "Soubor se nepodařilo přečíst. Vyberte soubor History.json exportovaný ze Safari nebo Google Takeout.",
     downloadSiteAllow: "Vždy povolit",
     downloadSiteAllowAll: "Povolit i programy",
@@ -459,7 +459,7 @@ export const cs = {
     annotationScreenshotsNever: "Nikdy nepřikládat",
     clearDataSetting: "Vymazat data prohlížení",
     clearDataSettingDescription:
-      "Vymaže historii prohlížení, historii stahování a stránky v mezipaměti. Soubory cookie a data webů si stránky uchovávají jen do opětovného načtení Unsloth.",
+      "Vymaže historii prohlížení, historii stahování a stránky v mezipaměti. Soubory cookie a data webů si stránky uchovávají jen do opětovného načtení Traccia Engine.",
     manage: "Spravovat",
     fullView: {
       enter: "Přejít do plného zobrazení",
@@ -553,7 +553,7 @@ export const cs = {
       openFailed: "Nepodařilo se otevřít: {name}.",
       wrap: "Zalamovat řádky",
       reactNeedsNode:
-        "Náhledy React vyžadují Node.js 20.19 nebo novější. Pokud chybí, nainstalujte ho a poté znovu spusťte instalaci Unsloth.",
+        "Náhledy React vyžadují Node.js 20.19 nebo novější. Pokud chybí, nainstalujte ho a poté znovu spusťte instalaci Traccia Engine.",
       reactFailed:
         "Tento náhled se nepodařilo připravit. Zkuste ho spustit znovu.",
     },
@@ -661,7 +661,7 @@ export const cs = {
         "Web {host} žádá návštěvníky o ověření, že jsou lidé, což zobrazení v aplikaci zde nedokáže. Otevřete ho raději ve svém prohlížeči.",
       botCheckDescriptionWeb:
         "Web {host} žádá návštěvníky o ověření, že jsou lidé, což zobrazení v aplikaci zde nedokáže. Otevřete ho ve svém prohlížeči nebo v aplikaci {app}, která ho otevřít dokáže.",
-      desktopApp: "Unsloth Desktop",
+      desktopApp: "Traccia Engine",
       resubmit:
         "Tato stránka vznikla odesláním formuláře. Opětovným načtením se formulář odešle znovu, což může zopakovat provedenou akci.",
       upload:
@@ -684,7 +684,7 @@ export const cs = {
       blockedLocal:
         "Tuto místní adresu zde nelze otevřít. Pokud ji chcete otevřít, zadejte ji do adresního řádku.",
       studioAddress:
-        "Toto je vlastní adresa aplikace Unsloth, a proto ji nelze otevřít v panelu prohlížeče.",
+        "Toto je vlastní adresa aplikace Traccia Engine, a proto ji nelze otevřít v panelu prohlížeče.",
       clearDataSettingDescription:
         "Vymaže historii prohlížení, historii stahování, stránky v mezipaměti a soubory cookie a data, která si stránky ukládají, čímž budete z webů odhlášeni.",
       clearDataDescription:
@@ -713,15 +713,15 @@ export const cs = {
       anyApp: "Ovládání počítače",
       anyAppDescription: "Umožní modelům vidět obrazovku a ovládat <b>myš a klávesnici</b>. Chaty se zeptají před zahájením, před použitím nové aplikace a před čímkoli riskantním. Snímky obrazovky se odesílají modelu, se kterým chatujete.",
       browser: "Prohlížeč",
-      desktopOnlyDescription: "Ovládání počítače funguje v desktopové aplikaci Unsloth. Zapnete ho tam v těchto nastaveních.",
-      browserDescription: "Umožní modelům otevírat stránky v panelu prohlížeče Unsloth, číst je a klikat a psát za vás.",
+      desktopOnlyDescription: "Ovládání počítače funguje v desktopové aplikaci Traccia Engine. Zapnete ho tam v těchto nastaveních.",
+      browserDescription: "Umožní modelům otevírat stránky v panelu prohlížeče Traccia Engine, číst je a klikat a psát za vás.",
       screen: "Vidět obrazovku",
       screenDescription: "macOS o to žádá v části \"Screen & System Audio Recording\".",
       input: "Používat myš a klávesnici",
       inputDescription: "macOS o to žádá v části \"Zpřístupnění\".",
       allowed: "Povoleno",
       allow: "Povolit",
-      restartNote: "Po povolení obojího v Nastavení systému restartujte Unsloth.",
+      restartNote: "Po povolení obojího v Nastavení systému restartujte Traccia Engine.",
       coordinates: "Jak model ukazuje",
       coordinatesDescription: "Automaticky vybírá podle rodiny modelu. Změňte to, pokud kliknutí míří na špatné místo.",
       coordinatesAuto: "Automaticky",
@@ -784,7 +784,7 @@ export const cs = {
       "Nastaví náhodný seed modulu. Souběžné chaty mohou vzorkované odpovědi přesto ovlivnit.",
     default: "Výchozí",
     installRequired: "vyžaduje instalaci",
-    ownerRequired: "Požádejte vlastníka Unsloth o instalaci tohoto modulu.",
+    ownerRequired: "Požádejte vlastníka Traccia Engine o instalaci tohoto modulu.",
     cancelInstall: "Zrušit instalaci",
     installed: "Nainstalováno: {version}",
     repair: "Opravit",
@@ -799,9 +799,9 @@ export const cs = {
     confirmSized:
       "Nainstalovat {engine} {version}? Ke stažení přibližně {size}.",
     wslSetup:
-      "Ve Windows běží {engine} v soukromém prostředí WSL2, které Unsloth nastaví. Počítejte s jednou výzvou k udělení oprávnění správce a případně s restartem.",
+      "Ve Windows běží {engine} v soukromém prostředí WSL2, které Traccia Engine nastaví. Počítejte s jednou výzvou k udělení oprávnění správce a případně s restartem.",
     wslReady:
-      "Ve Windows běží {engine} v soukromém prostředí WSL2 aplikace Unsloth.",
+      "Ve Windows běží {engine} v soukromém prostředí WSL2 aplikace Traccia Engine.",
     wslRestart:
       "Restartujte Windows, aby se dokončilo zapnutí WSL2, a potom znovu klikněte na Nainstalovat.",
     background: "Instaluje se na pozadí.",
@@ -825,13 +825,13 @@ export const cs = {
     copied: "Příkaz byl zkopírován",
     copyFailed: "Příkaz se nepodařilo zkopírovat",
     copiedRunIt:
-      "Příkaz byl zkopírován. Spusťte ho v terminálu na počítači, na kterém běží Unsloth, a potom přepněte na úroveň Vysoká.",
+      "Příkaz byl zkopírován. Spusťte ho v terminálu na počítači, na kterém běží Traccia Engine, a potom přepněte na úroveň Vysoká.",
     ownerOnly:
-      "Nainstalovat ho může pouze vlastník, a to z počítače, na kterém běží Unsloth.",
+      "Nainstalovat ho může pouze vlastník, a to z počítače, na kterém běží Traccia Engine.",
     windowsNote:
       "Po každém restartu vyžaduje krok s oprávněním správce. MXC je jen ve verzi preview a nepředstavuje bezpečnostní hranici.",
     running:
-      "Probíhá nastavení. Na počítači, na kterém běží Unsloth, potvrďte výzvu k zadání hesla nebo k udělení oprávnění správce…",
+      "Probíhá nastavení. Na počítači, na kterém běží Traccia Engine, potvrďte výzvu k zadání hesla nebo k udělení oprávnění správce…",
     succeeded:
       "Sandbox operačního systému je připraven. Sandbox Vysoká je zapnutý.",
     stillUnavailable:
@@ -1086,7 +1086,7 @@ export const cs = {
       troubleshooting: "Řešení potíží",
       systemStatus: "Stav systému",
       sendFeedback: "Odeslat zpětnou vazbu",
-      about: "O aplikaci Unsloth",
+      about: "O aplikaci Traccia Engine",
     },
     find: {
       label: "Najít na stránce",
@@ -1107,7 +1107,7 @@ export const cs = {
     },
     beta: "BETA",
     brand: "unsloth",
-    product: "Unsloth",
+    product: "Traccia Engine",
     accountMenu: "Nabídka účtu: {name}",
     updateAvailable: "K dispozici je aktualizace",
     resize: {
@@ -1116,7 +1116,7 @@ export const cs = {
       drag: "Přetažením změníte velikost",
     },
     aria: {
-      home: "Domovská stránka Unsloth",
+      home: "Domovská stránka Traccia Engine",
       closeSidebar: "Zavřít postranní panel",
       openSidebar: "Otevřít postranní panel",
       resizeSidebar: "Změnit velikost nebo sbalit postranní panel",
@@ -1358,7 +1358,7 @@ export const cs = {
       signInNameSave: "Uložit jméno",
       title: "Účty",
       description:
-        "Vytvářejte soukromé účty Unsloth. Noví uživatelé se přihlásí pomocí jednorázového kódu nastavení a zvolí si heslo.",
+        "Vytvářejte soukromé účty Traccia Engine. Noví uživatelé se přihlásí pomocí jednorázového kódu nastavení a zvolí si heslo.",
       username: "Uživatelské jméno",
       create: "Vytvořit účet",
       createDescription:
@@ -1415,7 +1415,7 @@ export const cs = {
     title: "Nastavení",
     dialog: {
       title: "Nastavení",
-      description: "Spravujte své předvolby Unsloth.",
+      description: "Spravujte své předvolby Traccia Engine.",
       closeAriaLabel: "Zavřít nastavení",
       searchPlaceholder: "Hledat v nastavení…",
       searchNoResults: "Nebyla nalezena žádná nastavení.",
@@ -1465,7 +1465,7 @@ export const cs = {
       showGeneratedMediaDescription:
         "Obrázky, videa a zvuk ze stránek Obrázky, Video a Zvuk.",
       showFineTunesDescription:
-        "Modely, které jste v Unsloth natrénovali nebo exportovali.",
+        "Modely, které jste v Traccia Engine natrénovali nebo exportovali.",
       deletingSection: "Mazání",
       confirmDelete: "Před smazáním požádat o potvrzení",
       confirmDeleteDescription:
@@ -1492,14 +1492,14 @@ export const cs = {
       storageError: "Úložiště knihovny se nepodařilo načíst.",
       locationsSection: "Soubory na disku",
       locationsDescription:
-        "Kde Unsloth uchovává jednotlivé druhy souborů. Složky knihovny jsou štítky uvnitř Unsloth, nikoli složky na disku. Doladěné modely a exporty zůstávají na svém místě, protože trénování a chaty na ně odkazují cestou.",
+        "Kde Traccia Engine uchovává jednotlivé druhy souborů. Složky knihovny jsou štítky uvnitř Traccia Engine, nikoli složky na disku. Doladěné modely a exporty zůstávají na svém místě, protože trénování a chaty na ně odkazují cestou.",
       locationUploads: "Nahrané soubory knihovny",
       locationExports: "Exporty",
       revealFailed: "Správce souborů se nepodařilo otevřít",
       locationReset: "Obnovit výchozí",
       locationMoveTitle: "Přesunout do nové složky: {name}",
       locationMoveDescription:
-        "Vyberte libovolnou složku. Pokud už obsahuje soubory, Unsloth v ní vytvoří vlastní složku. Přesune se i vše, co je zde už uloženo.",
+        "Vyberte libovolnou složku. Pokud už obsahuje soubory, Traccia Engine v ní vytvoří vlastní složku. Přesune se i vše, co je zde už uloženo.",
       locationMoveAction: "Přesunout sem",
       locationMoving: "Přesouvání: {name}…",
       locationMoved: "Přesunuto: {name}",
@@ -1613,7 +1613,7 @@ export const cs = {
         },
         logOut: {
           label: "Odhlásit se",
-          description: "Odhlásit se z Unsloth",
+          description: "Odhlásit se z Traccia Engine",
         },
         approveToolRequest: {
           label: "Schválit požadavek",
@@ -1834,14 +1834,14 @@ export const cs = {
       osIsolation: "Sandbox operačního systému ({backend})",
       softwareSafeguards: "Softwarová ochrana",
       noReason:
-        "Zde zatím nefunguje žádný sandbox operačního systému, a proto Unsloth místo toho kontroluje každé volání.",
+        "Zde zatím nefunguje žádný sandbox operačního systému, a proto Traccia Engine místo toho kontroluje každé volání.",
       runsInCmd:
         "Spouští se v cmd.exe, protože Git Bash nelze v sandboxu Windows spustit.",
       loadError: "Stav sandboxu se nepodařilo načíst",
       saveError: "Nastavení sandboxu se nepodařilo uložit",
       prepareError: "Tento počítač se nepodařilo připravit",
       unsupported:
-        "Tento server Unsloth zatím nehlásí stav sandboxu. Pokud ho chcete spravovat zde, aktualizujte Unsloth.",
+        "Tento server Traccia Engine zatím nehlásí stav sandboxu. Pokud ho chcete spravovat zde, aktualizujte Traccia Engine.",
       windowsSection: "Sandbox Windows (preview)",
       windowsDescription:
         "Sandbox MXC od Microsoftu. Používá kontejner integrovaný ve Windows, nebo záložní řešení ve verzích Windows, které ho nemají.",
@@ -1855,11 +1855,11 @@ export const cs = {
       optInNotNeeded:
         "Na tomto počítači není potřeba, protože integrovaný kontejner funguje.",
       disclosure:
-        "Záložní sandbox vyžaduje jednorázový krok s oprávněním správce, Připravit tento počítač, který je nutné opakovat po každém restartu. Během běhu nástroje mu Unsloth udělí dočasný přístup ke složkám, které potřebuje. MXC je stále jen ve verzi preview a nepředstavuje bezpečnostní hranici.",
+        "Záložní sandbox vyžaduje jednorázový krok s oprávněním správce, Připravit tento počítač, který je nutné opakovat po každém restartu. Během běhu nástroje mu Traccia Engine udělí dočasný přístup ke složkám, které potřebuje. MXC je stále jen ve verzi preview a nepředstavuje bezpečnostní hranici.",
       lockedDacl: "Nastaveno proměnnou UNSLOTH_MXC_ALLOW_DACL_FALLBACK",
       grantsLabel: "Rychlejší spouštění nástrojů",
       grantsDescription:
-        "Mezi voláními zachová přístup jen pro čtení k vlastním složkám běhového prostředí Unsloth. Po vypnutí se každé volání spustí o několik sekund pomaleji.",
+        "Mezi voláními zachová přístup jen pro čtení k vlastním složkám běhového prostředí Traccia Engine. Po vypnutí se každé volání spustí o několik sekund pomaleji.",
       lockedGrants: "Nastaveno proměnnou UNSLOTH_MXC_PERSISTENT_READ_GRANTS",
       memoryLabel: "Limit paměti",
       memoryDescription:
@@ -1882,7 +1882,7 @@ export const cs = {
       prepDeclined: "Výzva k udělení oprávnění správce byla odmítnuta.",
       prepFailed: "Příprava se nezdařila.",
       setupLabel: "Sandbox operačního systému",
-      setupCommandHint: "Spusťte toto na počítači, na kterém běží Unsloth:",
+      setupCommandHint: "Spusťte toto na počítači, na kterém běží Traccia Engine:",
       macosBuiltIn:
         "macOS má integrovaný sandbox, takže není nutné nic instalovat.",
       setupKeywords:
@@ -1916,13 +1916,13 @@ export const cs = {
       levelLow: "Nízká",
       levelHighShort:
         "Přidává izolaci operačního systému pro Python a Terminál",
-      editorMcpWarning: "{name} MCP spouští kód s oprávněními této aplikace mimo sandbox Unsloth, i když je úroveň sandboxu vysoká. Kód může přistupovat k souborům mimo váš projekt.",
+      editorMcpWarning: "{name} MCP spouští kód s oprávněními této aplikace mimo sandbox Traccia Engine, i když je úroveň sandboxu vysoká. Kód může přistupovat k souborům mimo váš projekt.",
       levelLowShort: "Pouze software. Rizikový kód se nejprve zeptá",
       levelFullAccessNote:
         "Úplný přístup vypíná sandbox. Toto nastavení začne znovu platit, když zvolíte jinou úroveň.",
       learnMore: "Další informace",
       managedNote:
-        "Sandbox operačního systému nastavuje vlastník tohoto serveru Unsloth.",
+        "Sandbox operačního systému nastavuje vlastník tohoto serveru Traccia Engine.",
       trustedFoldersTitle: "Důvěryhodné složky",
       trustedFoldersLabel: "Spouštět bez ptaní",
       trustedFoldersDescription: "Python a Terminál mohou číst a spouštět soubory v těchto složkách bez žádosti o schválení, pouze ve vašich vlastních chatech. Zápis do nich se stále ptá. Jedna složka na řádek.",
@@ -1934,7 +1934,7 @@ export const cs = {
       trustedFoldersInvalidPathError: "Složky, jejichž cesta obsahuje zalomení řádku nebo úvodní či koncové mezery, nelze přidat.",
     },
     debugging: {
-      description: "Čtěte protokoly Unsloth, aniž byste opustili aplikaci.",
+      description: "Čtěte protokoly Traccia Engine, aniž byste opustili aplikaci.",
       logSection: "Soubor protokolu",
       source: "Soubor protokolu",
       sourceHint:
@@ -1985,9 +1985,9 @@ export const cs = {
       openLogsFolderFailed: "Složku protokolů se nepodařilo otevřít.",
       exportFailed: "Protokoly se nepodařilo stáhnout.",
       exportTooOld:
-        "Spuštěný backend Unsloth je příliš starý na export protokolů. Aktualizujte backend a restartujte ho.",
+        "Spuštěný backend Traccia Engine je příliš starý na export protokolů. Aktualizujte backend a restartujte ho.",
       exportForbidden:
-        "Stažení všech protokolů vyžaduje přihlášenou relaci Unsloth. Klíč API nestačí.",
+        "Stažení všech protokolů vyžaduje přihlášenou relaci Traccia Engine. Klíč API nestačí.",
       keywords:
         "ladění protokol protokoly chyba chyby pád selhání trasování zásobníku řešení potíží diagnostika debug log logs error crash traceback stack trace troubleshoot failed",
     },
@@ -1997,15 +1997,15 @@ export const cs = {
       dictation: {
         audioUploadTitle: "Diktovat pomocí nahrávky",
         audioUploadDescription:
-          "Pro přímé nahrávání v Unsloth vyžaduje prohlížeč zabezpečené připojení (HTTPS). Na tomto připojení HTTP místo toho použijte diktafon v telefonu nebo vyberte uloženou nahrávku. Server Unsloth zvuk přepíše a text přidá do vaší zprávy.",
+          "Pro přímé nahrávání v Traccia Engine vyžaduje prohlížeč zabezpečené připojení (HTTPS). Na tomto připojení HTTP místo toho použijte diktafon v telefonu nebo vyberte uloženou nahrávku. Server Traccia Engine zvuk přepíše a text přidá do vaší zprávy.",
         audioUploadChooseFile: "Vybrat nahrávku",
         audioUploadRecord: "Nahrát zvuk",
         audioUploadIphoneHint:
           "Na iPhonu uložte nahrávku z aplikace Diktafon nebo jiné nahrávací aplikace a potom ji vyberte zde.",
         audioUploadServerModelNote:
-          "Tato nahrávka používá místní model zobrazený výše na serveru Unsloth, i když běžné diktování používá jiný modul.",
+          "Tato nahrávka používá místní model zobrazený výše na serveru Traccia Engine, i když běžné diktování používá jiný modul.",
         audioUploadAutomatic: "Automaticky",
-        audioUploadModelReady: "Připraveno na tomto serveru Unsloth",
+        audioUploadModelReady: "Připraveno na tomto serveru Traccia Engine",
         audioUploadRetryTitle: "Nepodařilo se přepsat: {file}",
         audioUploadRetry: "Zkusit přepis znovu",
         audioUploadChooseModel:
@@ -2109,7 +2109,7 @@ export const cs = {
           "Povolte přístup k mikrofonu, aby se zobrazily názvy zařízení",
         allowMicrophone: "Povolit mikrofon",
         micAccessBlocked:
-          "Přístup k mikrofonu byl zablokován. Povolte přístup k mikrofonu pro tuto stránku Unsloth a zkuste to znovu.",
+          "Přístup k mikrofonu byl zablokován. Povolte přístup k mikrofonu pro tuto stránku Traccia Engine a zkuste to znovu.",
         micAccessBlockedDesktop:
           "Přístup k mikrofonu byl zablokován. Zkuste to znovu a zvolte Povolit, nebo mikrofon povolte v nastavení soukromí systému.",
         micAccessUnsupported:
@@ -2186,7 +2186,7 @@ export const cs = {
         engineStudioDescription:
           "Mluví pomocí modelu načteného v části Zvuk › Převod textu na řeč",
         engineSystem: "Systémové hlasy",
-        engineStudio: "Model Unsloth",
+        engineStudio: "Model Traccia Engine",
         engineCustom: "Vlastní koncový bod",
         engineCustomDescription:
           "Server TTS kompatibilní s OpenAI z vašich připojení (např. Kokoro)",
@@ -2227,7 +2227,7 @@ export const cs = {
     },
     general: {
       title: "Obecné",
-      description: "Globální předvolby pro Unsloth.",
+      description: "Globální předvolby pro Traccia Engine.",
       account: "Účet",
       huggingFaceToken: "Token Hugging Face",
       huggingFaceTokenDescription:
@@ -2238,7 +2238,7 @@ export const cs = {
       checkingToken: "Kontrola tokenu...",
       tokenValidated: "Token byl ověřen",
       password: "Heslo",
-      passwordDescription: "Změňte heslo k tomuto účtu Unsloth.",
+      passwordDescription: "Změňte heslo k tomuto účtu Traccia Engine.",
       passwordDialog: {
         trigger: "Změnit heslo",
         title: "Změnit heslo",
@@ -2247,7 +2247,7 @@ export const cs = {
         setTrigger: "Nastavit vzdálené heslo",
         setTitle: "Nastavit vzdálené heslo",
         setDescription:
-          "Zvolte heslo, kterým se vzdálené prohlížeče přihlašují jako unsloth (minimální počet znaků: {minLength}). Aplikace Unsloth Desktop se bude i nadále přihlašovat automaticky.",
+          "Zvolte heslo, kterým se vzdálené prohlížeče přihlašují jako unsloth (minimální počet znaků: {minLength}). Aplikace Traccia Engine se bude i nadále přihlašovat automaticky.",
         setSubmit: "Nastavit heslo",
         setting: "Nastavování...",
         setDone: "Heslo bylo nastaveno.",
@@ -2272,7 +2272,7 @@ export const cs = {
       mlWarmup: {
         sectionTitle: "Výkon při spuštění",
         description: "Připravte vybrané funkce pro rychlejší první použití. Všechny možnosti jsou ve výchozím nastavení vypnuté. Mohou načítat sdílené závislosti a zvyšovat využití RAM při nečinnosti.",
-        restartRequired: "Změny se projeví po restartování Unsloth.",
+        restartRequired: "Změny se projeví po restartování Traccia Engine.",
         hardwareLabel: "Detekce hardwaru",
         hardwareDescription: "Detekovat GPU a připravit PyTorch.",
         textLabel: "Textové modely",
@@ -2366,7 +2366,7 @@ export const cs = {
           "kv cache mezipaměť kontext výměna obnovení obrázek video",
         apiOnly: "Uvolňovat jen modely načtené přes API",
         apiOnlyDescription:
-          "Uvolnění při nečinnosti ponechá v paměti model, který jste načetli z Unsloth, a uvolní jen ty, které načetl požadavek API.",
+          "Uvolnění při nečinnosti ponechá v paměti model, který jste načetli z Traccia Engine, a uvolní jen ty, které načetl požadavek API.",
       },
       modelAliases: {
         sectionTitle: "Aliasy modelů (OpenAI API)",
@@ -2463,17 +2463,17 @@ export const cs = {
       },
       startup: {
         sectionTitle: "Spuštění",
-        launchAtLogin: "Spouštět Unsloth po přihlášení",
+        launchAtLogin: "Spouštět Traccia Engine po přihlášení",
         launchAtLoginDescription:
-          "Spustit Unsloth na pozadí, když se přihlásíte. Zůstane na řádku nabídek nebo v oznamovací oblasti, dokud ho neotevřete.",
+          "Spustit Traccia Engine na pozadí, když se přihlásíte. Zůstane na řádku nabídek nebo v oznamovací oblasti, dokud ho neotevřete.",
         closeToTray: "Zavírat do oznamovací oblasti",
         closeToTrayDescription:
-          "Po zavření hlavního okna nechat Unsloth a jeho server běžet na pozadí.",
+          "Po zavření hlavního okna nechat Traccia Engine a jeho server běžet na pozadí.",
         closeToTraySaveError:
           "Nastavení zavírání do oznamovací oblasti se nepodařilo aktualizovat.",
         menuBarIcon: "Zobrazovat na řádku nabídek",
         menuBarIconDescription:
-          "Zobrazovat ikonu Unsloth na řádku nabídek macOS. Když je skrytá, zůstává Unsloth místo toho v Docku, i když se spouští po přihlášení.",
+          "Zobrazovat ikonu Traccia Engine na řádku nabídek macOS. Když je skrytá, zůstává Traccia Engine místo toho v Docku, i když se spouští po přihlášení.",
         menuBarIconSaveError:
           "Nastavení ikony na řádku nabídek se nepodařilo aktualizovat.",
         loadError: "Nastavení spouštění po přihlášení se nepodařilo načíst.",
@@ -2484,7 +2484,7 @@ export const cs = {
         sectionTitle: "Napájení",
         keepAwake: "Nechat počítač vzhůru",
         keepAwakeDescription:
-          "Zabrání tomu, aby počítač sám přešel do režimu spánku, dokud běží Unsloth. Displej se může i tak vypnout.",
+          "Zabrání tomu, aby počítač sám přešel do režimu spánku, dokud běží Traccia Engine. Displej se může i tak vypnout.",
         keepAwakeKeywords: "spánek uspání hibernace úspora napájení sleep caffeinate",
         loadError: "Nastavení nechat počítač vzhůru se nepodařilo načíst.",
         saveError: "Nastavení nechat počítač vzhůru se nepodařilo aktualizovat.",
@@ -2494,10 +2494,10 @@ export const cs = {
         sourceDescription:
           "Kde centrum modelů vyhledává a odkud stahuje. Pokud je Hugging Face ve vaší síti blokovaný nebo pomalý, zvolte ModelScope.",
         sourceFallback:
-          "ModelScope se nepodařilo spustit, proto se používá Hugging Face. Zkontrolujte protokoly Unsloth.",
+          "ModelScope se nepodařilo spustit, proto se používá Hugging Face. Zkontrolujte protokoly Traccia Engine.",
         autoSourceTitle: "Zdroj modelů byl přepnut na ModelScope",
         autoSourceDescription:
-          "Hugging Face je ve vaší oblasti často pomalý nebo blokovaný, proto Unsloth nyní stahuje modely z ModelScope.",
+          "Hugging Face je ve vaší oblasti často pomalý nebo blokovaný, proto Traccia Engine nyní stahuje modely z ModelScope.",
         autoSourceAction: "Otevřít nastavení zdroje modelů",
         sectionTitle: "Centrum modelů",
         endpoint: "Koncový bod Hugging Face",
@@ -2623,7 +2623,7 @@ export const cs = {
         menuSubtitle: "Pohání vyhledávání v souborech",
         device: "Zařízení pro embedding",
         deviceDescription:
-          "Kde běží embeddingový model, platí pro všechny modely. GPU indexuje velké sady dokumentů rychleji, ale část VRAM zůstává obsazená až do restartu Unsloth.",
+          "Kde běží embeddingový model, platí pro všechny modely. GPU indexuje velké sady dokumentů rychleji, ale část VRAM zůstává obsazená až do restartu Traccia Engine.",
         deviceAuto: "Automaticky",
         deviceCpu: "CPU",
         deviceGpu: "GPU",
@@ -2684,19 +2684,19 @@ export const cs = {
         action: "Obnovit předvolby",
         confirmTitle: "Obnovit všechny místní předvolby?",
         confirmDescription:
-          "Vymaže předvolby uložené jen místně a znovu načte Unsloth. Chaty, přístup k API a nastavení uložená v databázi zůstanou zachovány.",
+          "Vymaže předvolby uložené jen místně a znovu načte Traccia Engine. Chaty, přístup k API a nastavení uložená v databázi zůstanou zachovány.",
         confirmAction: "Obnovit a znovu načíst",
       },
     },
     profile: {
       title: "Účet",
-      description: "Jak se váš profil zobrazuje v Unsloth.",
+      description: "Jak se váš profil zobrazuje v Traccia Engine.",
       changePicture: "Změnit profilový obrázek",
       uploadPhoto: "Nahrát fotku",
       removePhoto: "Odebrat",
       pictureOptions: "Možnosti profilového obrázku",
       displayName: "Zobrazované jméno",
-      nickname: "Jak vás má Unsloth oslovovat?",
+      nickname: "Jak vás má Traccia Engine oslovovat?",
       nicknamePlaceholder: "Přezdívka",
       nicknameSaved: "Preferované jméno bylo uloženo",
       avatarShape: "Tvar avataru",
@@ -2727,12 +2727,12 @@ export const cs = {
       stats: {
         title: "Vaše statistiky",
         subtitle:
-          "Vše níže se počítá z vaší vlastní historie. Nic se neshromažďuje ani neodesílá společnosti Unsloth.",
+          "Vše níže se počítá z vaší vlastní historie. Nic se neshromažďuje ani neodesílá společnosti Traccia Engine.",
         retry: "Zkusit znovu",
         exportCsv: "Exportovat CSV",
         exportError: "Využití tokenů se nepodařilo exportovat",
         privacyNote:
-          "Statistiky se počítají z místní historie chatů, využití API a trénování, kterou uchovává vaše instalace Unsloth. Prompty, odpovědi a klíče API se pro statistiky nikdy neukládají. Nic se neodesílá společnosti Unsloth ani žádné třetí straně.",
+          "Statistiky se počítají z místní historie chatů, využití API a trénování, kterou uchovává vaše instalace Traccia Engine. Prompty, odpovědi a klíče API se pro statistiky nikdy neukládají. Nic se neodesílá společnosti Traccia Engine ani žádné třetí straně.",
         emptyChats:
           "Zatím žádné využití chatu ani API. Zahajte konverzaci nebo odešlete ověřený požadavek na místní API a vaše statistiky se zde zobrazí.",
         lifetimeTokens: "Tokeny celkem",
@@ -2764,7 +2764,7 @@ export const cs = {
         tokensIn: "Odeslané tokeny",
         tokensOut: "Vygenerované tokeny",
         totalTokens: "Tokeny celkem",
-        studioChatTokens: "Tokeny Unsloth Chat",
+        studioChatTokens: "Tokeny Traccia Engine Chat",
         apiTokens: "Tokeny API",
         cachedTokens: "Tokeny z mezipaměti",
         cachedValue: "{tokens} ({percent} % vstupu)",
@@ -2795,7 +2795,7 @@ export const cs = {
     },
     appearance: {
       title: "Vzhled",
-      description: "Jak Unsloth vypadá v tomto zařízení.",
+      description: "Jak Traccia Engine vypadá v tomto zařízení.",
       themeFile: {
         title: "Soubor motivu",
         importLabel: "Importovat motiv",
@@ -2823,7 +2823,7 @@ export const cs = {
         undone: "Předchozí vzhled byl obnoven",
         undoneWithoutBackground: "Předchozí vzhled byl obnoven, ale obrázek pozadí se nepodařilo vrátit.",
         fileTooLarge: "Tento soubor je příliš velký na to, aby byl motivem.",
-        fileInvalid: "Tento soubor není platný motiv Unsloth.",
+        fileInvalid: "Tento soubor není platný motiv Traccia Engine.",
         change: {
           palette: "Barevný motiv",
           colors: "Barvy a kontrast",
@@ -2836,7 +2836,7 @@ export const cs = {
           background: "Obrázek na pozadí",
         },
         warning: {
-          newerVersion: "Vytvořeno novější verzí Unsloth. Nastavení, která tato verze nezná, byla přeskočena.",
+          newerVersion: "Vytvořeno novější verzí Traccia Engine. Nastavení, která tato verze nezná, byla přeskočena.",
           unknownPalette: "Neznámý barevný motiv „{palette}“, místo něj se použije Standardní.",
           unknown: "Přeskočeno neznámé nastavení: {path}",
           invalid: "Nahrazena neplatná hodnota: {path}",
@@ -2848,26 +2848,26 @@ export const cs = {
         sectionTitle: "Vykreslování",
         label: "Vykreslování pomocí GPU",
         description:
-          "Vykreslovat Unsloth pomocí grafické karty. Možnost Automaticky ji použije tam, kde je známo, že funguje. Změny se projeví po restartu Unsloth.",
+          "Vykreslovat Traccia Engine pomocí grafické karty. Možnost Automaticky ji použije tam, kde je známo, že funguje. Změny se projeví po restartu Traccia Engine.",
         auto: "Automaticky",
         on: "Zapnuto",
         off: "Vypnuto",
         oldWebkitWarning:
-          "WebKitGTK {version} na Waylandu: vykreslování pomocí GPU může při spuštění na NVIDIA se zlomkovým škálováním spadnout (chyba WebKitu 280210). Pokud k tomu dojde, Unsloth se sám vrátí k vykreslování pomocí CPU. Na WebKitGTK 2.50.4 nepřineslo žádné měřitelné zrychlení (v obou případech 8 fps), proto se zde možnost Zapnuto nedoporučuje.",
+          "WebKitGTK {version} na Waylandu: vykreslování pomocí GPU může při spuštění na NVIDIA se zlomkovým škálováním spadnout (chyba WebKitu 280210). Pokud k tomu dojde, Traccia Engine se sám vrátí k vykreslování pomocí CPU. Na WebKitGTK 2.50.4 nepřineslo žádné měřitelné zrychlení (v obou případech 8 fps), proto se zde možnost Zapnuto nedoporučuje.",
         oldDriverWarning:
-          "Ovladač NVIDIA {version} na X11: Unsloth ponechá vykreslování pomocí GPU vypnuté, dokud nebude ovladač ve verzi 590 nebo novější. Starší ovladače při každém snímku ztrácejí jeden popisovač souboru a okno se během několika minut přestane vykreslovat.",
+          "Ovladač NVIDIA {version} na X11: Traccia Engine ponechá vykreslování pomocí GPU vypnuté, dokud nebude ovladač ve verzi 590 nebo novější. Starší ovladače při každém snímku ztrácejí jeden popisovač souboru a okno se během několika minut přestane vykreslovat.",
         fallbackNote:
-          "Vykreslování pomocí GPU v tomto systému při spuštění spadlo, proto Unsloth používá vykreslování pomocí CPU.",
+          "Vykreslování pomocí GPU v tomto systému při spuštění spadlo, proto Traccia Engine používá vykreslování pomocí CPU.",
         tryAgain: "Zkusit GPU znovu",
         envOverride:
           "Nastaveno proměnnou prostředí {name}. Dokud ji neodstraníte, nemá toto nastavení žádný vliv.",
         macNote:
           "macOS vždy vykresluje pomocí GPU. WebKit nemá žádný podporovaný přepínač, jak to vypnout.",
-        restartPending: "Změny se projeví po restartu Unsloth.",
+        restartPending: "Změny se projeví po restartu Traccia Engine.",
         restartNow: "Restartovat nyní",
         loadError: "Nastavení vykreslování pomocí GPU se nepodařilo načíst.",
         saveError: "Nastavení vykreslování pomocí GPU se nepodařilo uložit.",
-        restartError: "Unsloth se nepodařilo restartovat.",
+        restartError: "Traccia Engine se nepodařilo restartovat.",
       },
       theme: {
         title: "Vizuální styl",
@@ -2880,7 +2880,7 @@ export const cs = {
       palette: {
         label: "Motiv",
         description:
-          "Barvy používané v celém Unsloth, ve světlém i tmavém režimu.",
+          "Barvy používané v celém Traccia Engine, ve světlém i tmavém režimu.",
         standard: "Standardní",
         moreThemes: "Další motivy",
       },
@@ -2974,7 +2974,7 @@ export const cs = {
         uiFontSize: {
           label: "Velikost písma rozhraní",
           description:
-            "Upravit základní velikost používanou v rozhraní Unsloth.",
+            "Upravit základní velikost používanou v rozhraní Traccia Engine.",
         },
         codeFontSize: {
           label: "Velikost písma kódu",
@@ -3007,7 +3007,7 @@ export const cs = {
       language: {
         title: "Jazyk",
         label: "Jazyk zobrazení",
-        description: "Jazyk, který Unsloth používá.",
+        description: "Jazyk, který Traccia Engine používá.",
         autoDetect: "Rozpoznat automaticky",
         search: "Hledat jazyky",
         noResults: "Žádné odpovídající jazyky",
@@ -3037,12 +3037,12 @@ export const cs = {
     },
     resources: {
       title: "Systém a modul",
-      description: "Sledujte hardware a úložiště tohoto serveru Unsloth.",
+      description: "Sledujte hardware a úložiště tohoto serveru Traccia Engine.",
       liveUpdates: "Živé aktualizace",
       floatingWindow: "Plovoucí okno",
       showFloatingWindow: "Zobrazit plovoucí okno",
       showFloatingWindowDescription:
-        "Zobrazovat využití CPU, RAM a GPU na obrazovce nad Unsloth.",
+        "Zobrazovat využití CPU, RAM a GPU na obrazovce nad Traccia Engine.",
       liveMonitor: {
         title: "Živé sledování",
         apiTitle: "Sledování API",
@@ -3057,15 +3057,15 @@ export const cs = {
         refreshRate: "Obnovovací frekvence",
         refreshRateDescription: "Jak často plovoucí monitor čte využití paměti a GPU, když je otevřený.",
         refreshEvery: "Každých {seconds} s",
-        unsloth: "Unsloth",
+        unsloth: "Traccia Engine",
         otherApps: "Ostatní aplikace",
         otherInUse: "Ostatní využití",
         freeLabel: "Volné",
-        unslothApp: "Aplikace Unsloth",
-        unslothShare: "Zobrazit podíl Unsloth",
-        unslothShareDescription: "Rozdělí paměť na to, co používá Unsloth, co používají ostatní aplikace a co je volné.",
+        unslothApp: "Aplikace Traccia Engine",
+        unslothShare: "Zobrazit podíl Traccia Engine",
+        unslothShareDescription: "Rozdělí paměť na to, co používá Traccia Engine, co používají ostatní aplikace a co je volné.",
         modelBreakdown: "Rozpis podle modelu",
-        modelBreakdownDescription: "Rozdělí část paměťového pruhu patřící Unsloth na jednotlivé načtené modely a zbytek aplikace.",
+        modelBreakdownDescription: "Rozdělí část paměťového pruhu patřící Traccia Engine na jednotlivé načtené modely a zbytek aplikace.",
         autoOpen: "Automaticky otevírat plovoucí sledování",
         autoOpenDescription: "Když dorazí provoz API, otevře malý panel.",
         cpu: "CPU",
@@ -3158,7 +3158,7 @@ export const cs = {
           hint: "Vyberte složku llama.cpp, která obsahuje llama-server, nebo sestavení, kde je v build/bin. Vlastní běhové prostředí se používá pro chat GGUF, embeddingy a podporované hlasové modely. Proměnné prostředí mají stále přednost.",
           automatic: "Automaticky (přibalené)",
           bundled:
-            "Používá běhové prostředí llama.cpp nainstalované aplikací Unsloth.",
+            "Používá běhové prostředí llama.cpp nainstalované aplikací Traccia Engine.",
           active:
             "Při příštím načtení modelu se použije váš vlastní llama-server.",
           environmentManaged: "Spravováno proměnnou prostředí {variable}.",
@@ -3186,7 +3186,7 @@ export const cs = {
           notInstalled:
             "Nebyla nalezena žádná spravovaná instalace llama.cpp, takže není co přepnout.",
           localLink:
-            "llama.cpp je místní adresář, který jste sami propojili, takže ho Unsloth nenahradí.",
+            "llama.cpp je místní adresář, který jste sami propojili, takže ho Traccia Engine nenahradí.",
           sourceBuild:
             "Tato llama.cpp byla sestavena ze zdrojového kódu, takže její backend odsud nelze přepnout.",
           customPath:
@@ -3222,12 +3222,12 @@ export const cs = {
         multiModelDescriptionAlways:
           "Načtení modelu nikdy neuvolní jiný. Model, který se nevejde, se nenačte. Automatické uvolnění při nečinnosti a trénování paměť uvolňují i nadále.",
         multiModelHint:
-          "Týká se modelů chatu, řeči, obrázků a videa. Každý načtený model chatu odpovídá na požadavky, které ho uvádějí. S více GPU se Unsloth snaží umístit nový model na GPU, které nepoužívá žádný jiný model. Volba „Když se vejdou“ ponechá asi 1 GB rezervu. Model načtený vedle ostatních dostane paměť, kterou nechají volnou, takže může začít s kratším kontextem. Volby „Když se vejdou“ a „Vždy“ nikdy neuvolní model na jiném GPU.",
+          "Týká se modelů chatu, řeči, obrázků a videa. Každý načtený model chatu odpovídá na požadavky, které ho uvádějí. S více GPU se Traccia Engine snaží umístit nový model na GPU, které nepoužívá žádný jiný model. Volba „Když se vejdou“ ponechá asi 1 GB rezervu. Model načtený vedle ostatních dostane paměť, kterou nechají volnou, takže může začít s kratším kontextem. Volby „Když se vejdou“ a „Vždy“ nikdy neuvolní model na jiném GPU.",
         allowOversizedLoad: "Povolit načítání příliš velkých modelů",
         allowOversizedLoadDescription:
           "Načítat modely obrázků a videa, i když kontrola paměti hlásí, že se nevejdou.",
         allowOversizedLoadHint:
-          "Platí tam, kde CPU a GPU sdílejí jeden fond paměti (Apple Silicon, integrovaná GPU). Unsloth odmítne načtení, když je jeho odhad vah modelu větší než paměť, která zbude po vyhrazení místa pro operační systém. Když je tato možnost zapnutá, o taková načtení se přesto pokusí. Odhad se může mýlit oběma směry: načtení příliš velkého modelu může selhat, spotřebovat veškerou paměť, způsobit, že počítač bude intenzivně swapovat nebo přestane reagovat, nebo zastavit Unsloth. Ve výchozím nastavení vypnuto.",
+          "Platí tam, kde CPU a GPU sdílejí jeden fond paměti (Apple Silicon, integrovaná GPU). Traccia Engine odmítne načtení, když je jeho odhad vah modelu větší než paměť, která zbude po vyhrazení místa pro operační systém. Když je tato možnost zapnutá, o taková načtení se přesto pokusí. Odhad se může mýlit oběma směry: načtení příliš velkého modelu může selhat, spotřebovat veškerou paměť, způsobit, že počítač bude intenzivně swapovat nebo přestane reagovat, nebo zastavit Traccia Engine. Ve výchozím nastavení vypnuto.",
         mediaIdleUnloadDescription:
           "Uvolnit VRAM uvolněním modelů obrázků a videa po tomto počtu sekund nečinnosti. 0 je ponechá načtené, minimum je 60.",
         mlockVetoed:
@@ -3287,7 +3287,7 @@ export const cs = {
           label: "Soubory mezipaměti",
           description:
             "V mezipamětích je {size}, z toho lze nyní vymazat {reclaimable}.",
-          hint: "Stažené balíčky, zkompilovaná jádra a mezipaměti přenosů, které Unsloth v případě potřeby znovu vytvoří. Stažené modely, projekty, chaty, nastavení a váš token Hugging Face se zde nikdy nevymažou.",
+          hint: "Stažené balíčky, zkompilovaná jádra a mezipaměti přenosů, které Traccia Engine v případě potřeby znovu vytvoří. Stažené modely, projekty, chaty, nastavení a váš token Hugging Face se zde nikdy nevymažou.",
           keywords:
             "mezipaměť mezipaměti vymazat vyčistit uvolnit místo disk cache caches purge prune clear clean free space uv pip npm bun triton inductor cuda numba matplotlib vllm zkompilované compiled xet dočasné temporary",
           measuring: "Měření velikosti mezipamětí...",
@@ -3309,7 +3309,7 @@ export const cs = {
           confirmDescription: "Uvolní se přibližně {size}.",
           confirmOneTitle: "Vymazat: {name}?",
           safety:
-            "Unsloth mezipaměť znovu vytvoří, až ji bude příště potřebovat. Stažených modelů, projektů, chatů, nastavení a vašeho tokenu Hugging Face se to nedotkne.",
+            "Traccia Engine mezipaměť znovu vytvoří, až ji bude příště potřebovat. Stažených modelů, projektů, chatů, nastavení a vašeho tokenu Hugging Face se to nedotkne.",
           hubCost:
             "Toto je mezipaměť modelů. Po jejím vymazání se tyto modely při příštím použití stáhnou znovu.",
           datasetsCost:
@@ -3332,7 +3332,7 @@ export const cs = {
             numba: "Mezipaměť kompilace Numba",
             matplotlib: "Mezipaměť písem Matplotlib",
             vllm: "Mezipaměť vLLM",
-            unslothCompiled: "Zkompilované moduly Unsloth",
+            unslothCompiled: "Zkompilované moduly Traccia Engine",
             hfXet: "Mezipaměť přenosů Hugging Face",
             hfAssets: "Mezipaměť prostředků Hugging Face",
             hfDatasets: "Mezipaměť datových sad Hugging Face",
@@ -3372,7 +3372,7 @@ export const cs = {
       vscodeNote:
         "Výjimkou je VS Code: tento příkaz přidá obsluhovaný model do seznamu modelů Copilot Chat ve VS Code (chatLanguageModels.json).",
       intro:
-        "propojí Claude Code, Codex, DeepSeek Harness, Hermes, OpenClaw, OpenCode a další agenty s modelem, který Unsloth obsluhuje místně, zcela offline. Spustí server kompatibilní s OpenAI a konfiguračních souborů vašeho agenta se nikdy nedotkne.",
+        "propojí Claude Code, Codex, DeepSeek Harness, Hermes, OpenClaw, OpenCode a další agenty s modelem, který Traccia Engine obsluhuje místně, zcela offline. Spustí server kompatibilní s OpenAI a konfiguračních souborů vašeho agenta se nikdy nedotkne.",
       readDocs: "Přečíst dokumentaci",
       copy: "Kopírovat",
       copied: "Zkopírováno",
@@ -3397,17 +3397,17 @@ export const cs = {
       agentDocs: "Otevřít dokumentaci k nastavení: {agent}",
       copyGeneratedCommand: "Kopírovat vygenerovaný příkaz",
       automaticSettingsNote:
-        "Pokud jste nenastavili žádné příznaky, Unsloth automaticky použije doporučené nastavení modelu.",
+        "Pokud jste nenastavili žádné příznaky, Traccia Engine automaticky použije doporučené nastavení modelu.",
       configurationNote:
         "Můžete také upravit libovolnou konfiguraci. Viz níže nebo",
       configurationDocs: "dokumentace",
       configurationFlagsSuffix: "s popisem příznaků.",
       modelNote:
-        "Claude Code a Codex vyžadují model GGUF obsluhovaný přes llama-server nebo model MLX. Ostatní agenti mohou používat i modely založené na transformers; odeberte --model, chcete-li použít model, který je už načtený v Unsloth.",
+        "Claude Code a Codex vyžadují model GGUF obsluhovaný přes llama-server nebo model MLX. Ostatní agenti mohou používat i modely založené na transformers; odeberte --model, chcete-li použít model, který je už načtený v Traccia Engine.",
       subagent: {
         title: "Použít místní model jako subagenta",
         description:
-          "Ponechte agenta {agent} na jeho současném modelu a vybrané úlohy delegujte na tento místní model Unsloth.",
+          "Ponechte agenta {agent} na jeho současném modelu a vybrané úlohy delegujte na tento místní model Traccia Engine.",
         setupCommand: "Příkaz pro nastavení",
         copySetupCommand: "Kopírovat příkaz pro nastavení subagenta",
         usagePrompt: "Pak v agentovi {agent} napište:",
@@ -3418,7 +3418,7 @@ export const cs = {
       quickstart: {
         title: "Sestavit příkaz",
         description:
-          "Spusťte agenta s modelem, který je aktuálně načtený v Unsloth. Nejprve načtěte model a pak nahraďte claude libovolným podporovaným agentem níže.",
+          "Spusťte agenta s modelem, který je aktuálně načtený v Traccia Engine. Nejprve načtěte model a pak nahraďte claude libovolným podporovaným agentem níže.",
         noneDetected:
           "Ve vaší proměnné PATH nebyla nalezena žádná rozhraní CLI podporovaných agentů.",
         installed: "Nainstalováno",
@@ -3438,9 +3438,9 @@ export const cs = {
       options: {
         title: "Běžné možnosti",
         description:
-          "Nejprve se zpracují příznaky Unsloth; vše, co nerozpozná, se předá přímo agentovi.",
+          "Nejprve se zpracují příznaky Traccia Engine; vše, co nerozpozná, se předá přímo agentovi.",
         model:
-          "Vybrat model. Bez --model použije unsloth start model, který je aktuálně načtený v Unsloth, a pokud žádný načtený není, skončí chybou.",
+          "Vybrat model. Bez --model použije unsloth start model, který je aktuálně načtený v Traccia Engine, a pokud žádný načtený není, skončí chybou.",
         contextLength:
           "Nastavit požadovanou délku kontextu (alias: --max-seq-length).",
         ggufVariant: "Zvolit variantu kvantizace GGUF.",
@@ -3449,10 +3449,10 @@ export const cs = {
         serve: "Zapnout nebo vypnout automatický místní server.",
         launch: "Spustit agenta, nebo jen vypsat příkaz a prostředí.",
         persist:
-          "Zachovat úložiště agenta spravované aplikací Unsloth mezi běhy.",
+          "Zachovat úložiště agenta spravované aplikací Traccia Engine mezi běhy.",
         asSubagent:
-          "Ponechat nadřazeného agenta na jeho současném modelu a zaregistrovat Unsloth jako místního subagenta (Claude Code, Codex, OpenCode a Pi).",
-        apiKey: "Zadat váš klíč API Unsloth (nebo nastavit UNSLOTH_API_KEY).",
+          "Ponechat nadřazeného agenta na jeho současném modelu a zaregistrovat Traccia Engine jako místního subagenta (Claude Code, Codex, OpenCode a Pi).",
+        apiKey: "Zadat váš klíč API Traccia Engine (nebo nastavit UNSLOTH_API_KEY).",
         reasoning:
           "Používat v chatu uvažování: on, off nebo auto. Auto se řídí šablonou chatu modelu, což obvykle znamená zapnuto.",
         reasoningEffort:
@@ -3460,14 +3460,14 @@ export const cs = {
         yolo: "Přeskočit výzvy ke schválení. Používejte jen v důvěryhodných prostředích.",
       },
       remote: {
-        title: "Připojit se ke vzdálenému Unsloth",
+        title: "Připojit se ke vzdálenému Traccia Engine",
         description:
-          "Chcete-li unsloth start nasměrovat na instanci Unsloth běžící jinde, nastavte před spuštěním tyto proměnné (nebo přímo předejte --api-key):",
+          "Chcete-li unsloth start nasměrovat na instanci Traccia Engine běžící jinde, nastavte před spuštěním tyto proměnné (nebo přímo předejte --api-key):",
       },
       passthrough: {
         title: "Předávání argumentů agentovi",
         description:
-          "Argumenty za příznaky Unsloth se předají samotnému agentovi, takže nativní příkazy jako resume fungují i nadále:",
+          "Argumenty za příznaky Traccia Engine se předají samotnému agentovi, takže nativní příkazy jako resume fungují i nadále:",
       },
       dryRun: {
         title: "Náhled bez spuštění",
@@ -3569,9 +3569,9 @@ export const cs = {
         "posouvání posunout automaticky sledovat dole skok streamování generování zámek ruční scroll autoscroll auto-scroll follow stick bottom jump streaming generating viewport lock hold auto manual",
       replyNotification: "Upozornit na dokončení odpovědi",
       replyNotificationDescription:
-        "Zobrazit systémové oznámení, když se odpověď dokončí, zatímco je Unsloth minimalizovaný nebo na pozadí.",
+        "Zobrazit systémové oznámení, když se odpověď dokončí, zatímco je Traccia Engine minimalizovaný nebo na pozadí.",
       replyNotificationBlocked:
-        "Oznámení jsou blokována. Povolte je pro Unsloth v nastavení prohlížeče nebo systému a zkuste to znovu.",
+        "Oznámení jsou blokována. Povolte je pro Traccia Engine v nastavení prohlížeče nebo systému a zkuste to znovu.",
       replyNotificationKeywords:
         "oznámení upozornění hotovo dokončeno připraveno odpověď pozadí minimalizováno zvuk notify notification alert done finished complete ready response reply background minimized desktop sound",
       showLinkPreviews: "Náhledy odkazů",
@@ -3641,7 +3641,7 @@ export const cs = {
       toolResultLimitDescription:
         "Počet znaků jednoho výsledku nástroje Python, Terminál nebo MCP, který model přečte. Výchozí hodnota je {count}.",
       toolResultLimitHint:
-        "Delší výstup Pythonu a terminálu se uloží do souboru, který model může číst po částech. Vyšší limit platí pro modely běžící v Unsloth a malá kontextová okna stále dostanou méně. Modely API si ponechají výchozí hodnotu, pokud ji nesnížíte.",
+        "Delší výstup Pythonu a terminálu se uloží do souboru, který model může číst po částech. Vyšší limit platí pro modely běžící v Traccia Engine a malá kontextová okna stále dostanou méně. Modely API si ponechají výchozí hodnotu, pokud ji nesnížíte.",
       toolResultLimitDefault: "{count} (výchozí)",
       toolResultLimitLocked: "Nastaveno pomocí UNSLOTH_TOOL_RESULT_MAX_CHARS",
       toolResultLimitLoadError: "Délku výstupu nástroje se nepodařilo načíst.",
@@ -3771,7 +3771,7 @@ export const cs = {
       importFailed: "Import se nezdařil.",
       importFromSource: "Importovat z {source}",
       importFromSourceDescription:
-        "Zkopírujte své konverzace ze zdroje {source} do Unsloth, seskupené podle projektu, do kterého patří.",
+        "Zkopírujte své konverzace ze zdroje {source} do Traccia Engine, seskupené podle projektu, do kterého patří.",
       importingAction: "Importování...",
       importedSourceOneChat:
         "Byla importována 1 konverzace ze zdroje {source}.",
@@ -3997,12 +3997,12 @@ export const cs = {
     remoteLan: {
       title: "Vzdálený přístup a LAN",
       description:
-        "Přistupujte k tomuto Unsloth z dalších zařízení přes místní síť nebo dočasnou veřejnou adresu URL.",
+        "Přistupujte k tomuto Traccia Engine z dalších zařízení přes místní síť nebo dočasnou veřejnou adresu URL.",
     },
     apiKeys: {
       title: "API",
       description:
-        "Přistupujte k Unsloth přes API kompatibilní s OpenAI a Anthropic.",
+        "Přistupujte k Traccia Engine přes API kompatibilní s OpenAI a Anthropic.",
       readDocs: "Přečíst dokumentaci API",
       noAccess: "Zatím žádný přístup k API.",
       accessTokens: "Přístupové tokeny",
@@ -4023,7 +4023,7 @@ export const cs = {
       expiresInDaysHint: "Platnost vyprší za {n} d.",
       accessFull: "Plný přístup",
       accessInference: "Pouze inference",
-      accessFullHint: "Může používat celé API Unsloth včetně načítání, stahování a mazání modelů",
+      accessFullHint: "Může používat celé API Traccia Engine včetně načítání, stahování a mazání modelů",
       accessInferenceHint: "Může chatovat s načtenými modely a vypsat je, ale nemůže načítat, uvolňovat ani stahovat modely ani měnit nastavení",
       accessInferenceBadge: "Inference",
       accessError: "Přístup tohoto klíče se nepodařilo změnit",
@@ -4049,7 +4049,7 @@ export const cs = {
       osWindows: "Windows",
       secureHttps: "Zabezpečené HTTPS",
       secureHttpsHint:
-        "Port na adrese 0.0.0.0 je stále dosažitelný odkudkoli. Pro úplné zabezpečení spusťte Unsloth s parametrem --secure, aby byl zpřístupněn pouze tento odkaz HTTPS.",
+        "Port na adrese 0.0.0.0 je stále dosažitelný odkudkoli. Pro úplné zabezpečení spusťte Traccia Engine s parametrem --secure, aby byl zpřístupněn pouze tento odkaz HTTPS.",
       copyTunnelUrl: "Kopírovat URL tunelu",
       copySnippet: "Kopírovat ukázku",
       copy: "Kopírovat",
@@ -4194,36 +4194,36 @@ export const cs = {
       mcp: {
         title: "Přístup agentů (MCP)",
         description:
-          "Umožněte agentům pro programování, jako jsou Claude Code a Codex, používat Unsloth přes MCP.",
+          "Umožněte agentům pro programování, jako jsou Claude Code a Codex, používat Traccia Engine přes MCP.",
         enable: "Povolit připojení agentů",
         enableDescription:
-          "Obsluhuje /mcp/ pro požadavky, které obsahují klíč API Unsloth.",
+          "Obsluhuje /mcp/ pro požadavky, které obsahují klíč API Traccia Engine.",
         lockedByEnv: "Nastaveno proměnnou {name}.",
         loadError: "Nastavení přístupu agentů se nepodařilo načíst.",
         saveError: "Nastavení přístupu agentů se nepodařilo uložit.",
         agent: "Agent",
         exportKeyHint:
-          "Před spuštěním agenta nastavte {name} na klíč API Unsloth.",
+          "Před spuštěním agenta nastavte {name} na klíč API Traccia Engine.",
         configFileHint: "Přidejte toto do souboru {path}.",
         keywords:
           "mcp model context protocol agents agenti claude codex tools nástroje",
       },
     },
     mcp: {
-      title: "Unsloth MCP",
-      keyHint: "Agenti se přihlašují pomocí API klíče Unsloth.",
+      title: "Traccia Engine MCP",
+      keyHint: "Agenti se přihlašují pomocí API klíče Traccia Engine.",
       createKey: "Vytvořit API klíč",
       tools: {
         title: "Nástroje",
         count: "Zapnuto {on} z {total}",
         choose: "Vybrat nástroje",
-        dialogTitle: "Nástroje Unsloth MCP",
+        dialogTitle: "Nástroje Traccia Engine MCP",
         allTools: "Všechny nástroje",
         selectAll: "Vybrat vše",
         selectNone: "Nevybrat nic",
         description:
           "Každý zapnutý nástroj přidává k tomu, co agenti čtou před začátkem, takže vypněte ty, které nepotřebujete. Agenti vypnutý nástroj nikdy nevidí a jeho volání jsou odmítnuta. Už připojení agenti uvidí změnu po opětovném připojení.",
-        saveError: "Nastavení nástrojů Unsloth MCP se nepodařilo uložit.",
+        saveError: "Nastavení nástrojů Traccia Engine MCP se nepodařilo uložit.",
         chatNote: "Chat nikdy nedostane {tools}.",
         groups: {
           models: "Modely",
@@ -4296,7 +4296,7 @@ export const cs = {
       title: "O aplikaci",
       description:
         "Dokumentace, poznámky k verzi, zpětná vazba a informace o sestavení.",
-      studioVersion: "Verze Unsloth",
+      studioVersion: "Verze Traccia Engine",
       packageVersion: "Verze balíčku",
       desktopAppVersion: "Verze desktopové aplikace",
       desktopAppVersionUnavailable: "Nedostupné",
@@ -4309,7 +4309,7 @@ export const cs = {
       engines: {
         title: "Moduly",
         description:
-          "Běhová prostředí, která Unsloth používá ke spouštění modelů. Aktualizace se instalují na pozadí, bez restartu.",
+          "Běhová prostředí, která Traccia Engine používá ke spouštění modelů. Aktualizace se instalují na pozadí, bez restartu.",
         updatesLabel: "Aktualizace modulů",
         notInstalled: "Nenainstalováno",
         available: "K dispozici: {version}",
@@ -4318,7 +4318,7 @@ export const cs = {
         checking: "Hledání aktualizací…",
         checkFailed:
           "Aktualizace se nepodařilo zkontrolovat. Zkuste to později.",
-        unsupported: "Moduly této instalace jsou spravovány mimo Unsloth.",
+        unsupported: "Moduly této instalace jsou spravovány mimo Traccia Engine.",
         checkForUpdates: "Zkontrolovat aktualizace",
         update: "Aktualizovat",
         updating: "Aktualizace…",
@@ -4340,26 +4340,26 @@ export const cs = {
       reportIssue: "Nahlásit problém",
       license: {
         sectionTitle: "Licence",
-        studioLabel: "Unsloth",
+        studioLabel: "Traccia Engine",
         studioLicense: "AGPL-3.0",
         studioDescription: "Open source pod licencí GNU AGPL v3.0.",
-        libraryLabel: "Unsloth Core",
+        libraryLabel: "Traccia Engine Core",
         libraryLicense: "Apache-2.0",
         libraryDescription: "Licencováno pod Apache 2.0.",
       },
       dangerZone: "Nebezpečná zóna",
-      shutDownStudio: "Vypnout Unsloth",
-      shutDownStudioDescription: "Zastaví server Unsloth a ukončí vaši relaci.",
+      shutDownStudio: "Vypnout Traccia Engine",
+      shutDownStudioDescription: "Zastaví server Traccia Engine a ukončí vaši relaci.",
       shutDown: "Vypnout",
       update: {
-        title: "Aktualizovat Unsloth",
+        title: "Aktualizovat Traccia Engine",
         commandText: "Text: {label}",
         copied: "Zkopírováno",
         copyCommand: "Kopírovat příkaz",
         commandCopied: "Zkopírováno: {label}",
         copyNamedCommand: "Kopírovat: {label}",
-        checkingInstall: "Zjišťování, jak byl Unsloth nainstalován...",
-        installIntro: "Instalace nebo aktualizace Unsloth:",
+        checkingInstall: "Zjišťování, jak byl Traccia Engine nainstalován...",
+        installIntro: "Instalace nebo aktualizace Traccia Engine:",
         localUpdateHeading: "Místní aktualizace",
         installCommandUnix: "Instalační příkaz pro macOS/Linux",
         installCommandWindows: "Instalační příkaz pro Windows",
@@ -4373,7 +4373,7 @@ export const cs = {
           "Byla zjištěna instalace ze zdrojového kódu nebo balíčku VCS. Přeinstalujte z původní místní cesty nebo adresy URL Git.",
         repoCheckoutFallback:
           "Pokud stále máte klon repozitáře, spusťte z něj místní instalátor:",
-        restartAfterUpdate: "Po aktualizaci Unsloth restartujte.",
+        restartAfterUpdate: "Po aktualizaci Traccia Engine restartujte.",
         desktopReady: "Aktualizace desktopové aplikace",
         desktopReadyDescription:
           "Zkontrolujte, zda je k dispozici novější verze desktopové aplikace.",
@@ -4383,7 +4383,7 @@ export const cs = {
         desktopAvailableDescription:
           "Aktualizujte nyní; po dokončení se desktopová aplikace restartuje.",
         desktopExternalServer:
-          "Připojeno k serveru Unsloth na portu {port}, který tato aplikace nespustila, například `unsloth studio` v terminálu. Zastavte ho tam, kde byl spuštěn, potom aplikaci ukončete a znovu otevřete, aby se aktualizovala.",
+          "Připojeno k serveru Traccia Engine na portu {port}, který tato aplikace nespustila, například `unsloth studio` v terminálu. Zastavte ho tam, kde byl spuštěn, potom aplikaci ukončete a znovu otevřete, aby se aktualizovala.",
         desktopManualInstall:
           "Otevřete stránku vydání a nainstalujte nejnovější balíček pro Linux.",
         desktopCheckFailed: "Aktualizace se nepodařilo zkontrolovat",
@@ -4391,7 +4391,7 @@ export const cs = {
           "Zkontrolujte připojení a zkuste to znovu.",
         desktopCurrent: "Desktopová aplikace je aktuální",
         desktopCurrentDescription:
-          "Unsloth bude aktualizace dál kontrolovat automaticky.",
+          "Traccia Engine bude aktualizace dál kontrolovat automaticky.",
         checkForUpdates: "Zkontrolovat aktualizace",
         checkAgain: "Zkontrolovat znovu",
         retryCheck: "Zkusit znovu",
@@ -4399,7 +4399,7 @@ export const cs = {
         updateNow: "Aktualizovat nyní",
         openReleasePage: "Otevřít stránku vydání",
         unknownInstall:
-          "Nepodařilo se zjistit, jak byl Unsloth nainstalován. U instalací instalátorem nebo z PyPI použijte výše uvedené příkazy.",
+          "Nepodařilo se zjistit, jak byl Traccia Engine nainstalován. U instalací instalátorem nebo z PyPI použijte výše uvedené příkazy.",
         localCheckout:
           "U instalací z místního klonu repozitáře spusťte místní instalátor z tohoto klonu:",
         docs: "Dokumentace k instalaci:",
@@ -5050,7 +5050,7 @@ export const cs = {
         decisionColumnsMissing:
           "Rozhodovací modely potřebují sloupce state, questions a gold (nebo answers). Chybí: {columns}.",
         decisionOwnerOnly:
-          "Rozhodovací modely může dolaďovat pouze vlastník Unsloth.",
+          "Rozhodovací modely může dolaďovat pouze vlastník Traccia Engine.",
         hfDatasetRequired: "Nejprve vyberte datovou sadu z Hugging Face.",
         hfDatasetSplitRequired:
           "Nejprve vyberte nebo zadejte trénovací rozdělení.",
@@ -5059,7 +5059,7 @@ export const cs = {
       },
       startFailed: "Trénování se nepodařilo spustit",
       startUnconfirmed:
-        "Unsloth nemohl potvrdit, zda se trénování spustilo. Stav se kontroluje na pozadí.",
+        "Traccia Engine nemohl potvrdit, zda se trénování spustilo. Stav se kontroluje na pozadí.",
       stopFailed: "Trénování se nepodařilo zastavit",
       trainingStillActiveTitle: "Trénování stále probíhá",
       stopBeforeConfig:
@@ -5355,7 +5355,7 @@ export const cs = {
     clearSearch: "Vymazat hledání",
     readOnlyClaude:
       "Jen pro čtení: nalezeno v ~/.claude/skills. Soubor upravte tam.",
-    readOnlyBundled: "Jen pro čtení: přibaleno k Unsloth.",
+    readOnlyBundled: "Jen pro čtení: přibaleno k Traccia Engine.",
     readOnlyLinked:
       "Jen pro čtení: tato položka je odkaz. Soubory upravte v jejich umístění.",
     characters: "Znaky: {count}",
@@ -5372,7 +5372,7 @@ export const cs = {
     sectionClaudeHint:
       "Nalezeno v ~/.claude/skills. Zde jen pro čtení; soubory upravte tam.",
     sectionBundled: "Přibalené",
-    sectionBundledHint: "Dodáváno s Unsloth. Jen pro čtení.",
+    sectionBundledHint: "Dodáváno s Traccia Engine. Jen pro čtení.",
     linked: "Odkaz",
     discardTitle: "Zahodit změny?",
     discardDescription: "Neuložené úpravy dovednosti {name} budou ztraceny.",
@@ -5600,16 +5600,16 @@ export const cs = {
       modelLoaded: "Aktuálně načtený model",
       modelOnDevice: "V tomto zařízení",
       modelNote:
-        "Pokud tento model při spuštění úlohy nebude načtený, Unsloth se nejprve zeptá.",
+        "Pokud tento model při spuštění úlohy nebude načtený, Traccia Engine se nejprve zeptá.",
       modelNoteAllowed:
-        "Tento model se načte jen tehdy, když Unsloth nepoužíváte, a pak se obnoví původní stav.",
+        "Tento model se načte jen tehdy, když Traccia Engine nepoužíváte, a pak se obnoví původní stav.",
       modelEmpty:
         "Chcete-li vybrat jiný, stáhněte model v Centru modelů nebo přidejte připojení.",
       modelMissing: "{model} (není v tomto zařízení)",
       modelIncompatible: "{model} (nepodporuje textový výstup)",
       allowLoad: "Přepnout automaticky, když nejsem u počítače",
       allowLoadHint:
-        "Když je úloha na řadě a vy jste Unsloth 5 minut nepoužili, načte se tento model bez ptaní, úloha se spustí a pak se přepne zpět na váš původní model. Pokud v tu dobu Unsloth používáte nebo trénujete, běh se přeskočí a váš model zůstane beze změny. Když je volba vypnutá, Unsloth se před načtením zeptá.",
+        "Když je úloha na řadě a vy jste Traccia Engine 5 minut nepoužili, načte se tento model bez ptaní, úloha se spustí a pak se přepne zpět na váš původní model. Pokud v tu dobu Traccia Engine používáte nebo trénujete, běh se přeskočí a váš model zůstane beze změny. Když je volba vypnutá, Traccia Engine se před načtením zeptá.",
       reasoning: "Úroveň přemýšlení",
       reasoningDefault: "Výchozí",
       reasoningOff: "Vypnuto",
@@ -5630,12 +5630,12 @@ export const cs = {
       modelLoadFailed:
         "Model úlohy se nepodařilo načíst. Ověřte, že je stále stažený v Centru modelů.",
       modelBusy:
-        "Přeskočeno, protože jste právě používali Unsloth; váš model zůstal beze změny.",
+        "Přeskočeno, protože jste právě používali Traccia Engine; váš model zůstal beze změny.",
       connectionUnavailable:
         "Připojení úlohy chybí nebo je vypnuté. Zkontrolujte ho v části Připojení.",
       timeout: "Odpověď modelu trvala příliš dlouho.",
       cancelled: "Běh byl zastaven před dokončením.",
-      interrupted: "Unsloth se zavřel dříve, než běh skončil.",
+      interrupted: "Traccia Engine se zavřel dříve, než běh skončil.",
       empty: "Model vrátil prázdnou odpověď.",
       unknown: "Běh selhal.",
       saveFailed: "Úlohu se nepodařilo uložit",
@@ -5647,7 +5647,7 @@ export const cs = {
       title: "Načíst model {model}?",
       description:
         "Úloha „{title}“ běží na modelu {model}, který není načtený. Spuštěním se model {model} načte do jejího dokončení a pak se obnoví původní stav.",
-      always: "Už se neptat. Přepínat jen tehdy, když Unsloth nepoužívám.",
+      always: "Už se neptat. Přepínat jen tehdy, když Traccia Engine nepoužívám.",
       notNow: "Teď ne",
       load: "Načíst a spustit",
     },
@@ -5659,7 +5659,7 @@ export const cs = {
       view: "Zobrazit",
     },
     notificationBody:
-      "Vaše naplánovaná úloha byla dokončena. Odpověď si přečtete v Unsloth.",
+      "Vaše naplánovaná úloha byla dokončena. Odpověď si přečtete v Traccia Engine.",
   },
   library: {
     tabs: {
@@ -5824,7 +5824,7 @@ export const cs = {
         "Zde se zobrazuje řeč, hudba a stopy, které vytvoříte na stránce Zvuk.",
       modelsTitle: "Zatím žádné doladěné modely",
       modelsDescription:
-        "Zde se zobrazují modely, které v Unsloth natrénujete nebo exportujete.",
+        "Zde se zobrazují modely, které v Traccia Engine natrénujete nebo exportujete.",
       createFolder: "Vytvořit složku",
       generateImage: "Generovat obrázek",
       generateVideo: "Generovat video",
@@ -6317,7 +6317,7 @@ export const cs = {
     signInToChange:
       "Chcete-li změnit heslo, přihlaste se jednou pomocí výchozích přihlašovacích údajů.",
     alreadyUpdated: "Heslo již bylo změněno. Použijte přihlašovací obrazovku.",
-    busy: "Unsloth je zaneprázdněn. Zkuste to za chvíli znovu.",
+    busy: "Traccia Engine je zaneprázdněn. Zkuste to za chvíli znovu.",
     updateFailed: "Změna hesla se nezdařila.",
     loadFailed: "Načtení se nezdařilo.",
     failed: "Ověření se nezdařilo.",
@@ -6406,7 +6406,7 @@ export const cs = {
   },
   desktopStartup: {
     checking: "Kontrola...",
-    installPrompt: "Chcete-li nainstalovat Unsloth, klikněte na Začít.",
+    installPrompt: "Chcete-li nainstalovat Traccia Engine, klikněte na Začít.",
     getStarted: "Začít",
     chatOnly: "Pouze chat: menší instalace, bez trénování",
     installLocation: "Umístění instalace:",
@@ -6425,7 +6425,7 @@ export const cs = {
       preparingDetail: "Zjišťuje se, co tento počítač potřebuje.",
       downloading: "Stahování požadovaných součástí...",
       downloadingDetail: "Vytváření místního prostředí.",
-      installing: "Instalace Unsloth...",
+      installing: "Instalace Traccia Engine...",
       installingDetail: "Nastavování místních nástrojů AI...",
       finishing: "Dokončování nastavení...",
       finishingDetail: "Vše se připravuje.",
@@ -6450,7 +6450,7 @@ export const cs = {
       upgradeFailed: "Přechod na úplnou instalaci se nezdařil",
       updateFailed: "Aktualizace se nezdařila",
     },
-    closing: "Zavírání Unsloth Desktop...",
+    closing: "Zavírání Traccia Engine...",
     closingDetail: "Vypínání backendu.",
     diskFull: "Nedostatek místa na disku",
     setupFailed: "Při nastavení došlo k problému",
@@ -6461,7 +6461,7 @@ export const cs = {
       packages: "Je třeba nainstalovat tyto systémové balíčky:",
       allow: "Povolit",
     },
-    starting: "Spouštění Unsloth...",
+    starting: "Spouštění Traccia Engine...",
     loadingProjects: "Načítání projektů...",
     loadingModels: "Načítání modelů...",
     nearlyDone: "Téměř hotovo...",
@@ -6493,7 +6493,7 @@ export const cs = {
     banner: {
       dismiss: "Zavřít oznámení o aktualizaci aplikace",
       failedTitle: "Aktualizace aplikace se nezdařila",
-      newVersion: "Nová verze Unsloth",
+      newVersion: "Nová verze Traccia Engine",
       backendRecovered: "Backend se obnovil. Diagnostika je stále k dispozici.",
       linuxManual:
         "Chcete-li nainstalovat balíček pro Linux, otevřete stránku vydání na GitHubu",
@@ -6550,8 +6550,8 @@ export const cs = {
     bundleTitle: "Aktualizace běhových prostředí: {count}",
     newBackend: "Nový backend běhového prostředí",
     newUpdate: "Nová aktualizace běhového prostředí",
-    hideUpdate: "Skrýt aktualizaci {component} do dalšího spuštění Unsloth",
-    hideUpdates: "Skrýt aktualizace {components} do dalšího spuštění Unsloth",
+    hideUpdate: "Skrýt aktualizaci {component} do dalšího spuštění Traccia Engine",
+    hideUpdates: "Skrýt aktualizace {components} do dalšího spuštění Traccia Engine",
     whatsNew: "Co je nového",
     hideWhatsNew: "Skrýt novinky",
     later: "Později",
@@ -6615,7 +6615,7 @@ export const cs = {
     },
   },
   onboarding: {
-    dialogTitle: "Nastavení Unsloth",
+    dialogTitle: "Nastavení Traccia Engine",
     close: "Zavřít",
     back: "Zpět",
     continue: "Pokračovat",
@@ -6623,7 +6623,7 @@ export const cs = {
     getStarted: "Začít",
     progress: "Krok {current} z {total}",
     welcome: {
-      title: "Vítejte v Unsloth",
+      title: "Vítejte v Traccia Engine",
       titleName: "Vítejte, {name}",
       body: "Spouštějte a trénujte otevřené modely přímo na svém počítači.",
     },

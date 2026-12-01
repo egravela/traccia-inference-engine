@@ -1,0 +1,36 @@
+/* Brand La Traccia su Unsloth Studio. Fonte: design-system-traccia. */
+@font-face {
+	font-family: "Archivo";
+	font-weight: 400 800;
+	font-display: swap;
+	src: url("/fonts/traccia/archivo-latin-var.woff2") format("woff2");
+}
+@font-face {
+	font-family: "IBM Plex Mono";
+	font-weight: 400;
+	font-display: swap;
+	src: url("/fonts/traccia/ibm-plex-mono-latin-400.woff2") format("woff2");
+}
+@font-face {
+	font-family: "IBM Plex Mono";
+	font-weight: 600;
+	font-display: swap;
+	src: url("/fonts/traccia/ibm-plex-mono-latin-600.woff2") format("woff2");
+}
+
+/* html:root vince su :root e su html.client-mac senza !important */
+html:root {
+	--font-sans-default: "Archivo", system-ui, sans-serif;
+	--font-sans: var(--font-sans-default);
+	--font-heading: "Archivo", system-ui, sans-serif;
+	--font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+.tr-wordmark {
+	font-family: "Archivo", system-ui, sans-serif;
+	font-weight: 800;
+	font-size: calc(15px * var(--ui-font-scale, 1));
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--foreground);
+}

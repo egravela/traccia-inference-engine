@@ -73,7 +73,7 @@ export const he = {
     materialLiquid3d: "Liquid Glass 3D",
     materialMacos: "זכוכית המערכת של macOS",
     materialMacosNote: "משתמש בחומר החלון השקוף-למחצה של macOS, כך ששולחן העבודה נראה מבעדו.",
-    materialNativeFailed: "גרסה זו של Unsloth Desktop לא יכולה להשתמש בחומר של macOS. עדכנו את האפליקציה כדי להפעיל אותו.",
+    materialNativeFailed: "גרסה זו של Traccia Engine לא יכולה להשתמש בחומר של macOS. עדכנו את האפליקציה כדי להפעיל אותו.",
     glassTheme: "ערכת נושא זכוכית",
     materialStyle: "סגנון",
     materialMenus: "תפריטי זכוכית",
@@ -87,18 +87,18 @@ export const he = {
   },
 
   linkMenu: {
-    openInBrowser: "פתח בדפדפן של Unsloth",
+    openInBrowser: "פתח בדפדפן של Traccia Engine",
     openExternal: "פתח בדפדפן חיצוני",
     copyLink: "העתק קישור",
     saveLinkAs: "שמור קישור בשם…",
-    alwaysInBrowser: "פתח תמיד קישורים בדפדפן של Unsloth",
+    alwaysInBrowser: "פתח תמיד קישורים בדפדפן של Traccia Engine",
     linkCopied: "הקישור הועתק",
     copyFailed: "ההעתקה נכשלה.",
     saveFailed: "שמירת הקובץ נכשלה.",
     openFile: "פתח קובץ",
     openDefaultApp: "פתח באפליקציית ברירת המחדל",
     openWith: "פתח באמצעות",
-    unslothBrowser: "הדפדפן של Unsloth",
+    unslothBrowser: "הדפדפן של Traccia Engine",
     newChat: "צ'אט חדש",
     browserTab: "כרטיסיית דפדפן חדשה",
     saveAs: "שמור בשם…",
@@ -179,21 +179,21 @@ export const he = {
       siteInvalid: "יש להזין אתר כמו example.com או *.example.com.",
     },
     agent: {
-      working: "Unsloth גולש בכרטיסייה הזו",
-      waiting: "Unsloth צריך את התשובה שלך בדפדפן עבור {chat}",
+      working: "Traccia Engine גולש בכרטיסייה הזו",
+      waiting: "Traccia Engine צריך את התשובה שלך בדפדפן עבור {chat}",
       otherChat: "צ׳אט אחר",
       show: "הצג",
       stop: "עצירה",
       allow: "אישור",
       deny: "דחייה",
       ask: {
-        open: "לאפשר ל-Unsloth לפתוח את {host}?",
-        signIn: "לאפשר ל-Unsloth להתחבר ל-{host}?",
-        submit: "לאפשר ל-Unsloth לשלוח את הטופס הזה ב-{host}?",
-        click: "לאפשר ל-Unsloth ללחוץ על „{name}” ב-{host}?",
-        history: "לאפשר ל-Unsloth לקרוא את היסטוריית הגלישה?",
-        script: "לאפשר ל-Unsloth להריץ את הסקריפט הזה ב-{host}?",
-        pointer: "לאפשר ל-Unsloth ללחוץ על חלקים ללא תווית ב-{host}, כמו קנבס?",
+        open: "לאפשר ל-Traccia Engine לפתוח את {host}?",
+        signIn: "לאפשר ל-Traccia Engine להתחבר ל-{host}?",
+        submit: "לאפשר ל-Traccia Engine לשלוח את הטופס הזה ב-{host}?",
+        click: "לאפשר ל-Traccia Engine ללחוץ על „{name}” ב-{host}?",
+        history: "לאפשר ל-Traccia Engine לקרוא את היסטוריית הגלישה?",
+        script: "לאפשר ל-Traccia Engine להריץ את הסקריפט הזה ב-{host}?",
+        pointer: "לאפשר ל-Traccia Engine ללחוץ על חלקים ללא תווית ב-{host}, כמו קנבס?",
       },
       step: {
         open: "פותח את {detail}",
@@ -296,7 +296,7 @@ export const he = {
     openLinksSettingDescription:
       "היכן נפתחים קישורים בצ'אט: בדפדפן ברירת המחדל שלך, או בכרטיסייה בדפדפן שליד השיחה. קישורים לכתובות מקומיות נפתחים תמיד בדפדפן ברירת המחדל.",
     linkDestinationDefault: "דפדפן ברירת המחדל",
-    linkDestinationPanel: "הדפדפן של Unsloth",
+    linkDestinationPanel: "הדפדפן של Traccia Engine",
     openFilesSetting: "פתיחת קבצים בדפדפן",
     openFilesSettingDescription:
       "מסמכים שאתה מצרף, כגון PDF, קובצי Office, HTML וטקסט, נפתחים בכרטיסיית דפדפן שליד השיחה במקום בחלון תצוגה מקדימה.",
@@ -341,7 +341,7 @@ export const he = {
     importBookmarksDoneOne: "יובאה {count} סימנייה.",
     importBookmarksDoneMany: "יובאו {count} סימניות.",
     importBookmarksNone: "אין סימניות חדשות בקובץ הזה.",
-    importBookmarksPartial: "יובאו {count}, אבל עוד {leftOut} לא נכנסו: Unsloth שומר עד {max} סימניות.",
+    importBookmarksPartial: "יובאו {count}, אבל עוד {leftOut} לא נכנסו: Traccia Engine שומר עד {max} סימניות.",
     importBookmarksFailed: "לא ניתן לקרוא את הקובץ. בחרו קובץ HTML של סימניות שיוצא מדפדפן.",
     downloadsTitle: "הורדות",
     askWhereToSaveSetting: "לשאול היכן לשמור כל קובץ",
@@ -384,7 +384,7 @@ export const he = {
     importHistoryDoneOne: "יובא ביקור {count}.",
     importHistoryDoneMany: "יובאו {count} ביקורים.",
     importHistoryNone: "אין ביקורים חדשים בקובץ הזה.",
-    importHistoryPartial: "יובאו {count}, אבל {leftOut} ביקורים ישנים יותר הושמטו: הם מעבר לתקופה או למספר הביקורים ש־Unsloth שומר.",
+    importHistoryPartial: "יובאו {count}, אבל {leftOut} ביקורים ישנים יותר הושמטו: הם מעבר לתקופה או למספר הביקורים ש־Traccia Engine שומר.",
     importHistoryFailed: "לא ניתן לקרוא את הקובץ. יש לבחור קובץ History.json שיוצא מ־Safari או מ־Google Takeout.",
     downloadSiteAllow: "תמיד לאפשר",
     downloadSiteAllowAll: "לאפשר גם תוכנות",
@@ -425,7 +425,7 @@ export const he = {
     annotationScreenshotsNever: "לעולם לא לכלול",
     clearDataSetting: "ניקוי נתוני גלישה",
     clearDataSettingDescription:
-      "נקה את היסטוריית הגלישה, היסטוריית ההורדות והדפים השמורים במטמון. הדפים שומרים קובצי Cookie ונתוני אתרים רק עד לטעינה מחדש של Unsloth.",
+      "נקה את היסטוריית הגלישה, היסטוריית ההורדות והדפים השמורים במטמון. הדפים שומרים קובצי Cookie ונתוני אתרים רק עד לטעינה מחדש של Traccia Engine.",
     manage: "ניהול",
     fullView: {
       enter: "עבור לתצוגה מלאה",
@@ -539,7 +539,7 @@ export const he = {
       pathCopied: "הנתיב הועתק",
       openFailed: "לא ניתן לפתוח את {name}.",
       wrap: "גלישת שורות",
-      reactNeedsNode: "תצוגות מקדימות של React דורשות Node.js 20.19 ומעלה. התקן אותו אם הוא חסר, ואז הרץ שוב את ההתקנה של Unsloth.",
+      reactNeedsNode: "תצוגות מקדימות של React דורשות Node.js 20.19 ומעלה. התקן אותו אם הוא חסר, ואז הרץ שוב את ההתקנה של Traccia Engine.",
       reactFailed: "לא ניתן היה להכין את התצוגה המקדימה. הרץ אותה שוב כדי לנסות שוב.",
     },
     pages: {
@@ -622,7 +622,7 @@ export const he = {
         "{host} מבקש מהמבקרים להוכיח שהם בני אדם, דבר שהתצוגה המובנית לא יכולה לעשות כאן. פתח אותו בדפדפן שלך במקום זאת.",
       botCheckDescriptionWeb:
         "{host} מבקש מהמבקרים להוכיח שהם בני אדם, דבר שהתצוגה המובנית לא יכולה לעשות כאן. פתח אותו בדפדפן שלך, או ב{app}, שיכולה לפתוח אותו.",
-      desktopApp: "אפליקציית Unsloth לשולחן העבודה",
+      desktopApp: "אפליקציית Traccia Engine לשולחן העבודה",
       resubmit:
         "דף זה התקבל מטופס. טעינה חוזרת תשלח את הטופס שוב, מה שעלול לחזור על הפעולה שביצע.",
       upload:
@@ -642,7 +642,7 @@ export const he = {
       blocked:
         "לא ניתן לפתוח כתובת זו בחלונית הדפדפן. היא פותחת רק אתרים ציבוריים.",
       blockedLocal: "לא ניתן לפתוח כאן את הכתובת המקומית הזו. הקלד אותה בשורת הכתובת כדי לפתוח אותה.",
-      studioAddress: "זו הכתובת של Unsloth עצמו, ולכן לא ניתן לפתוח אותה בחלונית הדפדפן.",
+      studioAddress: "זו הכתובת של Traccia Engine עצמו, ולכן לא ניתן לפתוח אותה בחלונית הדפדפן.",
       clearDataSettingDescription:
         "נקה את היסטוריית הגלישה, היסטוריית ההורדות, הדפים השמורים במטמון וקובצי ה-Cookie ונתוני האתרים שהדפים שומרים, מה שינתק אותך מאתרים.",
       clearDataDescription:
@@ -671,15 +671,15 @@ export const he = {
       anyApp: "שימוש במחשב",
       anyAppDescription: "לאפשר למודלים לראות את המסך ולשלוט ב<b>עכבר ובמקלדת</b>. צ'אטים מבקשים אישור לפני שהם מתחילים, לפני שימוש ביישום חדש ולפני כל פעולה מסוכנת. צילומי המסך נשלחים למודל שאיתו משוחחים.",
       browser: "דפדפן",
-      desktopOnlyDescription: "שימוש במחשב פועל באפליקציית Unsloth למחשב. פתחו שם את ההגדרות האלה כדי להפעיל אותו.",
-      browserDescription: "לאפשר למודלים לפתוח דפים בחלונית הדפדפן של Unsloth, לקרוא אותם וללחוץ ולהקליד בשבילך.",
+      desktopOnlyDescription: "שימוש במחשב פועל באפליקציית Traccia Engine למחשב. פתחו שם את ההגדרות האלה כדי להפעיל אותו.",
+      browserDescription: "לאפשר למודלים לפתוח דפים בחלונית הדפדפן של Traccia Engine, לקרוא אותם וללחוץ ולהקליד בשבילך.",
       screen: "לראות את המסך",
       screenDescription: "macOS מבקש זאת תחת \"Screen & System Audio Recording\".",
       input: "להשתמש בעכבר ובמקלדת",
       inputDescription: "macOS מבקש זאת תחת \"נגישות\".",
       allowed: "מותר",
       allow: "לאפשר",
-      restartNote: "אחרי שמאשרים את שניהם בהגדרות המערכת, יש להפעיל מחדש את Unsloth.",
+      restartNote: "אחרי שמאשרים את שניהם בהגדרות המערכת, יש להפעיל מחדש את Traccia Engine.",
       coordinates: "איך המודל מצביע",
       coordinatesDescription: "המצב האוטומטי בוחר לפי משפחת המודל. כדאי לשנות אם הלחיצות נוחתות במקום הלא נכון.",
       coordinatesAuto: "אוטומטי",
@@ -740,7 +740,7 @@ export const he = {
     seedHelp: "קובע את הזרע האקראי של המנוע. צ'אטים במקביל עדיין יכולים לשנות תשובות שנדגמו.",
     default: "ברירת מחדל",
     installRequired: "נדרשת התקנה",
-    ownerRequired: "בקש מבעל Unsloth להתקין מנוע זה.",
+    ownerRequired: "בקש מבעל Traccia Engine להתקין מנוע זה.",
     cancelInstall: "בטל התקנה",
     installed: "מותקנת גרסה {version}",
     repair: "תיקון",
@@ -754,8 +754,8 @@ export const he = {
     confirm: "להתקין את {engine} {version}? ההורדה עשויה להגיע לכמה גיגה-בייט.",
     confirmSized: "להתקין את {engine} {version}? הורדה של כ-{size}.",
     wslSetup:
-      "ב-Windows, {engine} פועל בסביבת WSL2 פרטית ש-Unsloth מגדיר. תופיע בקשת מנהל אחת, וייתכן שיידרש אתחול.",
-    wslReady: "ב-Windows, {engine} פועל בתוך סביבת WSL2 הפרטית של Unsloth.",
+      "ב-Windows, {engine} פועל בסביבת WSL2 פרטית ש-Traccia Engine מגדיר. תופיע בקשת מנהל אחת, וייתכן שיידרש אתחול.",
+    wslReady: "ב-Windows, {engine} פועל בתוך סביבת WSL2 הפרטית של Traccia Engine.",
     wslRestart:
       "הפעל מחדש את Windows כדי לסיים את הפעלת WSL2, ולאחר מכן לחץ שוב על התקנה.",
     background: "ההתקנה פועלת ברקע.",
@@ -778,11 +778,11 @@ export const he = {
     copied: "הפקודה הועתקה",
     copyFailed: "העתקת הפקודה נכשלה",
     copiedRunIt:
-      "הפקודה הועתקה. הרץ אותה בטרמינל במחשב שמריץ את Unsloth, ואז עבור לרמה גבוהה.",
-    ownerOnly: "רק הבעלים יכול להתקין אותו, מהמחשב שבו פועל Unsloth.",
+      "הפקודה הועתקה. הרץ אותה בטרמינל במחשב שמריץ את Traccia Engine, ואז עבור לרמה גבוהה.",
+    ownerOnly: "רק הבעלים יכול להתקין אותו, מהמחשב שבו פועל Traccia Engine.",
     windowsNote:
       "נדרש שלב מנהל מערכת לאחר כל הפעלה מחדש. MXC הוא תצוגה מקדימה ואינו גבול אבטחה.",
-    running: "מגדיר. אשר את בקשת הסיסמה או המנהל במחשב שבו פועל Unsloth…",
+    running: "מגדיר. אשר את בקשת הסיסמה או המנהל במחשב שבו פועל Traccia Engine…",
     succeeded: "ארגז החול של מערכת ההפעלה מוכן. רמת ארגז החול הגבוהה מופעלת.",
     stillUnavailable:
       "ההגדרה הסתיימה, אך ארגז החול של מערכת ההפעלה עדיין לא עובר את הבדיקה.",
@@ -1020,7 +1020,7 @@ export const he = {
       troubleshooting: "פתרון בעיות",
       systemStatus: "מצב המערכת",
       sendFeedback: "שליחת משוב",
-      about: "אודות Unsloth",
+      about: "אודות Traccia Engine",
     },
     find: {
       label: "חיפוש בדף",
@@ -1040,7 +1040,7 @@ export const he = {
     },
     beta: "בטא",
     brand: "unsloth",
-    product: "Unsloth",
+    product: "Traccia Engine",
     accountMenu: "תפריט חשבון {name}",
     updateAvailable: "עדכון זמין",
     resize: {
@@ -1049,7 +1049,7 @@ export const he = {
       drag: "גרור כדי לשנות גודל",
     },
     aria: {
-      home: "דף הבית של Unsloth",
+      home: "דף הבית של Traccia Engine",
       closeSidebar: "סגור סרגל צד",
       openSidebar: "פתח סרגל צד",
       resizeSidebar: "שנה גודל או כווץ את סרגל הצד",
@@ -1287,7 +1287,7 @@ export const he = {
       signInNameSave: "שמירת השם",
       title: "חשבונות",
       description:
-        "צור חשבונות Unsloth פרטיים. משתמשים חדשים יתחברו באמצעות קוד הגדרה חד-פעמי ויבחרו סיסמה.",
+        "צור חשבונות Traccia Engine פרטיים. משתמשים חדשים יתחברו באמצעות קוד הגדרה חד-פעמי ויבחרו סיסמה.",
       username: "שם משתמש",
       create: "צור חשבון",
       createDescription: "שתף קוד הגדרה כדי שיוכלו לבחור סיסמה משלהם.",
@@ -1340,7 +1340,7 @@ export const he = {
     title: "הגדרות",
     dialog: {
       title: "הגדרות",
-      description: "נהל את העדפות Unsloth שלך.",
+      description: "נהל את העדפות Traccia Engine שלך.",
       closeAriaLabel: "סגור הגדרות",
       searchPlaceholder: "חיפוש בהגדרות…",
       searchNoResults: "לא נמצאו הגדרות.",
@@ -1385,7 +1385,7 @@ export const he = {
       showGeneratedMedia: "מדיה שנוצרה",
       showGeneratedMediaDescription:
         "תמונות, סרטונים ואודיו מהדפים 'תמונות', 'וידאו' ו'אודיו'.",
-      showFineTunesDescription: "מודלים שאימנת או ייצאת ב-Unsloth.",
+      showFineTunesDescription: "מודלים שאימנת או ייצאת ב-Traccia Engine.",
       deletingSection: "מחיקה",
       confirmDelete: "בקש אישור לפני מחיקה",
       confirmDeleteDescription: "שאל לפני מחיקת קבצים ותיקיות מהספרייה.",
@@ -1409,14 +1409,14 @@ export const he = {
       storageError: "לא ניתן לקרוא את אחסון הספרייה.",
       locationsSection: "קבצים בדיסק",
       locationsDescription:
-        "היכן Unsloth שומר כל סוג קובץ. תיקיות הספרייה הן תוויות בתוך Unsloth, לא תיקיות בדיסק. מודלים מכוונים וייצואים נשארים במקומם, כי האימון והצ'אטים מפנים אליהם לפי נתיב.",
+        "היכן Traccia Engine שומר כל סוג קובץ. תיקיות הספרייה הן תוויות בתוך Traccia Engine, לא תיקיות בדיסק. מודלים מכוונים וייצואים נשארים במקומם, כי האימון והצ'אטים מפנים אליהם לפי נתיב.",
       locationUploads: "העלאות לספרייה",
       locationExports: "ייצואים",
       revealFailed: "לא ניתן לפתוח את מנהל הקבצים",
       locationReset: "איפוס",
       locationMoveTitle: "העברת {name} לתיקייה חדשה",
       locationMoveDescription:
-        "בחר תיקייה כלשהי. אם כבר יש בה קבצים, Unsloth ייצור בתוכה תיקייה משלו. כל מה שכבר נמצא כאן יועבר גם הוא.",
+        "בחר תיקייה כלשהי. אם כבר יש בה קבצים, Traccia Engine ייצור בתוכה תיקייה משלו. כל מה שכבר נמצא כאן יועבר גם הוא.",
       locationMoveAction: "העבר לכאן",
       locationMoving: "מעביר את {name}…",
       locationMoved: "{name} הועבר",
@@ -1526,7 +1526,7 @@ export const he = {
         },
         logOut: {
           label: "התנתק",
-          description: "התנתק מ-Unsloth",
+          description: "התנתק מ-Traccia Engine",
         },
         approveToolRequest: {
           label: "אשר בקשה",
@@ -1744,14 +1744,14 @@ export const he = {
       osIsolation: "ארגז החול של מערכת ההפעלה ({backend})",
       softwareSafeguards: "אמצעי הגנה בתוכנה",
       noReason:
-        "עדיין אין כאן ארגז חול של מערכת ההפעלה שעובד, ולכן Unsloth בודק כל קריאה בנפרד.",
+        "עדיין אין כאן ארגז חול של מערכת ההפעלה שעובד, ולכן Traccia Engine בודק כל קריאה בנפרד.",
       runsInCmd:
         "רץ ב-cmd.exe, כי Git Bash אינו יכול לפעול בארגז החול של Windows.",
       loadError: "טעינת מצב ארגז החול נכשלה",
       saveError: "שמירת הגדרת ארגז החול נכשלה",
       prepareError: "הכנת מחשב זה נכשלה",
       unsupported:
-        "שרת Unsloth זה עדיין אינו מדווח על מצב ארגז החול. עדכן את Unsloth כדי לנהל אותו כאן.",
+        "שרת Traccia Engine זה עדיין אינו מדווח על מצב ארגז החול. עדכן את Traccia Engine כדי לנהל אותו כאן.",
       windowsSection: "ארגז החול של Windows (תצוגה מקדימה)",
       windowsDescription:
         "ארגז החול MXC של Microsoft. הוא משתמש בקונטיינר המובנה ב-Windows, ובגרסאות Windows בלעדיו, בארגז חול חלופי.",
@@ -1764,11 +1764,11 @@ export const he = {
         "לגרסאות Windows ללא הקונטיינר המובנה. Python ו-Terminal יוכלו אז לשנות קבצים רק בתיקיית הצ'אט.",
       optInNotNeeded: "לא נדרש במחשב זה, כי הקונטיינר המובנה עובד.",
       disclosure:
-        "ארגז החול החלופי דורש שלב חד-פעמי של מנהל מערכת, 'הכן מחשב זה', שיש לחזור עליו אחרי כל הפעלה מחדש. בזמן שכלי רץ, Unsloth מעניק לו גישה זמנית לתיקיות שהוא צריך. MXC עדיין בתצוגה מקדימה, ואינו גבול אבטחה.",
+        "ארגז החול החלופי דורש שלב חד-פעמי של מנהל מערכת, 'הכן מחשב זה', שיש לחזור עליו אחרי כל הפעלה מחדש. בזמן שכלי רץ, Traccia Engine מעניק לו גישה זמנית לתיקיות שהוא צריך. MXC עדיין בתצוגה מקדימה, ואינו גבול אבטחה.",
       lockedDacl: "הוגדר על ידי UNSLOTH_MXC_ALLOW_DACL_FALLBACK",
       grantsLabel: "הפעלה מהירה יותר של כלים",
       grantsDescription:
-        "שומר גישת קריאה בלבד לתיקיות זמן הריצה של Unsloth בין קריאות. כשהאפשרות כבויה, כל קריאה מתחילה כמה שניות לאט יותר.",
+        "שומר גישת קריאה בלבד לתיקיות זמן הריצה של Traccia Engine בין קריאות. כשהאפשרות כבויה, כל קריאה מתחילה כמה שניות לאט יותר.",
       lockedGrants: "הוגדר על ידי UNSLOTH_MXC_PERSISTENT_READ_GRANTS",
       memoryLabel: "מגבלת זיכרון",
       memoryDescription: "הזיכרון המרבי שקריאת Python או Terminal אחת בארגז החול יכולה לשריין. חל מהקריאה הבאה. ברירת המחדל היא {defaultSize} GB.",
@@ -1790,7 +1790,7 @@ export const he = {
       prepDeclined: "בקשת ההרשאה של מנהל המערכת נדחתה.",
       prepFailed: "ההכנה נכשלה.",
       setupLabel: "ארגז החול של מערכת ההפעלה",
-      setupCommandHint: "הרץ את זה במחשב שמריץ את Unsloth:",
+      setupCommandHint: "הרץ את זה במחשב שמריץ את Traccia Engine:",
       macosBuiltIn: "ל-macOS יש ארגז חול מובנה, כך שאין צורך להתקין דבר.",
       setupKeywords:
         "install setup bubblewrap bwrap seatbelt mxc sudo pkexec apparmor uac התקנה הגדרה",
@@ -1818,13 +1818,13 @@ export const he = {
       levelHigh: "גבוהה",
       levelLow: "נמוכה",
       levelHighShort: "מוסיף בידוד מערכת הפעלה ל-Python ולטרמינל",
-      editorMcpWarning: "{name} MCP מריץ קוד עם ההרשאות של האפליקציה מחוץ לארגז החול של Unsloth, גם כאשר רמת ארגז החול גבוהה. הקוד יכול לגשת לקבצים מחוץ לפרויקט שלך.",
+      editorMcpWarning: "{name} MCP מריץ קוד עם ההרשאות של האפליקציה מחוץ לארגז החול של Traccia Engine, גם כאשר רמת ארגז החול גבוהה. הקוד יכול לגשת לקבצים מחוץ לפרויקט שלך.",
       levelLowShort: "תוכנה בלבד. קוד מסוכן שואל קודם",
       levelFullAccessNote:
         "גישה מלאה מכבה את ארגז החול. הגדרה זו חלה שוב כאשר תבחר רמה אחרת.",
       learnMore: "מידע נוסף",
       managedNote:
-        "הבעלים של שרת Unsloth זה מגדיר את ארגז החול של מערכת ההפעלה.",
+        "הבעלים של שרת Traccia Engine זה מגדיר את ארגז החול של מערכת ההפעלה.",
       trustedFoldersTitle: "תיקיות מהימנות",
       trustedFoldersLabel: "הרצה בלי לשאול",
       trustedFoldersDescription: "Python והטרמינל יכולים לקרוא ולהריץ קבצים בתיקיות האלה בלי לבקש אישור, רק בצ'אטים שלך. כתיבה אליהן עדיין מבקשת אישור. תיקייה אחת בכל שורה.",
@@ -1836,7 +1836,7 @@ export const he = {
       trustedFoldersInvalidPathError: "לא ניתן להוסיף תיקיות שהנתיב שלהן מכיל מעברי שורה או רווחים בתחילה או בסוף.",
     },
     debugging: {
-      description: "קרא את יומני Unsloth בלי לצאת מהאפליקציה.",
+      description: "קרא את יומני Traccia Engine בלי לצאת מהאפליקציה.",
       logSection: "קובץ יומן",
       source: "קובץ יומן",
       sourceHint:
@@ -1882,9 +1882,9 @@ export const he = {
       openLogsFolderFailed: "לא ניתן לפתוח את תיקיית היומנים.",
       exportFailed: "לא ניתן להוריד את היומנים.",
       exportTooOld:
-        "גרסת ה-backend של Unsloth הפועלת ישנה מדי לייצוא יומנים. עדכן אותה והפעל מחדש.",
+        "גרסת ה-backend של Traccia Engine הפועלת ישנה מדי לייצוא יומנים. עדכן אותה והפעל מחדש.",
       exportForbidden:
-        "הורדת כל היומנים דורשת הפעלת Unsloth מחוברת. מפתח API אינו מספיק.",
+        "הורדת כל היומנים דורשת הפעלת Traccia Engine מחוברת. מפתח API אינו מספיק.",
       keywords:
         "debug debugging log logs error errors crash traceback stack trace troubleshoot diagnostics failed באג ניפוי שגיאות שגיאה קריסה תקלה",
     },
@@ -1894,15 +1894,15 @@ export const he = {
       dictation: {
         audioUploadTitle: "הכתבה מהקלטה",
         audioUploadDescription:
-          "הדפדפן שלך דורש חיבור מאובטח (HTTPS) כדי להקליט ישירות ב-Unsloth. בחיבור HTTP זה, השתמש במקליט של הטלפון או בחר הקלטה שמורה במקום. שרת Unsloth שלך יתמלל את האודיו ויוסיף את הטקסט להודעה שלך.",
+          "הדפדפן שלך דורש חיבור מאובטח (HTTPS) כדי להקליט ישירות ב-Traccia Engine. בחיבור HTTP זה, השתמש במקליט של הטלפון או בחר הקלטה שמורה במקום. שרת Traccia Engine שלך יתמלל את האודיו ויוסיף את הטקסט להודעה שלך.",
         audioUploadChooseFile: "בחר הקלטה",
         audioUploadRecord: "הקלט אודיו",
         audioUploadIphoneHint:
           "ב-iPhone, שמור הקלטה מ-Voice Memos או מאפליקציית הקלטה אחרת, ולאחר מכן בחר אותה כאן.",
         audioUploadServerModelNote:
-          "הקלטה זו משתמשת במודל המקומי שמוצג למעלה בשרת Unsloth, גם אם ההכתבה הרגילה משתמשת במנוע אחר.",
+          "הקלטה זו משתמשת במודל המקומי שמוצג למעלה בשרת Traccia Engine, גם אם ההכתבה הרגילה משתמשת במנוע אחר.",
         audioUploadAutomatic: "אוטומטי",
-        audioUploadModelReady: "מוכן בשרת Unsloth זה",
+        audioUploadModelReady: "מוכן בשרת Traccia Engine זה",
         audioUploadRetryTitle: "לא ניתן לתמלל את {file}",
         audioUploadRetry: "נסה לתמלל שוב",
         audioUploadChooseModel: "בחר מודל מקומי לזיהוי דיבור בהגדרות הקול.",
@@ -2002,7 +2002,7 @@ export const he = {
           "אפשר גישה למיקרופון כדי להציג את שמות ההתקנים",
         allowMicrophone: "אפשר מיקרופון",
         micAccessBlocked:
-          "הגישה למיקרופון נחסמה. אשר גישה למיקרופון עבור דף Unsloth זה, ולאחר מכן נסה שוב.",
+          "הגישה למיקרופון נחסמה. אשר גישה למיקרופון עבור דף Traccia Engine זה, ולאחר מכן נסה שוב.",
         micAccessBlockedDesktop:
           "הגישה למיקרופון נחסמה. נסה שוב ובחר 'אפשר', או הפעל את המיקרופון בהגדרות הפרטיות של המערכת.",
         micAccessUnsupported: "הגישה למיקרופון אינה נתמכת בדפדפן או בהקשר זה.",
@@ -2073,7 +2073,7 @@ export const he = {
         engineSystemDescription: "קולות מובנים במכשיר",
         engineStudioDescription: "מדבר באמצעות מודל שנטען באודיו › טקסט לדיבור",
         engineSystem: "קולות מערכת",
-        engineStudio: "מודל Unsloth",
+        engineStudio: "מודל Traccia Engine",
         engineCustom: "נקודת קצה מותאמת אישית",
         engineCustomDescription:
           "שרת TTS תואם OpenAI מהחיבורים שלך (למשל Kokoro)",
@@ -2110,7 +2110,7 @@ export const he = {
     },
     general: {
       title: "כללי",
-      description: "העדפות גלובליות עבור Unsloth.",
+      description: "העדפות גלובליות עבור Traccia Engine.",
       account: "חשבון",
       huggingFaceToken: "טוקן Hugging Face",
       huggingFaceTokenDescription: "משמש לטעינת מודלים מוגבלים ולהעלאת תוצרים.",
@@ -2120,7 +2120,7 @@ export const he = {
       checkingToken: "בודק טוקן...",
       tokenValidated: "הטוקן אומת בהצלחה",
       password: "סיסמה",
-      passwordDescription: "שנה את הסיסמה עבור חשבון Unsloth זה.",
+      passwordDescription: "שנה את הסיסמה עבור חשבון Traccia Engine זה.",
       passwordDialog: {
         trigger: "שנה סיסמה",
         title: "שנה סיסמה",
@@ -2129,7 +2129,7 @@ export const he = {
         setTrigger: "הגדר סיסמה מרוחקת",
         setTitle: "הגדר סיסמה מרוחקת",
         setDescription:
-          "בחר את הסיסמה שבאמצעותה דפדפנים מרוחקים יתחברו כ-unsloth (לפחות {minLength} תווים). אפליקציית Unsloth Desktop תמשיך להתחבר אוטומטית.",
+          "בחר את הסיסמה שבאמצעותה דפדפנים מרוחקים יתחברו כ-unsloth (לפחות {minLength} תווים). אפליקציית Traccia Engine תמשיך להתחבר אוטומטית.",
         setSubmit: "הגדר סיסמה",
         setting: "מגדיר...",
         setDone: "הסיסמה הוגדרה.",
@@ -2152,7 +2152,7 @@ export const he = {
       mlWarmup: {
         sectionTitle: "ביצועים בעת ההפעלה",
         description: "הכן את התכונות שנבחרו לשימוש ראשון מהיר יותר. כל האפשרויות כבויות כברירת מחדל. האפשרויות עשויות לטעון תלויות משותפות ולהשתמש ביותר RAM במצב סרק.",
-        restartRequired: "השינויים יחולו לאחר הפעלה מחדש של Unsloth.",
+        restartRequired: "השינויים יחולו לאחר הפעלה מחדש של Traccia Engine.",
         hardwareLabel: "זיהוי חומרה",
         hardwareDescription: "זהה מעבדי GPU והכן את PyTorch.",
         textLabel: "מודלי טקסט",
@@ -2229,7 +2229,7 @@ export const he = {
           "kv cache context swap resume image video מטמון הקשר החלפה המשך תמונה וידאו",
         apiOnly: "פרוק רק מודלים שנטענו על ידי ה-API",
         apiOnlyDescription:
-          "פריקה בחוסר פעילות תשאיר מודל שטענת מ-Unsloth בזיכרון, ותשחרר רק מודלים שנטענו בעקבות בקשת API.",
+          "פריקה בחוסר פעילות תשאיר מודל שטענת מ-Traccia Engine בזיכרון, ותשחרר רק מודלים שנטענו בעקבות בקשת API.",
       },
       modelAliases: {
         sectionTitle: "כינויים למודלים (OpenAI API)",
@@ -2322,17 +2322,17 @@ export const he = {
       },
       startup: {
         sectionTitle: "הפעלה",
-        launchAtLogin: "הפעל את Unsloth בעת כניסה למערכת",
+        launchAtLogin: "הפעל את Traccia Engine בעת כניסה למערכת",
         launchAtLoginDescription:
-          "הפעל את Unsloth ברקע בעת ההתחברות למחשב. הוא יישאר בשורת התפריטים או במגש המערכת עד שתפתח אותו.",
+          "הפעל את Traccia Engine ברקע בעת ההתחברות למחשב. הוא יישאר בשורת התפריטים או במגש המערכת עד שתפתח אותו.",
         closeToTray: "סגור למגש המערכת",
         closeToTrayDescription:
-          "השאר את Unsloth והשרת שלו פועלים ברקע בעת סגירת החלון הראשי.",
+          "השאר את Traccia Engine והשרת שלו פועלים ברקע בעת סגירת החלון הראשי.",
         closeToTraySaveError: "עדכון הגדרת הסגירה למגש המערכת נכשל.",
 
         menuBarIcon: "הצג בשורת התפריטים",
         menuBarIconDescription:
-          "הצג את סמל Unsloth בשורת התפריטים של macOS. כשהוא מוסתר, Unsloth נשאר ב-Dock במקום זאת, גם כשהוא מופעל בכניסה למערכת.",
+          "הצג את סמל Traccia Engine בשורת התפריטים של macOS. כשהוא מוסתר, Traccia Engine נשאר ב-Dock במקום זאת, גם כשהוא מופעל בכניסה למערכת.",
         menuBarIconSaveError: "עדכון הגדרת סמל שורת התפריטים נכשל.",
         loadError: "טעינת הגדרת ההפעלה בכניסה למערכת נכשלה.",
         saveError: "עדכון הגדרת ההפעלה בכניסה למערכת נכשל.",
@@ -2341,7 +2341,7 @@ export const he = {
         sectionTitle: "חשמל",
         keepAwake: "השארת המחשב ער",
         keepAwakeDescription:
-          "מונע מהמחשב לעבור למצב שינה מעצמו כל עוד Unsloth פועל. המסך עדיין יכול לכבות.",
+          "מונע מהמחשב לעבור למצב שינה מעצמו כל עוד Traccia Engine פועל. המסך עדיין יכול לכבות.",
         keepAwakeKeywords: "שינה השהיה המתנה חשמל sleep caffeinate",
         loadError: "טעינת ההגדרה של השארת המחשב ער נכשלה.",
         saveError: "עדכון ההגדרה של השארת המחשב ער נכשל.",
@@ -2351,10 +2351,10 @@ export const he = {
         sourceDescription:
           "המקום שבו מאגר המודלים מחפש ומוריד. בחר ModelScope אם Hugging Face חסום או איטי ברשת שלך.",
         sourceFallback:
-          "לא ניתן היה להפעיל את ModelScope, ולכן נעשה שימוש ב-Hugging Face. בדוק את היומנים של Unsloth.",
+          "לא ניתן היה להפעיל את ModelScope, ולכן נעשה שימוש ב-Hugging Face. בדוק את היומנים של Traccia Engine.",
         autoSourceTitle: "מקור המודלים הוחלף ל-ModelScope",
         autoSourceDescription:
-          "Hugging Face איטי או חסום לעיתים קרובות באזור שלך, ולכן Unsloth מוריד כעת מודלים מ-ModelScope.",
+          "Hugging Face איטי או חסום לעיתים קרובות באזור שלך, ולכן Traccia Engine מוריד כעת מודלים מ-ModelScope.",
         autoSourceAction: "פתח את הגדרות מקור המודלים",
         sectionTitle: "מאגר המודלים",
         endpoint: "נקודת קצה של Hugging Face",
@@ -2470,7 +2470,7 @@ export const he = {
         menuSubtitle: "מפעיל את חיפוש הקבצים",
         device: "התקן הטמעה",
         deviceDescription:
-          "היכן רץ מודל ההטמעה, לכל המודלים. GPU מאנדקס אוספי מסמכים גדולים מהר יותר, אבל משאיר חלק מה-VRAM בשימוש עד ש-Unsloth מופעל מחדש.",
+          "היכן רץ מודל ההטמעה, לכל המודלים. GPU מאנדקס אוספי מסמכים גדולים מהר יותר, אבל משאיר חלק מה-VRAM בשימוש עד ש-Traccia Engine מופעל מחדש.",
         deviceAuto: "אוטומטי",
         deviceCpu: "CPU",
         deviceGpu: "GPU",
@@ -2531,19 +2531,19 @@ export const he = {
         action: "אפס העדפות",
         confirmTitle: "לאפס את כל ההעדפות המקומיות?",
         confirmDescription:
-          "מנקה העדפות מקומיות בלבד וטוען מחדש את Unsloth. צ'אטים, גישת API והגדרות השמורות במסד הנתונים יישמרו.",
+          "מנקה העדפות מקומיות בלבד וטוען מחדש את Traccia Engine. צ'אטים, גישת API והגדרות השמורות במסד הנתונים יישמרו.",
         confirmAction: "אפס וטען מחדש",
       },
     },
     profile: {
       title: "חשבון",
-      description: "כיצד הפרופיל שלך מופיע ב-Unsloth.",
+      description: "כיצד הפרופיל שלך מופיע ב-Traccia Engine.",
       changePicture: "שנה תמונת פרופיל",
       uploadPhoto: "העלה תמונה",
       removePhoto: "הסר",
       pictureOptions: "אפשרויות תמונת פרופיל",
       displayName: "שם תצוגה",
-      nickname: "איך תרצה ש-Unsloth יפנה אליך?",
+      nickname: "איך תרצה ש-Traccia Engine יפנה אליך?",
       nicknamePlaceholder: "כינוי",
       nicknameSaved: "הכינוי המועדף נשמר",
       avatarShape: "צורת תמונת פרופיל",
@@ -2574,12 +2574,12 @@ export const he = {
       stats: {
         title: "הנתונים שלך",
         subtitle:
-          "כל המידע למטה מחושב מההיסטוריה המקומית שלך. שום מידע אינו נאסף או נשלח ל-Unsloth.",
+          "כל המידע למטה מחושב מההיסטוריה המקומית שלך. שום מידע אינו נאסף או נשלח ל-Traccia Engine.",
         retry: "נסה שוב",
         exportCsv: "ייצוא ל-CSV",
         exportError: "לא ניתן לייצא את השימוש בטוקנים",
         privacyNote:
-          "הסטטיסטיקות מחושבות מצ'אטים מקומיים, שימוש ב-API והיסטוריית אימונים המאוחסנת בהתקנת Unsloth שלך. פרומפטים, תשובות ומפתחות API אינם נשמרים לעולם לצורך סטטיסטיקות. שום דבר אינו נשלח ל-Unsloth או לצד שלישי כלשהו.",
+          "הסטטיסטיקות מחושבות מצ'אטים מקומיים, שימוש ב-API והיסטוריית אימונים המאוחסנת בהתקנת Traccia Engine שלך. פרומפטים, תשובות ומפתחות API אינם נשמרים לעולם לצורך סטטיסטיקות. שום דבר אינו נשלח ל-Traccia Engine או לצד שלישי כלשהו.",
         emptyChats:
           "אין עדיין שימוש בצ'אט או ב-API. התחל שיחה או בצע בקשת API מקומית מאומתת והסטטיסטיקות יופיעו כאן.",
         lifetimeTokens: "סך כל הטוקנים",
@@ -2611,7 +2611,7 @@ export const he = {
         tokensIn: "טוקנים שנשלחו",
         tokensOut: "טוקנים שנוצרו",
         totalTokens: "סה״כ טוקנים",
-        studioChatTokens: "טוקנים של Unsloth Chat",
+        studioChatTokens: "טוקנים של Traccia Engine Chat",
         apiTokens: "טוקנים של API",
         cachedTokens: "טוקנים במטמון",
         cachedValue: "{tokens} ({percent}% מהקלט)",
@@ -2642,7 +2642,7 @@ export const he = {
     },
     appearance: {
       title: "מראה",
-      description: "כיצד Unsloth נראה במכשיר זה.",
+      description: "כיצד Traccia Engine נראה במכשיר זה.",
       themeFile: {
         title: "קובץ ערכת נושא",
         importLabel: "ייבוא ערכת נושא",
@@ -2670,7 +2670,7 @@ export const he = {
         undone: "המראה הקודם שוחזר",
         undoneWithoutBackground: "המראה הקודם שוחזר, אבל לא ניתן היה להחזיר את תמונת הרקע.",
         fileTooLarge: "הקובץ גדול מדי מכדי להיות ערכת נושא.",
-        fileInvalid: "הקובץ הזה אינו ערכת נושא תקינה של Unsloth.",
+        fileInvalid: "הקובץ הזה אינו ערכת נושא תקינה של Traccia Engine.",
         change: {
           palette: "ערכת צבעים",
           colors: "צבעים וניגודיות",
@@ -2683,7 +2683,7 @@ export const he = {
           background: "תמונת רקע",
         },
         warning: {
-          newerVersion: "נוצר בגרסה חדשה יותר של Unsloth. הגדרות שהגרסה הזו לא מכירה דולגו.",
+          newerVersion: "נוצר בגרסה חדשה יותר של Traccia Engine. הגדרות שהגרסה הזו לא מכירה דולגו.",
           unknownPalette: "ערכת צבעים לא מוכרת „{palette}“, תיעשה שימוש בסטנדרטית במקומה.",
           unknown: "דולגה הגדרה לא מוכרת: {path}",
           invalid: "הוחלף ערך לא תקין: {path}",
@@ -2694,22 +2694,22 @@ export const he = {
       gpuRendering: {
         sectionTitle: "רינדור",
         label: "רינדור ב-GPU",
-        description: "ציור Unsloth באמצעות כרטיס המסך. מצב אוטומטי משתמש בו במקומות שבהם ידוע שהוא עובד. השינויים יחולו אחרי ש-Unsloth יופעל מחדש.",
+        description: "ציור Traccia Engine באמצעות כרטיס המסך. מצב אוטומטי משתמש בו במקומות שבהם ידוע שהוא עובד. השינויים יחולו אחרי ש-Traccia Engine יופעל מחדש.",
         auto: "אוטומטי",
         on: "מופעל",
         off: "כבוי",
-        oldWebkitWarning: "WebKitGTK {version} ב-Wayland: רינדור ב-GPU עלול לקרוס בהפעלה על NVIDIA עם קנה מידה חלקי (WebKit bug 280210). אם זה קורה, Unsloth חוזר מעצמו לרינדור ב-CPU. ב-WebKitGTK 2.50.4 לא נמדדה שום האצה (8 fps בשני המקרים), ולכן לא מומלץ לבחור כאן במצב מופעל.",
+        oldWebkitWarning: "WebKitGTK {version} ב-Wayland: רינדור ב-GPU עלול לקרוס בהפעלה על NVIDIA עם קנה מידה חלקי (WebKit bug 280210). אם זה קורה, Traccia Engine חוזר מעצמו לרינדור ב-CPU. ב-WebKitGTK 2.50.4 לא נמדדה שום האצה (8 fps בשני המקרים), ולכן לא מומלץ לבחור כאן במצב מופעל.",
         oldDriverWarning:
-          "מנהל התקן NVIDIA {version} ב-X11: Unsloth משאיר את הרינדור ב-GPU כבוי עד שמנהל ההתקן יהיה 590 ומעלה. מנהלי התקן ישנים יותר מדליפים מתאר קובץ בכל פריים, והחלון מפסיק להצטייר תוך דקות.",
-        fallbackNote: "רינדור ב-GPU קרס בהפעלה במערכת הזו, ולכן Unsloth משתמש ברינדור ב-CPU.",
+          "מנהל התקן NVIDIA {version} ב-X11: Traccia Engine משאיר את הרינדור ב-GPU כבוי עד שמנהל ההתקן יהיה 590 ומעלה. מנהלי התקן ישנים יותר מדליפים מתאר קובץ בכל פריים, והחלון מפסיק להצטייר תוך דקות.",
+        fallbackNote: "רינדור ב-GPU קרס בהפעלה במערכת הזו, ולכן Traccia Engine משתמש ברינדור ב-CPU.",
         tryAgain: "לנסות שוב עם GPU",
         envOverride: "נקבע על ידי משתנה הסביבה {name}. להגדרה הזו אין השפעה עד שהוא יוסר.",
         macNote: "macOS תמיד מרנדר באמצעות ה-GPU. ל-WebKit אין מתג נתמך לכיבוי זה.",
-        restartPending: "יש להפעיל מחדש את Unsloth כדי להחיל.",
+        restartPending: "יש להפעיל מחדש את Traccia Engine כדי להחיל.",
         restartNow: "הפעלה מחדש עכשיו",
         loadError: "לא ניתן לטעון את הגדרת הרינדור ב-GPU.",
         saveError: "לא ניתן לשמור את הגדרת הרינדור ב-GPU.",
-        restartError: "לא ניתן להפעיל מחדש את Unsloth.",
+        restartError: "לא ניתן להפעיל מחדש את Traccia Engine.",
       },
       theme: {
         title: "סגנון חזותי",
@@ -2721,7 +2721,7 @@ export const he = {
       },
       palette: {
         label: "ערכת נושא",
-        description: "הצבעים שבשימוש בכל רחבי Unsloth, במצב בהיר וכהה.",
+        description: "הצבעים שבשימוש בכל רחבי Traccia Engine, במצב בהיר וכהה.",
         standard: "סטנדרטית",
         moreThemes: "ערכות נושא נוספות",
       },
@@ -2813,7 +2813,7 @@ export const he = {
         },
         uiFontSize: {
           label: "גודל גופן ממשק",
-          description: "התאם את גודל הבסיס המשמש בממשק של Unsloth.",
+          description: "התאם את גודל הבסיס המשמש בממשק של Traccia Engine.",
         },
         codeFontSize: {
           label: "גודל גופן קוד",
@@ -2846,7 +2846,7 @@ export const he = {
       language: {
         title: "שפה",
         label: "שפת תצוגה",
-        description: "השפה שבשימוש ב-Unsloth.",
+        description: "השפה שבשימוש ב-Traccia Engine.",
         autoDetect: "זיהוי אוטומטי",
         search: "חיפוש שפות",
         noResults: "לא נמצאו שפות תואמות",
@@ -2876,11 +2876,11 @@ export const he = {
     },
     resources: {
       title: "מערכת ומנוע",
-      description: "עקוב אחר החומרה והאחסון של שרת Unsloth זה.",
+      description: "עקוב אחר החומרה והאחסון של שרת Traccia Engine זה.",
       liveUpdates: "עדכונים בזמן אמת",
       floatingWindow: "חלון צף",
       showFloatingWindow: "הצג חלון צף",
-      showFloatingWindowDescription: "השאר את השימוש ב-CPU, ב-RAM וב-GPU גלוי מעל Unsloth.",
+      showFloatingWindowDescription: "השאר את השימוש ב-CPU, ב-RAM וב-GPU גלוי מעל Traccia Engine.",
       liveMonitor: {
         title: "מוניטור חי",
         apiTitle: "מוניטור API",
@@ -2916,15 +2916,15 @@ export const he = {
         refreshRate: "קצב רענון",
         refreshRateDescription: "באיזו תדירות המוניטור הצף קורא את השימוש בזיכרון וב-GPU כשהוא פתוח.",
         refreshEvery: "כל {seconds} שנ׳",
-        unsloth: "Unsloth",
+        unsloth: "Traccia Engine",
         otherApps: "אפליקציות אחרות",
         otherInUse: "שימוש אחר",
         freeLabel: "פנוי",
-        unslothApp: "אפליקציית Unsloth",
-        unslothShare: "הצגת החלק של Unsloth",
-        unslothShareDescription: "חלוקת הזיכרון בין Unsloth, אפליקציות אחרות וזיכרון פנוי.",
+        unslothApp: "אפליקציית Traccia Engine",
+        unslothShare: "הצגת החלק של Traccia Engine",
+        unslothShareDescription: "חלוקת הזיכרון בין Traccia Engine, אפליקציות אחרות וזיכרון פנוי.",
         modelBreakdown: "פירוט לפי מודל",
-        modelBreakdownDescription: "חלוקת החלק של Unsloth בסרגל הזיכרון לכל מודל טעון ולשאר האפליקציה.",
+        modelBreakdownDescription: "חלוקת החלק של Traccia Engine בסרגל הזיכרון לכל מודל טעון ולשאר האפליקציה.",
       },
       gpu: {
         title: "התקני GPU",
@@ -2991,7 +2991,7 @@ export const he = {
           description: "השתמש בגרסת llama-server משלך.",
           hint: "בחר את תיקיית llama.cpp המכילה את llama-server, או גרסה שבה הוא נמצא תחת build/bin. זמן הריצה המותאם ישמש לצ'אט GGUF, שיבוצים (Embeddings) ומודלי קול נתמכים. למשתני סביבה עדיין יש עדיפות.",
           automatic: "אוטומטי (מובנה)",
-          bundled: "משתמש בזמן הריצה של llama.cpp שהותקן על ידי Unsloth.",
+          bundled: "משתמש בזמן הריצה של llama.cpp שהותקן על ידי Traccia Engine.",
           active:
             "קובץ ה-llama-server המותאם אישית שלך ישמש בטעינת המודל הבאה.",
           environmentManaged: "מנוהל על ידי משתנה הסביבה {variable}.",
@@ -3018,7 +3018,7 @@ export const he = {
           notInstalled:
             "לא נמצאה התקנה מנוהלת של llama.cpp, ולכן אין סביבה להחלפה.",
           localLink:
-            "llama.cpp היא תיקייה מקומית שקישרת בעצמך, לכן Unsloth לא יחליף אותה.",
+            "llama.cpp היא תיקייה מקומית שקישרת בעצמך, לכן Traccia Engine לא יחליף אותה.",
           sourceBuild:
             "גרסת llama.cpp זו נבנתה מקוד מקור, ולכן לא ניתן להחליף את סביבת החישוב שלה מכאן.",
           customPath:
@@ -3053,10 +3053,10 @@ export const he = {
         multiModelDescriptionAlways:
           "טעינת מודל לעולם אינה פורקת מודל אחר. מודל שאינו נכנס לא נטען. פריקה בחוסר פעילות ואימון עדיין מפנים זיכרון.",
         multiModelHint:
-          "חל על מודלי צ'אט, דיבור, תמונה ווידאו. כל מודל צ'אט טעון עונה לבקשות שמציינות אותו. כשיש כמה מעבדי GPU, Unsloth מנסה למקם מודל חדש ב-GPU שאף מודל אחר אינו משתמש בו. ”כשהם נכנסים” משאיר כ-1 GB פנוי. ”כשהם נכנסים” ו”תמיד” לעולם אינם פורקים מודל ב-GPU אחר.",
+          "חל על מודלי צ'אט, דיבור, תמונה ווידאו. כל מודל צ'אט טעון עונה לבקשות שמציינות אותו. כשיש כמה מעבדי GPU, Traccia Engine מנסה למקם מודל חדש ב-GPU שאף מודל אחר אינו משתמש בו. ”כשהם נכנסים” משאיר כ-1 GB פנוי. ”כשהם נכנסים” ו”תמיד” לעולם אינם פורקים מודל ב-GPU אחר.",
         allowOversizedLoad: "לאפשר טעינת מודלים גדולים מדי",
         allowOversizedLoadDescription: "לטעון מודלי תמונה ווידאו גם כשבדיקת הזיכרון קובעת שהם לא ייכנסו.",
-        allowOversizedLoadHint: "חל כאשר המעבד וה-GPU חולקים מאגר זיכרון אחד (Apple Silicon, מעבדים גרפיים משולבים). Unsloth מסרב לטעינה כאשר ההערכה שלו למשקלי המודל גדולה מהזיכרון שנותר אחרי שמירת מקום למערכת ההפעלה. כשאפשרות זו מופעלת, הטעינה תנוסה בכל זאת. ההערכה יכולה לטעות לשני הכיוונים: טעינה גדולה מדי עלולה להיכשל, לנצל את כל הזיכרון, לגרום להחלפה כבדה לדיסק או לתקיעת המחשב, או לעצור את Unsloth. כבוי כברירת מחדל.",
+        allowOversizedLoadHint: "חל כאשר המעבד וה-GPU חולקים מאגר זיכרון אחד (Apple Silicon, מעבדים גרפיים משולבים). Traccia Engine מסרב לטעינה כאשר ההערכה שלו למשקלי המודל גדולה מהזיכרון שנותר אחרי שמירת מקום למערכת ההפעלה. כשאפשרות זו מופעלת, הטעינה תנוסה בכל זאת. ההערכה יכולה לטעות לשני הכיוונים: טעינה גדולה מדי עלולה להיכשל, לנצל את כל הזיכרון, לגרום להחלפה כבדה לדיסק או לתקיעת המחשב, או לעצור את Traccia Engine. כבוי כברירת מחדל.",
         mediaIdleUnloadDescription:
           "פנה VRAM על ידי פריקת מודלי תמונה ווידאו לאחר מספר שניות ללא פעילות. 0 שומר אותם טעונים, מינימום 60.",
         mlockVetoed:
@@ -3112,7 +3112,7 @@ export const he = {
         caches: {
           label: "קבצי מטמון",
           description: "{size} במטמונים, מתוכם ניתן לנקות כעת {reclaimable}.",
-          hint: "הורדות חבילות, kernels מהודרים ומטמוני העברה ש-Unsloth בונה מחדש כשהוא צריך אותם. מודלים שהורדו, פרויקטים, צ'אטים, הגדרות וטוקן Hugging Face שלך לעולם אינם נמחקים כאן.",
+          hint: "הורדות חבילות, kernels מהודרים ומטמוני העברה ש-Traccia Engine בונה מחדש כשהוא צריך אותם. מודלים שהורדו, פרויקטים, צ'אטים, הגדרות וטוקן Hugging Face שלך לעולם אינם נמחקים כאן.",
           keywords:
             "cache caches purge prune clear clean free space disk uv pip npm bun triton inductor cuda numba matplotlib vllm compiled xet temporary מטמון ניקוי פינוי מקום דיסק זמני",
           measuring: "מודד את גודל המטמונים...",
@@ -3132,7 +3132,7 @@ export const he = {
           confirmDescription: "פעולה זו תפנה כ-{size}.",
           confirmOneTitle: "לנקות את {name}?",
           safety:
-            "Unsloth בונה מטמון מחדש בפעם הבאה שהוא צריך אותו. מודלים שהורדו, פרויקטים, צ'אטים, הגדרות וטוקן Hugging Face שלך אינם מושפעים.",
+            "Traccia Engine בונה מטמון מחדש בפעם הבאה שהוא צריך אותו. מודלים שהורדו, פרויקטים, צ'אטים, הגדרות וטוקן Hugging Face שלך אינם מושפעים.",
           hubCost:
             "זהו מטמון המודלים. ניקויו יגרום להורדה מחדש של המודלים האלה בפעם הבאה שתשתמש בהם.",
           datasetsCost:
@@ -3155,7 +3155,7 @@ export const he = {
             numba: "מטמון ההידור של Numba",
             matplotlib: "מטמון הגופנים של Matplotlib",
             vllm: "מטמון vLLM",
-            unslothCompiled: "מודולים מהודרים של Unsloth",
+            unslothCompiled: "מודולים מהודרים של Traccia Engine",
             hfXet: "מטמון ההעברות של Hugging Face",
             hfAssets: "מטמון הנכסים של Hugging Face",
             hfDatasets: "מטמון מערכי הנתונים של Hugging Face",
@@ -3194,7 +3194,7 @@ export const he = {
       vscodeNote:
         "VS Code הוא היוצא מן הכלל: הפקודה מוסיפה את המודל המוגש לרשימת המודלים של Copilot Chat ב-VS Code (chatLanguageModels.json).",
       intro:
-        "מחבר את Claude Code, Codex, DeepSeek Harness, Hermes, OpenClaw, OpenCode וסוכנים נוספים למודל המוגש מקומית על ידי Unsloth, במצב לא מקוון לחלוטין. הוא מפעיל שרת תואם OpenAI ולעולם אינו נוגע בקובצי ההגדרות של הסוכן שלך.",
+        "מחבר את Claude Code, Codex, DeepSeek Harness, Hermes, OpenClaw, OpenCode וסוכנים נוספים למודל המוגש מקומית על ידי Traccia Engine, במצב לא מקוון לחלוטין. הוא מפעיל שרת תואם OpenAI ולעולם אינו נוגע בקובצי ההגדרות של הסוכן שלך.",
       readDocs: "קרא את התיעוד",
       copy: "העתק",
       copied: "הועתק",
@@ -3219,16 +3219,16 @@ export const he = {
       agentDocs: "פתח תיעוד הגדרה של {agent}",
       copyGeneratedCommand: "העתק פקודה שנוצרה",
       automaticSettingsNote:
-        "Unsloth מחיל אוטומטית את ההגדרות המומלצות של המודל אם לא הגדרת דגלים כלשהם.",
+        "Traccia Engine מחיל אוטומטית את ההגדרות המומלצות של המודל אם לא הגדרת דגלים כלשהם.",
       configurationNote: "באפשרותך גם להתאים כל הגדרה. ראה בהמשך או ב",
       configurationDocs: "תיעוד",
       configurationFlagsSuffix: "עבור דגלים.",
       modelNote:
-        "Claude Code ו-Codex דורשים מודל GGUF המוגש על ידי llama-server, או מודל MLX. סוכנים אחרים יכולים להשתמש גם במודלים מבוססי Transformers; הסר את --model כדי להשתמש במודל שכבר טעון ב-Unsloth.",
+        "Claude Code ו-Codex דורשים מודל GGUF המוגש על ידי llama-server, או מודל MLX. סוכנים אחרים יכולים להשתמש גם במודלים מבוססי Transformers; הסר את --model כדי להשתמש במודל שכבר טעון ב-Traccia Engine.",
       subagent: {
         title: "השתמש במודל מקומי כתת-סוכן",
         description:
-          "השאר את {agent} עם המודל הנוכחי שלו והאצל משימות נבחרות למודל Unsloth מקומי זה.",
+          "השאר את {agent} עם המודל הנוכחי שלו והאצל משימות נבחרות למודל Traccia Engine מקומי זה.",
         setupCommand: "פקודת הגדרה",
         copySetupCommand: "העתק פקודת הגדרת תת-סוכן",
         usagePrompt: "לאחר מכן ב-{agent}, הקלד:",
@@ -3239,7 +3239,7 @@ export const he = {
       quickstart: {
         title: "בנה פקודה",
         description:
-          "הפעל סוכן מול המודל שטעון כעת ב-Unsloth. טען מודל תחילה, ולאחר מכן החלף את claude בכל סוכן נתמך למטה.",
+          "הפעל סוכן מול המודל שטעון כעת ב-Traccia Engine. טען מודל תחילה, ולאחר מכן החלף את claude בכל סוכן נתמך למטה.",
         noneDetected:
           "לא נמצאו כלי שורת פקודה (CLI) של סוכנים נתמכים ב-PATH שלך.",
         installed: "מותקן",
@@ -3259,9 +3259,9 @@ export const he = {
       options: {
         title: "אפשרויות נפוצות",
         description:
-          "דגלי Unsloth מעובדים ראשונים; כל מה שאינו מזוהה מועבר ישירות לסוכן.",
+          "דגלי Traccia Engine מעובדים ראשונים; כל מה שאינו מזוהה מועבר ישירות לסוכן.",
         model:
-          "בחר מודל. ללא --model, הפקודה unsloth start משתמשת במודל הטעון כרגע ב-Unsloth ומחזירה שגיאה אם אף מודל אינו טעון.",
+          "בחר מודל. ללא --model, הפקודה unsloth start משתמשת במודל הטעון כרגע ב-Traccia Engine ומחזירה שגיאה אם אף מודל אינו טעון.",
         contextLength:
           "הגדר את אורך ההקשר המבוקש (כינוי נוסף: --max-seq-length).",
         ggufVariant: "בחר גרסת קוונטיזציה של GGUF.",
@@ -3270,10 +3270,10 @@ export const he = {
           "הפעל/השבת מקביליות טנזורים (Tensor-parallel) על פני מספר GPUs.",
         serve: "הפעל או השבת את השרת המקומי האוטומטי.",
         launch: "הפעל את הסוכן, או הדפס רק את הפקודה ומשתני הסביבה.",
-        persist: "שמור את אחסון הסוכן המנוהל על ידי Unsloth בין הרצות.",
+        persist: "שמור את אחסון הסוכן המנוהל על ידי Traccia Engine בין הרצות.",
         asSubagent:
-          "השאר את סוכן האב במודל הנוכחי שלו ורשום את Unsloth כתת-סוכן מקומי (Claude Code, Codex, OpenCode ו-Pi).",
-        apiKey: "ספק את מפתח ה-API של Unsloth (או הגדר את UNSLOTH_API_KEY).",
+          "השאר את סוכן האב במודל הנוכחי שלו ורשום את Traccia Engine כתת-סוכן מקומי (Claude Code, Codex, OpenCode ו-Pi).",
+        apiKey: "ספק את מפתח ה-API של Traccia Engine (או הגדר את UNSLOTH_API_KEY).",
         reasoning:
           "השתמש בחשיבה (Reasoning) בצ'אט: on, off, או auto. המצב auto פועל לפי תבנית הצ'אט של המודל, שלרוב מפעילה חשיבה.",
         reasoningEffort:
@@ -3281,14 +3281,14 @@ export const he = {
         yolo: "דלג על בקשות אישור. השתמש בסביבות מהימנות בלבד.",
       },
       remote: {
-        title: "התחברות ל-Unsloth מרוחק",
+        title: "התחברות ל-Traccia Engine מרוחק",
         description:
-          "כוון את unsloth start אל מופע Unsloth הפועל במקום אחר על ידי הגדרת ערכים אלה לפני ההפעלה (או העבר ישירות --api-key):",
+          "כוון את unsloth start אל מופע Traccia Engine הפועל במקום אחר על ידי הגדרת ערכים אלה לפני ההפעלה (או העבר ישירות --api-key):",
       },
       passthrough: {
         title: "העברת ארגומנטים לסוכן",
         description:
-          "ארגומנטים לאחר דגלי Unsloth מועברים ישירות אל הסוכן עצמו, כך שפקודות מקוריות כמו resume ממשיכות לעבוד:",
+          "ארגומנטים לאחר דגלי Traccia Engine מועברים ישירות אל הסוכן עצמו, כך שפקודות מקוריות כמו resume ממשיכות לעבוד:",
       },
       dryRun: {
         title: "תצוגה מקדימה ללא הפעלה",
@@ -3387,9 +3387,9 @@ export const he = {
         "scroll autoscroll auto-scroll follow stick bottom jump streaming generating viewport lock hold auto manual גלילה אוטומטי ידני",
       replyNotification: "התראה כשתשובה מסתיימת",
       replyNotificationDescription:
-        "הצגת התראת מערכת כשתשובה מסתיימת בזמן ש-Unsloth ממוזער או ברקע.",
+        "הצגת התראת מערכת כשתשובה מסתיימת בזמן ש-Traccia Engine ממוזער או ברקע.",
       replyNotificationBlocked:
-        "ההתראות חסומות. יש לאפשר אותן ל-Unsloth בהגדרות הדפדפן או המערכת ולנסות שוב.",
+        "ההתראות חסומות. יש לאפשר אותן ל-Traccia Engine בהגדרות הדפדפן או המערכת ולנסות שוב.",
       replyNotificationKeywords:
         "notify notification alert done finished reply background minimized התראה הודעה הסתיים מוכן תשובה רקע ממוזער",
       showLinkPreviews: "תצוגות מקדימות של קישורים",
@@ -3453,7 +3453,7 @@ export const he = {
       firstTokenKeywords: "פסק זמן טוקן ראשון עיבוד פרומפט איטי מעבד כל הלילה ללא הגבלה מגבלת המתנה timeout first token prefill slow CPU overnight unlimited waiting limit",
       toolResultLimit: "אורך פלט הכלים",
       toolResultLimitDescription: "מספר התווים מתוצאה אחת של Python, Terminal או כלי MCP שהמודל קורא. ברירת המחדל היא {count}.",
-      toolResultLimitHint: "פלט ארוך יותר של Python ו-Terminal נשמר בקובץ שהמודל יכול לקרוא בחלקים. מגבלה גבוהה יותר חלה על מודלים שרצים ב-Unsloth, וחלונות הקשר קטנים עדיין מקבלים פחות. מודלי API נשארים בברירת המחדל אלא אם תוריד אותה.",
+      toolResultLimitHint: "פלט ארוך יותר של Python ו-Terminal נשמר בקובץ שהמודל יכול לקרוא בחלקים. מגבלה גבוהה יותר חלה על מודלים שרצים ב-Traccia Engine, וחלונות הקשר קטנים עדיין מקבלים פחות. מודלי API נשארים בברירת המחדל אלא אם תוריד אותה.",
       toolResultLimitDefault: "{count} (ברירת מחדל)",
       toolResultLimitLocked: "מוגדר על ידי UNSLOTH_TOOL_RESULT_MAX_CHARS",
       toolResultLimitLoadError: "טעינת אורך פלט הכלים נכשלה.",
@@ -3577,7 +3577,7 @@ export const he = {
       importFailed: "הייבוא נכשל.",
       importFromSource: "ייבוא מ-{source}",
       importFromSourceDescription:
-        "העתק את השיחות שלך מ-{source} אל Unsloth, מקובצות לפי הפרויקט שאליו הן שייכות.",
+        "העתק את השיחות שלך מ-{source} אל Traccia Engine, מקובצות לפי הפרויקט שאליו הן שייכות.",
       importingAction: "מייבא...",
       importedSourceOneChat: "שיחה אחת יובאה מ-{source}.",
       importedSourceChatCount: "{count} שיחות יובאו מ-{source}.",
@@ -3787,23 +3787,23 @@ export const he = {
     remoteLan: {
       title: "שליטה מרחוק ורשת מקומית",
       description:
-        "גש ל-Unsloth זה מהמכשירים האחרים שלך, דרך הרשת המקומית או באמצעות כתובת URL ציבורית זמנית.",
+        "גש ל-Traccia Engine זה מהמכשירים האחרים שלך, דרך הרשת המקומית או באמצעות כתובת URL ציבורית זמנית.",
     },
     mcp: {
-      title: "Unsloth MCP",
-      keyHint: "סוכנים מתחברים עם מפתח API של Unsloth.",
+      title: "Traccia Engine MCP",
+      keyHint: "סוכנים מתחברים עם מפתח API של Traccia Engine.",
       createKey: "יצירת מפתח API",
       tools: {
         title: "כלים",
         count: "{on} מתוך {total} פעילים",
         choose: "בחירת כלים",
-        dialogTitle: "כלי Unsloth MCP",
+        dialogTitle: "כלי Traccia Engine MCP",
         allTools: "כל הכלים",
         selectAll: "בחר הכול",
         selectNone: "אל תבחר כלום",
         description:
           "כל כלי שנשאר פעיל מתווסף למה שסוכנים קוראים לפני שהם מתחילים, אז כבה את אלה שאינך צריך. סוכנים לעולם לא רואים כלי כבוי, וקריאות אליו נדחות. סוכנים שכבר מחוברים יראו את השינוי כשיתחברו מחדש.",
-        saveError: "לא ניתן לשמור את הגדרת הכלי של Unsloth MCP.",
+        saveError: "לא ניתן לשמור את הגדרת הכלי של Traccia Engine MCP.",
         groups: {
           models: "מודלים",
           generate: "יצירה",
@@ -3874,7 +3874,7 @@ export const he = {
     },
     apiKeys: {
       title: "API",
-      description: "גישה ל-Unsloth באמצעות ה-API התואם ל-OpenAI.",
+      description: "גישה ל-Traccia Engine באמצעות ה-API התואם ל-OpenAI.",
       readDocs: "קרא את תיעוד ה-API",
       noAccess: "אין עדיין גישת API.",
       accessTokens: "טוקני גישה",
@@ -3895,7 +3895,7 @@ export const he = {
       expiresInDaysHint: "פג תוקף בעוד {n} ימים",
       accessFull: "גישה מלאה",
       accessInference: "הסקה בלבד",
-      accessFullHint: "יכול להשתמש בכל ה-API של Unsloth, כולל טעינה, הורדה ומחיקה של מודלים",
+      accessFullHint: "יכול להשתמש בכל ה-API של Traccia Engine, כולל טעינה, הורדה ומחיקה של מודלים",
       accessInferenceHint: "יכול לשוחח עם מודלים טעונים ולהציג אותם, אך אינו יכול לטעון, לפרוק או להוריד מודלים או לשנות הגדרות",
       accessInferenceBadge: "הסקה",
       accessError: "לא ניתן לשנות את הגישה של מפתח זה",
@@ -3921,7 +3921,7 @@ export const he = {
       osWindows: "Windows",
       secureHttps: "HTTPS מאובטח",
       secureHttpsHint:
-        "הפורט 0.0.0.0 עדיין נגיש גלובלית. לאבטחה מלאה, הפעל את Unsloth עם הדגל --secure כדי לחשוף קישור HTTPS זה בלבד.",
+        "הפורט 0.0.0.0 עדיין נגיש גלובלית. לאבטחה מלאה, הפעל את Traccia Engine עם הדגל --secure כדי לחשוף קישור HTTPS זה בלבד.",
       copyTunnelUrl: "העתק כתובת מנהרה (Tunnel URL)",
       copySnippet: "העתק קטע קוד",
       copy: "העתק",
@@ -4052,14 +4052,14 @@ export const he = {
       },
       mcp: {
         title: "גישת סוכנים (MCP)",
-        description: "אפשר לסוכני קוד כמו Claude Code ו-Codex להשתמש ב-Unsloth דרך MCP.",
+        description: "אפשר לסוכני קוד כמו Claude Code ו-Codex להשתמש ב-Traccia Engine דרך MCP.",
         enable: "אפשר חיבורי סוכנים",
-        enableDescription: "מגיש את /mcp/ לבקשות שנושאות מפתח API של Unsloth.",
+        enableDescription: "מגיש את /mcp/ לבקשות שנושאות מפתח API של Traccia Engine.",
         lockedByEnv: "נקבע על ידי {name}.",
         loadError: "לא ניתן לטעון את הגדרות גישת הסוכנים.",
         saveError: "לא ניתן לשמור את הגדרת גישת הסוכנים.",
         agent: "סוכן",
-        exportKeyHint: "הגדר את {name} למפתח API של Unsloth לפני שתפעיל את הסוכן.",
+        exportKeyHint: "הגדר את {name} למפתח API של Traccia Engine לפני שתפעיל את הסוכן.",
         configFileHint: "הוסף את זה ל-{path}.",
         keywords: "mcp model context protocol agents claude codex tools סוכנים סוכן כלים פרוטוקול הקשר מודל",
       },
@@ -4067,7 +4067,7 @@ export const he = {
     about: {
       title: "אודות",
       description: "תיעוד, הערות גרסה, משוב ופרטי Build.",
-      studioVersion: "גרסת Unsloth",
+      studioVersion: "גרסת Traccia Engine",
       packageVersion: "גרסת חבילה",
       desktopAppVersion: "גרסת אפליקציית Desktop",
       desktopAppVersionUnavailable: "לא זמין",
@@ -4079,7 +4079,7 @@ export const he = {
       whisperCppVersion: "גרסת whisper.cpp",
       engines: {
         title: "מנועים",
-        description: "סביבות ההרצה ש-Unsloth משתמש בהן כדי להריץ מודלים. העדכונים מותקנים ברקע, ללא הפעלה מחדש.",
+        description: "סביבות ההרצה ש-Traccia Engine משתמש בהן כדי להריץ מודלים. העדכונים מותקנים ברקע, ללא הפעלה מחדש.",
         updatesLabel: "עדכוני מנועים",
         notInstalled: "לא מותקן",
         available: "{version} זמין",
@@ -4087,7 +4087,7 @@ export const he = {
         updatesAvailable: "יש עדכונים",
         checking: "מחפש עדכונים...",
         checkFailed: "לא ניתן היה לחפש עדכונים. נסה שוב מאוחר יותר.",
-        unsupported: "המנועים של התקנה זו מנוהלים מחוץ ל-Unsloth.",
+        unsupported: "המנועים של התקנה זו מנוהלים מחוץ ל-Traccia Engine.",
         checkForUpdates: "חיפוש עדכונים",
         update: "עדכון",
         updating: "מעדכן...",
@@ -4109,26 +4109,26 @@ export const he = {
       reportIssue: "דווח על תקלה",
       license: {
         sectionTitle: "רישיון",
-        studioLabel: "Unsloth",
+        studioLabel: "Traccia Engine",
         studioLicense: "AGPL-3.0",
         studioDescription: "קוד פתוח תחת GNU AGPL v3.0.",
-        libraryLabel: "Unsloth Core",
+        libraryLabel: "Traccia Engine Core",
         libraryLicense: "Apache-2.0",
         libraryDescription: "ברישיון Apache 2.0.",
       },
       dangerZone: "אזור סכנה",
-      shutDownStudio: "כיבוי Unsloth",
-      shutDownStudioDescription: "עוצר את שרת Unsloth ומסיים את ההפעלה שלך.",
+      shutDownStudio: "כיבוי Traccia Engine",
+      shutDownStudioDescription: "עוצר את שרת Traccia Engine ומסיים את ההפעלה שלך.",
       shutDown: "כיבוי",
       update: {
-        title: "עדכון Unsloth",
+        title: "עדכון Traccia Engine",
         commandText: "טקסט {label}",
         copied: "הועתק",
         copyCommand: "העתק פקודה",
         commandCopied: "{label} הועתק",
         copyNamedCommand: "העתק {label}",
-        checkingInstall: "בודק כיצד Unsloth הותקן...",
-        installIntro: "כדי להתקין או לעדכן את Unsloth:",
+        checkingInstall: "בודק כיצד Traccia Engine הותקן...",
+        installIntro: "כדי להתקין או לעדכן את Traccia Engine:",
         localUpdateHeading: "עדכון מקומי",
         installCommandUnix: "פקודת התקנה ל-macOS/Linux",
         installCommandWindows: "פקודת התקנה ל-Windows",
@@ -4142,7 +4142,7 @@ export const he = {
           "זוהתה התקנת קוד מקור או חבילת VCS. התקן מחדש מהנתיב המקומי המקורי או מכתובת ה-Git.",
         repoCheckoutFallback:
           "אם עותק המאגר עדיין ברשותך, הרץ מתוכו את תוכנית ההתקנה המקומית:",
-        restartAfterUpdate: "הפעל מחדש את Unsloth לאחר העדכון.",
+        restartAfterUpdate: "הפעל מחדש את Traccia Engine לאחר העדכון.",
         desktopReady: "עדכוני אפליקציית שולחן עבודה",
         desktopReadyDescription:
           "בדוק האם קיימת גרסה חדשה יותר של אפליקציית שולחן העבודה.",
@@ -4152,13 +4152,13 @@ export const he = {
         desktopAvailableDescription:
           "עדכן כעת ואפליקציית שולחן העבודה תופעל מחדש בסיום.",
         desktopExternalServer:
-          "מחובר לשרת Unsloth בפורט {port} שהאפליקציה הזו לא הפעילה, כמו `unsloth studio` בטרמינל. עצור אותו במקום שבו הופעל, ואז צא מהאפליקציה ופתח אותה מחדש כדי לעדכן.",
+          "מחובר לשרת Traccia Engine בפורט {port} שהאפליקציה הזו לא הפעילה, כמו `unsloth studio` בטרמינל. עצור אותו במקום שבו הופעל, ואז צא מהאפליקציה ופתח אותה מחדש כדי לעדכן.",
         desktopManualInstall:
           "פתח את דף השחרור כדי להתקין את חבילת ה-Linux העדכנית ביותר.",
         desktopCheckFailed: "לא ניתן לבדוק עדכונים",
         desktopCheckFailedDescription: "בדוק את החיבור שלך ונסה שוב.",
         desktopCurrent: "אפליקציית שולחן העבודה מעודכנת",
-        desktopCurrentDescription: "Unsloth ימשיך לבדוק עדכונים באופן אוטומטי.",
+        desktopCurrentDescription: "Traccia Engine ימשיך לבדוק עדכונים באופן אוטומטי.",
         checkForUpdates: "בדוק עדכונים",
         checkAgain: "בדוק שוב",
         retryCheck: "נסה שוב",
@@ -4166,7 +4166,7 @@ export const he = {
         updateNow: "עדכן כעת",
         openReleasePage: "פתח את דף הגרסה",
         unknownInstall:
-          "לא ניתן לזהות כיצד Unsloth הותקן. עבור התקנות באמצעות Installer או PyPI, השתמש בפקודות למעלה.",
+          "לא ניתן לזהות כיצד Traccia Engine הותקן. עבור התקנות באמצעות Installer או PyPI, השתמש בפקודות למעלה.",
         localCheckout:
           "עבור התקנות מתוך עותק מקומי, הרץ את תוכנית ההתקנה המקומית מתוך אותו עותק:",
         docs: "תיעוד התקנה:",
@@ -4787,7 +4787,7 @@ export const he = {
         decisionColumnsMissing:
           "מודלי החלטה צריכים את העמודות state, questions ו-gold (או answers). חסרות: {columns}.",
         decisionOwnerOnly:
-          "רק הבעלים של Unsloth יכול לבצע כוונון עדין למודלי החלטה.",
+          "רק הבעלים של Traccia Engine יכול לבצע כוונון עדין למודלי החלטה.",
         hfDatasetRequired: "בחר תחילה מערך נתונים מ-Hugging Face.",
         hfDatasetSplitRequired: "בחר או הזן תחילה פיצול אימון.",
         localDatasetRequired: "בחר תחילה מערך נתונים מקומי.",
@@ -4795,7 +4795,7 @@ export const he = {
       },
       startFailed: "התחלת האימון נכשלה",
       startUnconfirmed:
-        "Unsloth לא הצליח לאמת אם האימון התחיל. בודק סטטוס ברקע.",
+        "Traccia Engine לא הצליח לאמת אם האימון התחיל. בודק סטטוס ברקע.",
       stopFailed: "עצירת האימון נכשלה",
       trainingStillActiveTitle: "האימון עדיין פעיל",
       stopBeforeConfig: "עצור תחילה את האימון, ולאחר מכן חזור להגדרה.",
@@ -5080,7 +5080,7 @@ export const he = {
     noMatch: "אין מיומנויות התואמות ל-“{query}”",
     clearSearch: "ניקוי החיפוש",
     readOnlyClaude: "לקריאה בלבד: נמצאה ב-~/.claude/skills. ערוך את הקובץ שם.",
-    readOnlyBundled: "קריאה בלבד: כלול ב-Unsloth.",
+    readOnlyBundled: "קריאה בלבד: כלול ב-Traccia Engine.",
     readOnlyLinked:
       "קריאה בלבד: רשומה זו היא קישור. ערוך את הקבצים במיקומם המקורי.",
     characters: "{count} תווים",
@@ -5096,7 +5096,7 @@ export const he = {
     sectionClaudeHint:
       "נמצאות ב-~/.claude/skills. לקריאה בלבד כאן; ערוך את הקבצים שם.",
     sectionBundled: "מובנות",
-    sectionBundledHint: "מגיעות עם Unsloth. קריאה בלבד.",
+    sectionBundledHint: "מגיעות עם Traccia Engine. קריאה בלבד.",
     linked: "קישור",
     discardTitle: "לבטל את השינויים?",
     discardDescription: "עריכות ב-{name} שלא נשמרו יאבדו.",
@@ -5315,14 +5315,14 @@ export const he = {
       model: "מודל",
       modelLoaded: "המודל שטעון באותו רגע",
       modelOnDevice: "במכשיר הזה",
-      modelNote: "אם המודל הזה לא טעון כשהמשימה רצה, Unsloth שואל קודם.",
-      modelNoteAllowed: "עובר למודל הזה רק כשאינך משתמש ב-Unsloth, ואז חוזר למה שהיה.",
+      modelNote: "אם המודל הזה לא טעון כשהמשימה רצה, Traccia Engine שואל קודם.",
+      modelNoteAllowed: "עובר למודל הזה רק כשאינך משתמש ב-Traccia Engine, ואז חוזר למה שהיה.",
       modelEmpty: "הורד מודל ממרכז המודלים או הוסף חיבור כדי לבחור מודל אחר.",
       modelMissing: "{model} (לא במכשיר הזה)",
       modelIncompatible: "{model} (לא תומך בפלט טקסט)",
       allowLoad: "להחליף אוטומטית כשאני לא כאן",
       allowLoadHint:
-        "כשמגיע זמן המשימה ולא השתמשת ב-Unsloth במשך 5 דקות, היא טוענת את המודל הזה בלי לשאול, מריצה את המשימה ואז חוזרת למודל שהיה לך. אם באותו זמן אתה משתמש ב-Unsloth או שמתבצע אימון, ההרצה מדולגת והמודל שלך נשאר כמו שהוא. כשהאפשרות כבויה, Unsloth שואל לפני הטעינה.",
+        "כשמגיע זמן המשימה ולא השתמשת ב-Traccia Engine במשך 5 דקות, היא טוענת את המודל הזה בלי לשאול, מריצה את המשימה ואז חוזרת למודל שהיה לך. אם באותו זמן אתה משתמש ב-Traccia Engine או שמתבצע אימון, ההרצה מדולגת והמודל שלך נשאר כמו שהוא. כשהאפשרות כבויה, Traccia Engine שואל לפני הטעינה.",
       reasoning: "מאמץ חשיבה",
       reasoningDefault: "ברירת מחדל",
       reasoningOff: "כבוי",
@@ -5338,11 +5338,11 @@ export const he = {
       noModel: "לא היה מודל טעון. טען מודל בצ'אט ואז הפעל את המשימה שוב.",
       modelNotLoaded: "המודל של המשימה לא היה טעון. טען אותו בצ'אט והרץ את המשימה שוב.",
       modelLoadFailed: "לא ניתן היה לטעון את המודל של המשימה. ודא שהוא עדיין מוריד במרכז המודלים.",
-      modelBusy: "דולגה בזמן שהשתמשת ב-Unsloth, כך שהמודל שלך לא שונה.",
+      modelBusy: "דולגה בזמן שהשתמשת ב-Traccia Engine, כך שהמודל שלך לא שונה.",
       connectionUnavailable: "החיבור של המשימה חסר או כבוי. בדוק אותו בחיבורים.",
       timeout: "למודל לקח יותר מדי זמן לענות.",
       cancelled: "ההרצה נעצרה לפני שהסתיימה.",
-      interrupted: "Unsloth נסגר לפני שההרצה הסתיימה.",
+      interrupted: "Traccia Engine נסגר לפני שההרצה הסתיימה.",
       empty: "המודל החזיר תשובה ריקה.",
       unknown: "ההרצה נכשלה.",
       saveFailed: "לא ניתן לשמור את המשימה",
@@ -5353,7 +5353,7 @@ export const he = {
     loadPrompt: {
       title: "לטעון את {model}?",
       description: "„{title}” רצה על {model}, שאינו טעון. הרצתה מעבירה את הצ'אט ל-{model} עד שתסתיים, ואז חוזרת.",
-      always: "לא לשאול שוב. להחליף רק כשאני לא משתמש ב-Unsloth.",
+      always: "לא לשאול שוב. להחליף רק כשאני לא משתמש ב-Traccia Engine.",
       notNow: "לא עכשיו",
       load: "לטעון ולהריץ",
     },
@@ -5364,7 +5364,7 @@ export const he = {
       open: "פתח",
       view: "הצג",
     },
-    notificationBody: "המשימה המתוזמנת שלך הסתיימה. פתח את Unsloth כדי לקרוא את התשובה.",
+    notificationBody: "המשימה המתוזמנת שלך הסתיימה. פתח את Traccia Engine כדי לקרוא את התשובה.",
   },
   library: {
     tabs: {
@@ -5517,7 +5517,7 @@ export const he = {
       audioTitle: "אין עדיין אודיו",
       audioDescription: "דיבור שתיצור בדף האודיו יופיע כאן.",
       modelsTitle: "אין עדיין מודלים מכווננים",
-      modelsDescription: "מודלים שתאמן או תייצא ב-Unsloth יופיעו כאן.",
+      modelsDescription: "מודלים שתאמן או תייצא ב-Traccia Engine יופיעו כאן.",
       createFolder: "צור תיקייה",
       generateImage: "יצירת תמונה",
       generateVideo: "צור סרטון",
@@ -5992,7 +5992,7 @@ export const he = {
     signInToChange:
       "התחבר פעם אחת עם פרטי הכניסה ההתחלתיים כדי לשנות את הסיסמה.",
     alreadyUpdated: "הסיסמה כבר עודכנה. השתמש במסך ההתחברות.",
-    busy: "Unsloth עסוק. נסה שוב בעוד רגע.",
+    busy: "Traccia Engine עסוק. נסה שוב בעוד רגע.",
     updateFailed: "עדכון הסיסמה נכשל.",
     loadFailed: "הטעינה נכשלה.",
     failed: "האימות נכשל.",
@@ -6078,7 +6078,7 @@ export const he = {
   },
   desktopStartup: {
     checking: "בודק...",
-    installPrompt: "כדי להתקין את Unsloth, לחץ על \"התחל\".",
+    installPrompt: "כדי להתקין את Traccia Engine, לחץ על \"התחל\".",
     getStarted: "התחל",
     chatOnly: "צ'אט בלבד: התקנה קטנה יותר, ללא אימון",
     installLocation: "מיקום ההתקנה:",
@@ -6097,7 +6097,7 @@ export const he = {
       preparingDetail: "בודק מה המחשב הזה צריך.",
       downloading: "מוריד רכיבים נדרשים...",
       downloadingDetail: "יוצר את הסביבה המקומית שלך.",
-      installing: "מתקין את Unsloth...",
+      installing: "מתקין את Traccia Engine...",
       installingDetail: "מגדיר כלי AI מקומיים...",
       finishing: "מסיים את ההגדרה...",
       finishingDetail: "מכין הכול.",
@@ -6122,7 +6122,7 @@ export const he = {
       upgradeFailed: "לא ניתן לשדרג להתקנה המלאה",
       updateFailed: "העדכון נכשל",
     },
-    closing: "סוגר את Unsloth Desktop...",
+    closing: "סוגר את Traccia Engine...",
     closingDetail: "מכבה את ה-backend.",
     diskFull: "אין מספיק שטח בדיסק",
     setupFailed: "ההגדרה נתקלה בבעיה",
@@ -6133,7 +6133,7 @@ export const he = {
       packages: "יש להתקין את חבילות המערכת הבאות:",
       allow: "אפשר",
     },
-    starting: "מפעיל את Unsloth...",
+    starting: "מפעיל את Traccia Engine...",
     loadingProjects: "טוען פרויקטים...",
     loadingModels: "טוען מודלים...",
     nearlyDone: "כמעט סיימנו...",
@@ -6165,7 +6165,7 @@ export const he = {
     banner: {
       dismiss: "סגור את התראת עדכון האפליקציה",
       failedTitle: "עדכון האפליקציה נכשל",
-      newVersion: "גרסה חדשה של Unsloth",
+      newVersion: "גרסה חדשה של Traccia Engine",
       backendRecovered: "ה-backend התאושש. נתוני האבחון עדיין זמינים.",
       linuxManual: "פתח את דף הגרסה ב-GitHub כדי להתקין את חבילת Linux",
       available: "עדכון חדש לאפליקציה זמין",
@@ -6221,8 +6221,8 @@ export const he = {
     bundleTitle: "{count} עדכוני סביבת זמן ריצה",
     newBackend: "סביבת חישוב חדשה לזמן הריצה",
     newUpdate: "עדכון חדש לסביבת זמן הריצה",
-    hideUpdate: "הסתר את העדכון של {component} עד לפתיחה מחדש של Unsloth",
-    hideUpdates: "הסתר את העדכונים של {components} עד לפתיחה מחדש של Unsloth",
+    hideUpdate: "הסתר את העדכון של {component} עד לפתיחה מחדש של Traccia Engine",
+    hideUpdates: "הסתר את העדכונים של {components} עד לפתיחה מחדש של Traccia Engine",
     whatsNew: "מה חדש",
     hideWhatsNew: "הסתר את מה חדש",
     later: "מאוחר יותר",
@@ -6286,7 +6286,7 @@ export const he = {
     },
   },
   onboarding: {
-    dialogTitle: "הגדרת Unsloth",
+    dialogTitle: "הגדרת Traccia Engine",
     close: "סגירה",
     back: "חזרה",
     continue: "המשך",
@@ -6294,7 +6294,7 @@ export const he = {
     getStarted: "מתחילים",
     progress: "שלב {current} מתוך {total}",
     welcome: {
-      title: "ברוכים הבאים ל-Unsloth",
+      title: "ברוכים הבאים ל-Traccia Engine",
       titleName: "שלום, {name}",
       body: "הרצה ואימון של מודלים פתוחים, ישירות במחשב שלך.",
     },

@@ -73,7 +73,7 @@ export const zhTW = {
     materialLiquid3d: "液態玻璃 3D",
     materialMacos: "macOS 系統玻璃",
     materialMacosNote: "使用 macOS 半透明視窗材質，可透出你的桌面。",
-    materialNativeFailed: "此版本的 Unsloth Desktop 無法使用 macOS 材質。請更新應用程式以啟用。",
+    materialNativeFailed: "此版本的 Traccia Engine 無法使用 macOS 材質。請更新應用程式以啟用。",
     glassTheme: "玻璃主題",
     materialStyle: "樣式",
     materialMenus: "玻璃選單",
@@ -86,18 +86,18 @@ export const zhTW = {
     lensShrink: "縮小",
   },
   linkMenu: {
-    openInBrowser: "在 Unsloth 瀏覽器中開啟",
+    openInBrowser: "在 Traccia Engine 瀏覽器中開啟",
     openExternal: "在外部瀏覽器中開啟",
     copyLink: "複製連結",
     saveLinkAs: "將連結另存為…",
-    alwaysInBrowser: "一律在 Unsloth 瀏覽器中開啟連結",
+    alwaysInBrowser: "一律在 Traccia Engine 瀏覽器中開啟連結",
     linkCopied: "已複製連結",
     copyFailed: "無法複製。",
     saveFailed: "無法儲存檔案。",
     openFile: "開啟檔案",
     openDefaultApp: "以預設應用程式開啟",
     openWith: "開啟方式",
-    unslothBrowser: "Unsloth 瀏覽器",
+    unslothBrowser: "Traccia Engine 瀏覽器",
     newChat: "新聊天",
     browserTab: "新瀏覽器分頁",
     saveAs: "另存新檔…",
@@ -182,21 +182,21 @@ export const zhTW = {
       siteInvalid: "請輸入網站，例如 example.com 或 *.example.com。",
     },
     agent: {
-      working: "Unsloth 正在這個分頁中瀏覽",
-      waiting: "Unsloth 需要您在瀏覽器中回覆「{chat}」",
+      working: "Traccia Engine 正在這個分頁中瀏覽",
+      waiting: "Traccia Engine 需要您在瀏覽器中回覆「{chat}」",
       otherChat: "另一個聊天",
       show: "顯示",
       stop: "停止",
       allow: "允許",
       deny: "拒絕",
       ask: {
-        open: "要讓 Unsloth 開啟 {host} 嗎？",
-        signIn: "要讓 Unsloth 登入 {host} 嗎？",
-        submit: "要讓 Unsloth 在 {host} 上送出這份表單嗎？",
-        click: "要讓 Unsloth 點按 {host} 上的「{name}」嗎？",
-        history: "要讓 Unsloth 讀取您的瀏覽記錄嗎？",
-        script: "要讓 Unsloth 在 {host} 上執行這個指令碼嗎？",
-        pointer: "要讓 Unsloth 點按 {host} 上沒有標籤的部分（例如畫布）嗎？",
+        open: "要讓 Traccia Engine 開啟 {host} 嗎？",
+        signIn: "要讓 Traccia Engine 登入 {host} 嗎？",
+        submit: "要讓 Traccia Engine 在 {host} 上送出這份表單嗎？",
+        click: "要讓 Traccia Engine 點按 {host} 上的「{name}」嗎？",
+        history: "要讓 Traccia Engine 讀取您的瀏覽記錄嗎？",
+        script: "要讓 Traccia Engine 在 {host} 上執行這個指令碼嗎？",
+        pointer: "要讓 Traccia Engine 點按 {host} 上沒有標籤的部分（例如畫布）嗎？",
       },
       step: {
         open: "正在開啟 {detail}",
@@ -298,7 +298,7 @@ export const zhTW = {
     openLinksSettingDescription:
       "聊天中的連結要在哪裡開啟：您的預設瀏覽器，或對話旁瀏覽器中的分頁。指向本機位址的連結一律在預設瀏覽器中開啟。",
     linkDestinationDefault: "預設瀏覽器",
-    linkDestinationPanel: "Unsloth 瀏覽器",
+    linkDestinationPanel: "Traccia Engine 瀏覽器",
     openFilesSetting: "在瀏覽器中開啟檔案",
     openFilesSettingDescription:
       "您附加的文件（例如 PDF、Office 檔案、HTML 和文字檔）會在對話旁的瀏覽器分頁中開啟，而不是在預覽視窗中。",
@@ -346,7 +346,7 @@ export const zhTW = {
     importBookmarksDoneMany: "已匯入 {count} 個書籤。",
     importBookmarksNone: "該檔案中沒有新書籤。",
     importBookmarksPartial:
-      "已匯入 {count} 個，但另有 {leftOut} 個超出上限：Unsloth 最多保留 {max} 個書籤。",
+      "已匯入 {count} 個，但另有 {leftOut} 個超出上限：Traccia Engine 最多保留 {max} 個書籤。",
     importBookmarksFailed:
       "無法讀取該檔案。請選擇從瀏覽器匯出的書籤 HTML 檔案。",
     downloadsTitle: "下載",
@@ -392,7 +392,7 @@ export const zhTW = {
     importHistoryDoneOne: "已匯入 {count} 筆造訪記錄。",
     importHistoryDoneMany: "已匯入 {count} 筆造訪記錄。",
     importHistoryNone: "該檔案中沒有新的造訪記錄。",
-    importHistoryPartial: "已匯入 {count} 筆，但有 {leftOut} 筆較早的造訪記錄被略過：超出 Unsloth 保留的時間範圍或數量。",
+    importHistoryPartial: "已匯入 {count} 筆，但有 {leftOut} 筆較早的造訪記錄被略過：超出 Traccia Engine 保留的時間範圍或數量。",
     importHistoryFailed: "無法讀取該檔案。請選擇從 Safari 或 Google Takeout 匯出的 History.json 檔案。",
     downloadSiteAllow: "一律允許",
     downloadSiteAllowAll: "也允許程式",
@@ -439,7 +439,7 @@ export const zhTW = {
     annotationScreenshotsNever: "一律不附上",
     clearDataSetting: "清除瀏覽資料",
     clearDataSettingDescription:
-      "清除瀏覽記錄、下載記錄和快取的頁面。頁面的 Cookie 和網站資料只會保留到 Unsloth 重新載入為止。",
+      "清除瀏覽記錄、下載記錄和快取的頁面。頁面的 Cookie 和網站資料只會保留到 Traccia Engine 重新載入為止。",
     manage: "管理",
     fullView: {
       enter: "進入完整檢視",
@@ -533,7 +533,7 @@ export const zhTW = {
       openFailed: "無法開啟 {name}。",
       wrap: "自動換行",
       reactNeedsNode:
-        "React 預覽需要 Node.js 20.19 或更新版本。若尚未安裝請先安裝，然後重新執行 Unsloth 設定程序。",
+        "React 預覽需要 Node.js 20.19 或更新版本。若尚未安裝請先安裝，然後重新執行 Traccia Engine 設定程序。",
       reactFailed: "無法準備此預覽。請重新執行以重試。",
     },
     video: {
@@ -637,7 +637,7 @@ export const zhTW = {
         "{host} 要求訪客證明自己是真人，但應用程式內的檢視無法在此完成驗證。請改在您的瀏覽器中開啟。",
       botCheckDescriptionWeb:
         "{host} 要求訪客證明自己是真人，但應用程式內的檢視無法在此完成驗證。請在您的瀏覽器中開啟，或使用能開啟它的 {app}。",
-      desktopApp: "Unsloth Desktop",
+      desktopApp: "Traccia Engine",
       resubmit:
         "這個頁面來自表單。重新載入會再次送出表單，可能會重複執行原本的動作。",
       upload: "這個檢視無法上傳檔案。請在系統瀏覽器中開啟頁面來傳送。",
@@ -656,7 +656,7 @@ export const zhTW = {
         "{name} 已儲存，但無法標示為從網際網路下載，因此系統在開啟前不會發出警告。",
       blocked: "這個網址無法在瀏覽器面板中開啟。瀏覽器面板只能開啟公開網站。",
       blockedLocal: "這個本機網址無法在這裡開啟。請在網址列中輸入它來開啟。",
-      studioAddress: "這是 Unsloth 本身的網址，因此無法在瀏覽器面板中開啟。",
+      studioAddress: "這是 Traccia Engine 本身的網址，因此無法在瀏覽器面板中開啟。",
       clearDataSettingDescription:
         "清除瀏覽記錄、下載記錄、快取的頁面，以及頁面保存的 Cookie 和網站資料，並讓您登出各個網站。",
       clearDataDescription:
@@ -685,15 +685,15 @@ export const zhTW = {
       anyApp: "電腦操作",
       anyAppDescription: "允許模型查看螢幕並控制<b>滑鼠和鍵盤</b>。對話在開始前、使用新 App 前以及執行有風險的操作前都會詢問。截圖會傳送給與你對話的模型。",
       browser: "瀏覽器",
-      desktopOnlyDescription: "電腦操作在 Unsloth 桌面應用程式中執行。請在應用程式中開啟此設定來啟用。",
-      browserDescription: "允許模型在 Unsloth 的瀏覽器面板中開啟頁面、閱讀內容，並代為點按與輸入。",
+      desktopOnlyDescription: "電腦操作在 Traccia Engine 桌面應用程式中執行。請在應用程式中開啟此設定來啟用。",
+      browserDescription: "允許模型在 Traccia Engine 的瀏覽器面板中開啟頁面、閱讀內容，並代為點按與輸入。",
       screen: "查看螢幕",
       screenDescription: "macOS 會在「Screen & System Audio Recording」中要求此權限。",
       input: "使用滑鼠和鍵盤",
       inputDescription: "macOS 會在「輔助使用」中要求此權限。",
       allowed: "已允許",
       allow: "允許",
-      restartNote: "在系統設定中允許這兩項後，請重新啟動 Unsloth。",
+      restartNote: "在系統設定中允許這兩項後，請重新啟動 Traccia Engine。",
       coordinates: "模型的定位方式",
       coordinatesDescription: "自動會依模型系列選擇。如果點按位置不對，請變更此項。",
       coordinatesAuto: "自動",
@@ -755,7 +755,7 @@ export const zhTW = {
     seedHelp: "設定引擎的隨機種子。同時進行的聊天仍可能改變取樣的回覆。",
     default: "預設",
     installRequired: "需要安裝",
-    ownerRequired: "請要求 Unsloth 擁有者安裝這個引擎。",
+    ownerRequired: "請要求 Traccia Engine 擁有者安裝這個引擎。",
     cancelInstall: "取消安裝",
     installed: "已安裝 {version}",
     repair: "修復",
@@ -769,8 +769,8 @@ export const zhTW = {
     confirm: "要安裝 {engine} {version} 嗎？這可能需要下載數 GB 的資料。",
     confirmSized: "要安裝 {engine} {version} 嗎？約需下載 {size}。",
     wslSetup:
-      "在 Windows 上，{engine} 會在 Unsloth 設定的私人 WSL2 環境中執行。過程中會要求一次系統管理員權限，且可能需要重新啟動。",
-    wslReady: "在 Windows 上，{engine} 會在 Unsloth 的私人 WSL2 環境中執行。",
+      "在 Windows 上，{engine} 會在 Traccia Engine 設定的私人 WSL2 環境中執行。過程中會要求一次系統管理員權限，且可能需要重新啟動。",
+    wslReady: "在 Windows 上，{engine} 會在 Traccia Engine 的私人 WSL2 環境中執行。",
     wslRestart: "請重新啟動 Windows 以完成啟用 WSL2，然後再按一次「安裝」。",
     background: "會在背景安裝。",
     failed: "引擎安裝失敗。請重試，或使用預設引擎。",
@@ -790,11 +790,11 @@ export const zhTW = {
     copied: "已複製指令",
     copyFailed: "無法複製指令",
     copiedRunIt:
-      "已複製指令。請在執行 Unsloth 的電腦上於終端機中執行，然後切換到「高」。",
-    ownerOnly: "只有擁有者能在執行 Unsloth 的電腦上安裝。",
+      "已複製指令。請在執行 Traccia Engine 的電腦上於終端機中執行，然後切換到「高」。",
+    ownerOnly: "只有擁有者能在執行 Traccia Engine 的電腦上安裝。",
     windowsNote:
       "每次重新啟動後都需要一個系統管理員步驟。MXC 為預覽版，並非安全邊界。",
-    running: "正在設定。請在執行 Unsloth 的電腦上核准密碼或系統管理員權限要求…",
+    running: "正在設定。請在執行 Traccia Engine 的電腦上核准密碼或系統管理員權限要求…",
     succeeded: "作業系統沙箱已就緒。沙箱「高」已開啟。",
     stillUnavailable: "設定已完成，但作業系統沙箱仍未通過檢查。",
     declined: "密碼或系統管理員權限要求已遭拒絕。",
@@ -1031,7 +1031,7 @@ export const zhTW = {
       troubleshooting: "疑難排解",
       systemStatus: "系統狀態",
       sendFeedback: "傳送意見回饋",
-      about: "關於 Unsloth",
+      about: "關於 Traccia Engine",
     },
     find: {
       label: "在頁面中尋找",
@@ -1051,7 +1051,7 @@ export const zhTW = {
     },
     beta: "BETA",
     brand: "unsloth",
-    product: "Unsloth",
+    product: "Traccia Engine",
     accountMenu: "{name} 的帳號選單",
     updateAvailable: "有可用的更新",
     resize: {
@@ -1060,7 +1060,7 @@ export const zhTW = {
       drag: "拖曳以調整大小",
     },
     aria: {
-      home: "Unsloth 首頁",
+      home: "Traccia Engine 首頁",
       closeSidebar: "關閉側邊欄",
       openSidebar: "開啟側邊欄",
       resizeSidebar: "調整側邊欄大小或收合",
@@ -1300,7 +1300,7 @@ export const zhTW = {
       signInNameSave: "儲存名稱",
       title: "帳號",
       description:
-        "建立私人 Unsloth 帳號。新使用者以一次性設定碼登入，並自行設定密碼。",
+        "建立私人 Traccia Engine 帳號。新使用者以一次性設定碼登入，並自行設定密碼。",
       username: "使用者名稱",
       create: "建立帳號",
       createDescription: "分享設定碼，讓對方自行設定密碼。",
@@ -1354,7 +1354,7 @@ export const zhTW = {
     title: "設定",
     dialog: {
       title: "設定",
-      description: "管理您的 Unsloth 偏好設定。",
+      description: "管理您的 Traccia Engine 偏好設定。",
       closeAriaLabel: "關閉設定",
       searchPlaceholder: "搜尋設定…",
       searchNoResults: "找不到設定。",
@@ -1397,7 +1397,7 @@ export const zhTW = {
       showGeneratedMedia: "生成的媒體",
       showGeneratedMediaDescription:
         "來自「圖片」、「影片」與「音訊」頁面的圖片、影片與音訊。",
-      showFineTunesDescription: "您在 Unsloth 中訓練或匯出的模型。",
+      showFineTunesDescription: "您在 Traccia Engine 中訓練或匯出的模型。",
       deletingSection: "刪除",
       confirmDelete: "刪除前先確認",
       confirmDeleteDescription: "從檔案庫刪除檔案與資料夾前先詢問。",
@@ -1422,14 +1422,14 @@ export const zhTW = {
       storageError: "無法讀取檔案庫儲存空間。",
       locationsSection: "磁碟上的檔案",
       locationsDescription:
-        "Unsloth 存放各類檔案的位置。檔案庫資料夾只是 Unsloth 內的標籤，並不是磁碟上的資料夾。微調模型與匯出項目會保留在原處，因為訓練與聊天會依路徑參照它們。",
+        "Traccia Engine 存放各類檔案的位置。檔案庫資料夾只是 Traccia Engine 內的標籤，並不是磁碟上的資料夾。微調模型與匯出項目會保留在原處，因為訓練與聊天會依路徑參照它們。",
       locationUploads: "檔案庫上傳內容",
       locationExports: "匯出項目",
       revealFailed: "無法開啟檔案管理員",
       locationReset: "重設",
       locationMoveTitle: "將 {name} 移至新資料夾",
       locationMoveDescription:
-        "選擇任一資料夾。如果其中已有檔案，Unsloth 會在裡面建立自己的資料夾。目前位於此處的所有內容也會一併移動。",
+        "選擇任一資料夾。如果其中已有檔案，Traccia Engine 會在裡面建立自己的資料夾。目前位於此處的所有內容也會一併移動。",
       locationMoveAction: "移至此處",
       locationMoving: "正在移動 {name}…",
       locationMoved: "已移動 {name}",
@@ -1538,7 +1538,7 @@ export const zhTW = {
         },
         logOut: {
           label: "登出",
-          description: "登出 Unsloth",
+          description: "登出 Traccia Engine",
         },
         approveToolRequest: {
           label: "核准請求",
@@ -1754,13 +1754,13 @@ export const zhTW = {
       osIsolation: "作業系統沙箱（{backend}）",
       softwareSafeguards: "軟體防護措施",
       noReason:
-        "這裡目前沒有可用的作業系統沙箱，因此 Unsloth 會改為逐一檢查每次呼叫。",
+        "這裡目前沒有可用的作業系統沙箱，因此 Traccia Engine 會改為逐一檢查每次呼叫。",
       runsInCmd: "在 cmd.exe 中執行，因為 Git Bash 無法在 Windows 沙箱中啟動。",
       loadError: "無法載入沙箱狀態",
       saveError: "無法儲存沙箱設定",
       prepareError: "無法準備這部電腦",
       unsupported:
-        "此 Unsloth 伺服器尚未回報沙箱狀態。請更新 Unsloth 以在這裡管理。",
+        "此 Traccia Engine 伺服器尚未回報沙箱狀態。請更新 Traccia Engine 以在這裡管理。",
       windowsSection: "Windows 沙箱（預覽版）",
       windowsDescription:
         "Microsoft 的 MXC 沙箱。它會使用 Windows 內建的容器；在沒有內建容器的 Windows 版本上則使用備援方案。",
@@ -1773,11 +1773,11 @@ export const zhTW = {
         "適用於沒有內建容器的 Windows 版本。啟用後，Python 與終端機只能變更聊天資料夾中的檔案。",
       optInNotNeeded: "這部電腦不需要，因為內建容器可正常運作。",
       disclosure:
-        "備援沙箱需要執行一次系統管理員步驟「準備這部電腦」，且每次重新開機後都必須重複執行。工具執行期間，Unsloth 會暫時授予它所需資料夾的存取權。MXC 仍為預覽版，並非安全邊界。",
+        "備援沙箱需要執行一次系統管理員步驟「準備這部電腦」，且每次重新開機後都必須重複執行。工具執行期間，Traccia Engine 會暫時授予它所需資料夾的存取權。MXC 仍為預覽版，並非安全邊界。",
       lockedDacl: "由 UNSLOTH_MXC_ALLOW_DACL_FALLBACK 設定",
       grantsLabel: "加快工具啟動",
       grantsDescription:
-        "在多次呼叫之間保留 Unsloth 自身執行階段資料夾的唯讀存取權。關閉時，每次呼叫的啟動會慢幾秒。",
+        "在多次呼叫之間保留 Traccia Engine 自身執行階段資料夾的唯讀存取權。關閉時，每次呼叫的啟動會慢幾秒。",
       lockedGrants: "由 UNSLOTH_MXC_PERSISTENT_READ_GRANTS 設定",
       memoryLabel: "記憶體上限",
       memoryDescription:
@@ -1800,7 +1800,7 @@ export const zhTW = {
       prepDeclined: "系統管理員權限要求已遭拒絕。",
       prepFailed: "準備失敗。",
       setupLabel: "作業系統沙箱",
-      setupCommandHint: "在執行 Unsloth 的電腦上執行此命令：",
+      setupCommandHint: "在執行 Traccia Engine 的電腦上執行此命令：",
       macosBuiltIn: "macOS 內建沙箱，因此不需要安裝任何東西。",
       setupKeywords:
         "安裝 設定 沙箱 install setup bubblewrap bwrap seatbelt mxc sudo pkexec apparmor uac",
@@ -1830,12 +1830,12 @@ export const zhTW = {
       levelHigh: "高",
       levelLow: "低",
       levelHighShort: "為 Python 與終端機加上作業系統隔離",
-      editorMcpWarning: "即使沙箱層級設為高，{name} MCP 也會在 Unsloth 沙箱之外使用該應用程式的權限執行程式碼。這些程式碼可以存取專案以外的檔案。",
+      editorMcpWarning: "即使沙箱層級設為高，{name} MCP 也會在 Traccia Engine 沙箱之外使用該應用程式的權限執行程式碼。這些程式碼可以存取專案以外的檔案。",
       levelLowShort: "僅限軟體。有風險的程式碼會先詢問",
       levelFullAccessNote:
         "完整存取權會關閉沙箱。當您選擇其他等級時，此設定會再次生效。",
       learnMore: "瞭解詳情",
-      managedNote: "作業系統沙箱由此 Unsloth 伺服器的擁有者設定。",
+      managedNote: "作業系統沙箱由此 Traccia Engine 伺服器的擁有者設定。",
       trustedFoldersTitle: "受信任的資料夾",
       trustedFoldersLabel: "無需詢問即可執行",
       trustedFoldersDescription: "僅在你自己的聊天中，Python 和終端機可以無需核准即可讀取和執行這些資料夾中的檔案。寫入這些資料夾仍會詢問。每行一個資料夾。",
@@ -1847,7 +1847,7 @@ export const zhTW = {
       trustedFoldersInvalidPathError: "無法新增路徑中包含換行符號或首尾空白的資料夾。",
     },
     debugging: {
-      description: "不必離開應用程式即可閱讀 Unsloth 記錄檔。",
+      description: "不必離開應用程式即可閱讀 Traccia Engine 記錄檔。",
       logSection: "記錄檔",
       source: "記錄檔",
       sourceHint:
@@ -1892,9 +1892,9 @@ export const zhTW = {
       openLogsFolderFailed: "無法開啟記錄檔資料夾。",
       exportFailed: "無法下載記錄檔。",
       exportTooOld:
-        "執行中的 Unsloth 後端版本過舊，無法匯出記錄檔。請更新該後端並重新啟動。",
+        "執行中的 Traccia Engine 後端版本過舊，無法匯出記錄檔。請更新該後端並重新啟動。",
       exportForbidden:
-        "下載所有記錄檔需要已登入的 Unsloth 工作階段，僅有 API 金鑰並不足夠。",
+        "下載所有記錄檔需要已登入的 Traccia Engine 工作階段，僅有 API 金鑰並不足夠。",
       keywords:
         "偵錯 記錄 記錄檔 錯誤 當機 追蹤 疑難排解 診斷 失敗 debug debugging log logs error errors crash traceback stack trace troubleshoot diagnostics failed",
     },
@@ -1904,15 +1904,15 @@ export const zhTW = {
       dictation: {
         audioUploadTitle: "以錄音聽寫",
         audioUploadDescription:
-          "瀏覽器需要安全連線（HTTPS）才能直接在 Unsloth 中錄音。在此 HTTP 連線上，請改用手機的錄音程式，或選擇已儲存的錄音。Unsloth 伺服器會將音訊轉錄，並把文字加入您的訊息。",
+          "瀏覽器需要安全連線（HTTPS）才能直接在 Traccia Engine 中錄音。在此 HTTP 連線上，請改用手機的錄音程式，或選擇已儲存的錄音。Traccia Engine 伺服器會將音訊轉錄，並把文字加入您的訊息。",
         audioUploadChooseFile: "選擇錄音",
         audioUploadRecord: "錄製音訊",
         audioUploadIphoneHint:
           "在 iPhone 上，請先從「語音備忘錄」或其他錄音 App 儲存錄音，再於這裡選擇。",
         audioUploadServerModelNote:
-          "即使一般聽寫使用其他引擎，此錄音仍會使用上方所示、位於 Unsloth 伺服器上的本機模型。",
+          "即使一般聽寫使用其他引擎，此錄音仍會使用上方所示、位於 Traccia Engine 伺服器上的本機模型。",
         audioUploadAutomatic: "自動",
-        audioUploadModelReady: "已在此 Unsloth 伺服器上準備就緒",
+        audioUploadModelReady: "已在此 Traccia Engine 伺服器上準備就緒",
         audioUploadRetryTitle: "無法轉錄 {file}",
         audioUploadRetry: "重試轉錄",
         audioUploadChooseModel: "請在「語音」設定中選擇本機語音辨識模型。",
@@ -2011,7 +2011,7 @@ export const zhTW = {
         microphoneGrantDescription: "允許存取麥克風以顯示裝置名稱",
         allowMicrophone: "允許使用麥克風",
         micAccessBlocked:
-          "麥克風存取已遭封鎖。請允許此 Unsloth 頁面存取麥克風，然後再試一次。",
+          "麥克風存取已遭封鎖。請允許此 Traccia Engine 頁面存取麥克風，然後再試一次。",
         micAccessBlockedDesktop:
           "麥克風存取已遭封鎖。請再試一次並選擇「允許」，或在系統隱私權設定中啟用麥克風。",
         micAccessUnsupported: "此瀏覽器或環境不支援麥克風存取。",
@@ -2081,7 +2081,7 @@ export const zhTW = {
         engineSystemDescription: "裝置內建語音",
         engineStudioDescription: "使用在「音訊 › 文字轉語音」中載入的模型朗讀",
         engineSystem: "系統語音",
-        engineStudio: "Unsloth 模型",
+        engineStudio: "Traccia Engine 模型",
         engineCustom: "自訂端點",
         engineCustomDescription:
           "來自您的連線的 OpenAI 相容 TTS 伺服器（例如 Kokoro）",
@@ -2118,7 +2118,7 @@ export const zhTW = {
     },
     general: {
       title: "一般",
-      description: "Unsloth 的全域偏好設定。",
+      description: "Traccia Engine 的全域偏好設定。",
       account: "帳號",
       huggingFaceToken: "Hugging Face 存取權杖",
       huggingFaceTokenDescription: "用於載入受限模型及推送成品。",
@@ -2128,7 +2128,7 @@ export const zhTW = {
       checkingToken: "正在檢查權杖...",
       tokenValidated: "權杖已驗證",
       password: "密碼",
-      passwordDescription: "變更此 Unsloth 帳號的密碼。",
+      passwordDescription: "變更此 Traccia Engine 帳號的密碼。",
       passwordDialog: {
         trigger: "變更密碼",
         title: "變更密碼",
@@ -2136,7 +2136,7 @@ export const zhTW = {
         setTrigger: "設定遠端密碼",
         setTitle: "設定遠端密碼",
         setDescription:
-          "設定遠端瀏覽器以 unsloth 身分登入時使用的密碼（至少 {minLength} 個字元）。Unsloth 桌面應用程式仍會自動登入。",
+          "設定遠端瀏覽器以 unsloth 身分登入時使用的密碼（至少 {minLength} 個字元）。Traccia Engine 桌面應用程式仍會自動登入。",
         setSubmit: "設定密碼",
         setting: "正在設定...",
         setDone: "已設定密碼。",
@@ -2159,7 +2159,7 @@ export const zhTW = {
       mlWarmup: {
         sectionTitle: "啟動效能",
         description: "預先準備所選功能，加快首次使用速度。所有選項預設為關閉。啟用後可能載入共用相依套件，並增加閒置時的 RAM 用量。",
-        restartRequired: "變更將在重新啟動 Unsloth 後生效。",
+        restartRequired: "變更將在重新啟動 Traccia Engine 後生效。",
         hardwareLabel: "硬體偵測",
         hardwareDescription: "偵測 GPU 並準備 PyTorch。",
         textLabel: "文字模型",
@@ -2242,7 +2242,7 @@ export const zhTW = {
           "KV 快取 上下文 交換 恢復 圖片 影片 kv cache context swap resume image video",
         apiOnly: "只卸載由 API 載入的模型",
         apiOnlyDescription:
-          "閒置卸載會將您從 Unsloth 載入的模型保留在記憶體中，只釋放由 API 請求載入的模型。",
+          "閒置卸載會將您從 Traccia Engine 載入的模型保留在記憶體中，只釋放由 API 請求載入的模型。",
       },
       modelAliases: {
         sectionTitle: "模型別名（OpenAI API）",
@@ -2334,16 +2334,16 @@ export const zhTW = {
       },
       startup: {
         sectionTitle: "啟動",
-        launchAtLogin: "登入時執行 Unsloth",
+        launchAtLogin: "登入時執行 Traccia Engine",
         launchAtLoginDescription:
-          "登入時在背景啟動 Unsloth。在您開啟之前，它會留在選單列或系統匣中。",
+          "登入時在背景啟動 Traccia Engine。在您開啟之前，它會留在選單列或系統匣中。",
         closeToTray: "關閉時縮小至系統匣",
         closeToTrayDescription:
-          "關閉主視窗時，讓 Unsloth 及其伺服器繼續在背景執行。",
+          "關閉主視窗時，讓 Traccia Engine 及其伺服器繼續在背景執行。",
         closeToTraySaveError: "無法更新「關閉時縮小至系統匣」設定。",
         menuBarIcon: "顯示在選單列",
         menuBarIconDescription:
-          "在 macOS 選單列中顯示 Unsloth 圖示。隱藏時，Unsloth 會改為保留在 Dock 中，包括登入時自動啟動的情況。",
+          "在 macOS 選單列中顯示 Traccia Engine 圖示。隱藏時，Traccia Engine 會改為保留在 Dock 中，包括登入時自動啟動的情況。",
         menuBarIconSaveError: "無法更新選單列圖示設定。",
         loadError: "無法載入「登入時啟動」設定。",
         saveError: "無法更新「登入時啟動」設定。",
@@ -2352,7 +2352,7 @@ export const zhTW = {
         sectionTitle: "電源",
         keepAwake: "讓電腦保持喚醒",
         keepAwakeDescription:
-          "在 Unsloth 執行期間防止這台電腦自動進入睡眠。螢幕仍可關閉。",
+          "在 Traccia Engine 執行期間防止這台電腦自動進入睡眠。螢幕仍可關閉。",
         keepAwakeKeywords: "睡眠 休眠 待機 暫停 電源 sleep caffeinate",
         loadError: "無法載入讓電腦保持喚醒設定。",
         saveError: "無法更新讓電腦保持喚醒設定。",
@@ -2362,10 +2362,10 @@ export const zhTW = {
         sourceDescription:
           "模型中心搜尋與下載的來源。若 Hugging Face 在您的網路上遭封鎖或速度緩慢，請選擇 ModelScope。",
         sourceFallback:
-          "無法啟動 ModelScope，因此目前使用 Hugging Face。請查看 Unsloth 記錄檔。",
+          "無法啟動 ModelScope，因此目前使用 Hugging Face。請查看 Traccia Engine 記錄檔。",
         autoSourceTitle: "模型來源已切換為 ModelScope",
         autoSourceDescription:
-          "Hugging Face 在您所在的地區經常速度緩慢或遭封鎖，因此 Unsloth 現在改從 ModelScope 下載模型。",
+          "Hugging Face 在您所在的地區經常速度緩慢或遭封鎖，因此 Traccia Engine 現在改從 ModelScope 下載模型。",
         autoSourceAction: "開啟模型來源設定",
         sectionTitle: "模型中心",
         endpoint: "Hugging Face 端點",
@@ -2488,7 +2488,7 @@ export const zhTW = {
         menuSubtitle: "用於檔案搜尋",
         device: "嵌入裝置",
         deviceDescription:
-          "嵌入模型的執行位置，適用於所有模型。GPU 為大量文件建立索引的速度較快，但在 Unsloth 重新啟動前會持續占用部分 VRAM。",
+          "嵌入模型的執行位置，適用於所有模型。GPU 為大量文件建立索引的速度較快，但在 Traccia Engine 重新啟動前會持續占用部分 VRAM。",
         deviceAuto: "自動",
         deviceCpu: "CPU",
         deviceGpu: "GPU",
@@ -2549,19 +2549,19 @@ export const zhTW = {
         action: "重設偏好設定",
         confirmTitle: "要重設所有本機偏好設定嗎？",
         confirmDescription:
-          "清除僅存於本機的偏好設定，並重新載入 Unsloth。聊天、API 存取權及儲存在資料庫中的設定都會保留。",
+          "清除僅存於本機的偏好設定，並重新載入 Traccia Engine。聊天、API 存取權及儲存在資料庫中的設定都會保留。",
         confirmAction: "重設並重新載入",
       },
     },
     profile: {
       title: "帳戶",
-      description: "您的個人檔案在 Unsloth 中的顯示方式。",
+      description: "您的個人檔案在 Traccia Engine 中的顯示方式。",
       changePicture: "變更大頭貼",
       uploadPhoto: "上傳相片",
       removePhoto: "移除",
       pictureOptions: "大頭貼選項",
       displayName: "顯示名稱",
-      nickname: "Unsloth 該怎麼稱呼您？",
+      nickname: "Traccia Engine 該怎麼稱呼您？",
       nicknamePlaceholder: "暱稱",
       nicknameSaved: "已儲存偏好的稱呼",
       avatarShape: "頭像形狀",
@@ -2592,12 +2592,12 @@ export const zhTW = {
       stats: {
         title: "您的統計資料",
         subtitle:
-          "以下所有數據都是根據您自己的記錄計算。不會收集任何資料，也不會傳送給 Unsloth。",
+          "以下所有數據都是根據您自己的記錄計算。不會收集任何資料，也不會傳送給 Traccia Engine。",
         retry: "再試一次",
         exportCsv: "匯出 CSV",
         exportError: "無法匯出您的 token 用量",
         privacyNote:
-          "統計資料是根據您的 Unsloth 安裝所保存的本機聊天、API 用量和訓練記錄計算而來。API 提示詞、回應和金鑰絕不會為了統計而儲存。不會傳送任何資料給 Unsloth 或任何第三方。",
+          "統計資料是根據您的 Traccia Engine 安裝所保存的本機聊天、API 用量和訓練記錄計算而來。API 提示詞、回應和金鑰絕不會為了統計而儲存。不會傳送任何資料給 Traccia Engine 或任何第三方。",
         emptyChats:
           "尚無聊天或 API 用量。開始一段對話，或發出經過驗證的本機 API 請求，您的統計資料就會顯示在這裡。",
         lifetimeTokens: "累計 token 數",
@@ -2629,7 +2629,7 @@ export const zhTW = {
         tokensIn: "已傳送 token",
         tokensOut: "已產生 token",
         totalTokens: "token 總數",
-        studioChatTokens: "Unsloth 聊天 token",
+        studioChatTokens: "Traccia Engine 聊天 token",
         apiTokens: "API token",
         cachedTokens: "已快取 token",
         cachedValue: "{tokens}（占輸入的 {percent}%）",
@@ -2660,7 +2660,7 @@ export const zhTW = {
     },
     appearance: {
       title: "外觀",
-      description: "Unsloth 在此裝置上的外觀。",
+      description: "Traccia Engine 在此裝置上的外觀。",
       themeFile: {
         title: "主題檔案",
         importLabel: "匯入主題",
@@ -2688,7 +2688,7 @@ export const zhTW = {
         undone: "已還原先前的外觀",
         undoneWithoutBackground: "已還原先前的外觀，但無法還原背景圖片。",
         fileTooLarge: "此檔案太大，不像是主題檔案。",
-        fileInvalid: "此檔案不是有效的 Unsloth 主題。",
+        fileInvalid: "此檔案不是有效的 Traccia Engine 主題。",
         change: {
           palette: "配色主題",
           colors: "顏色與對比度",
@@ -2701,7 +2701,7 @@ export const zhTW = {
           background: "背景圖片",
         },
         warning: {
-          newerVersion: "此檔案由較新版本的 Unsloth 建立。此版本無法辨識的設定已略過。",
+          newerVersion: "此檔案由較新版本的 Traccia Engine 建立。此版本無法辨識的設定已略過。",
           unknownPalette: "未知的配色主題「{palette}」，已改用標準配色。",
           unknown: "已略過未知的設定：{path}",
           invalid: "已取代無效的值：{path}",
@@ -2713,25 +2713,25 @@ export const zhTW = {
         sectionTitle: "繪製",
         label: "GPU 繪製",
         description:
-          "使用顯示卡繪製 Unsloth。「自動」只會在已知可正常運作的環境中使用。變更會在 Unsloth 重新啟動後生效。",
+          "使用顯示卡繪製 Traccia Engine。「自動」只會在已知可正常運作的環境中使用。變更會在 Traccia Engine 重新啟動後生效。",
         auto: "自動",
         on: "開啟",
         off: "關閉",
         oldWebkitWarning:
-          "Wayland 上的 WebKitGTK {version}：在使用分數縮放的 NVIDIA 環境中，GPU 繪製可能會在啟動時當機（WebKit 錯誤 280210）。若發生此情況，Unsloth 會自動切換回 CPU 繪製。在 WebKitGTK 2.50.4 上實測沒有加速效果（兩者皆為 8 fps），因此不建議在此選擇「開啟」。",
+          "Wayland 上的 WebKitGTK {version}：在使用分數縮放的 NVIDIA 環境中，GPU 繪製可能會在啟動時當機（WebKit 錯誤 280210）。若發生此情況，Traccia Engine 會自動切換回 CPU 繪製。在 WebKitGTK 2.50.4 上實測沒有加速效果（兩者皆為 8 fps），因此不建議在此選擇「開啟」。",
         oldDriverWarning:
-          "X11 上的 NVIDIA 驅動程式 {version}：在驅動程式更新至 590 或更新版本之前，Unsloth 會保持關閉 GPU 繪製。較舊的驅動程式每繪製一個影格就會洩漏一個檔案描述元，視窗會在幾分鐘內停止繪製。",
+          "X11 上的 NVIDIA 驅動程式 {version}：在驅動程式更新至 590 或更新版本之前，Traccia Engine 會保持關閉 GPU 繪製。較舊的驅動程式每繪製一個影格就會洩漏一個檔案描述元，視窗會在幾分鐘內停止繪製。",
         fallbackNote:
-          "GPU 繪製在此系統啟動時當機，因此 Unsloth 目前使用 CPU 繪製。",
+          "GPU 繪製在此系統啟動時當機，因此 Traccia Engine 目前使用 CPU 繪製。",
         tryAgain: "再試一次 GPU",
         envOverride: "由環境變數 {name} 設定。移除該變數之前，此設定不會生效。",
         macNote:
           "macOS 一律使用 GPU 繪製。WebKit 沒有可關閉此功能的受支援開關。",
-        restartPending: "重新啟動 Unsloth 以套用。",
+        restartPending: "重新啟動 Traccia Engine 以套用。",
         restartNow: "立即重新啟動",
         loadError: "無法載入 GPU 繪製設定。",
         saveError: "無法儲存 GPU 繪製設定。",
-        restartError: "無法重新啟動 Unsloth。",
+        restartError: "無法重新啟動 Traccia Engine。",
       },
       theme: {
         title: "視覺風格",
@@ -2743,7 +2743,7 @@ export const zhTW = {
       },
       palette: {
         label: "主題",
-        description: "Unsloth 在淺色與深色模式中使用的色彩。",
+        description: "Traccia Engine 在淺色與深色模式中使用的色彩。",
         standard: "標準",
         moreThemes: "更多主題",
       },
@@ -2835,7 +2835,7 @@ export const zhTW = {
         },
         uiFontSize: {
           label: "介面字型大小",
-          description: "調整 Unsloth 介面使用的基本字型大小。",
+          description: "調整 Traccia Engine 介面使用的基本字型大小。",
         },
         codeFontSize: {
           label: "程式碼字型大小",
@@ -2867,7 +2867,7 @@ export const zhTW = {
       language: {
         title: "語言",
         label: "顯示語言",
-        description: "Unsloth 使用的語言。",
+        description: "Traccia Engine 使用的語言。",
         autoDetect: "自動偵測",
         search: "搜尋語言",
         noResults: "沒有符合的語言",
@@ -2896,12 +2896,12 @@ export const zhTW = {
     },
     resources: {
       title: "系統與引擎",
-      description: "監控此 Unsloth 伺服器的硬體與儲存空間。",
+      description: "監控此 Traccia Engine 伺服器的硬體與儲存空間。",
       liveUpdates: "即時更新",
       floatingWindow: "浮動視窗",
       showFloatingWindow: "顯示浮動視窗",
       showFloatingWindowDescription:
-        "在 Unsloth 上方持續顯示 CPU、RAM 和 GPU 使用量。",
+        "在 Traccia Engine 上方持續顯示 CPU、RAM 和 GPU 使用量。",
       liveMonitor: {
         title: "即時監控",
         apiTitle: "API 監控",
@@ -2915,15 +2915,15 @@ export const zhTW = {
         refreshRate: "重新整理頻率",
         refreshRateDescription: "浮動監視器開啟時讀取記憶體與 GPU 使用量的頻率。",
         refreshEvery: "每 {seconds} 秒",
-        unsloth: "Unsloth",
+        unsloth: "Traccia Engine",
         otherApps: "其他應用程式",
         otherInUse: "其他使用",
         freeLabel: "可用",
-        unslothApp: "Unsloth 應用程式",
-        unslothShare: "顯示 Unsloth 的占用",
-        unslothShareDescription: "將記憶體分成 Unsloth 使用的、其他應用程式使用的，以及可用的部分。",
+        unslothApp: "Traccia Engine 應用程式",
+        unslothShare: "顯示 Traccia Engine 的占用",
+        unslothShareDescription: "將記憶體分成 Traccia Engine 使用的、其他應用程式使用的，以及可用的部分。",
         modelBreakdown: "依模型細分",
-        modelBreakdownDescription: "將記憶體條中 Unsloth 的部分細分為每個已載入的模型與應用程式其餘部分。",
+        modelBreakdownDescription: "將記憶體條中 Traccia Engine 的部分細分為每個已載入的模型與應用程式其餘部分。",
         autoOpen: "自動開啟浮動監控",
         autoOpenDescription: "收到 API 流量時開啟一個小面板。",
         cpu: "CPU",
@@ -3011,7 +3011,7 @@ export const zhTW = {
           description: "使用您自己建置的 llama-server。",
           hint: "選擇包含 llama-server 的 llama.cpp 資料夾，或是 llama-server 位於 build/bin 下的建置版本。自訂執行環境會用於 GGUF 聊天、嵌入及支援的語音模型。環境變數仍具有較高優先順序。",
           automatic: "自動（內建）",
-          bundled: "使用 Unsloth 安裝的 llama.cpp 執行環境。",
+          bundled: "使用 Traccia Engine 安裝的 llama.cpp 執行環境。",
           active: "下次載入模型時將使用您自訂的 llama-server。",
           environmentManaged: "由環境變數 {variable} 管理。",
           missingBinary:
@@ -3036,7 +3036,7 @@ export const zhTW = {
         unsupported: {
           notInstalled: "找不到受管理的 llama.cpp 安裝，因此沒有可切換的後端。",
           localLink:
-            "llama.cpp 是您自行連結的本機目錄，因此 Unsloth 不會取代它。",
+            "llama.cpp 是您自行連結的本機目錄，因此 Traccia Engine 不會取代它。",
           sourceBuild: "此 llama.cpp 是從原始碼建置，因此無法在此切換其後端。",
           customPath: "已選取自訂 llama.cpp 資料夾。運算後端由其建置版本決定。",
           unresolved: "無法檢查可用的後端。請檢查網路連線後再試一次。",
@@ -3068,12 +3068,12 @@ export const zhTW = {
         multiModelDescriptionAlways:
           "載入模型時絕不會卸載其他模型。空間不足的模型不會載入。閒置自動卸載和訓練仍會釋放記憶體。",
         multiModelHint:
-          "適用於聊天、語音、圖片和影片模型。每個已載入的聊天模型會回應指定該模型的請求。有多個 GPU 時，Unsloth 會嘗試將新模型放在沒有其他模型使用的 GPU 上。「空間足夠時」會保留約 1 GB 的餘裕。與其他模型一起載入的模型只能使用其他模型剩下的記憶體，因此啟動時的上下文可能較短。「空間足夠時」和「一律」絕不會卸載其他 GPU 上的模型。",
+          "適用於聊天、語音、圖片和影片模型。每個已載入的聊天模型會回應指定該模型的請求。有多個 GPU 時，Traccia Engine 會嘗試將新模型放在沒有其他模型使用的 GPU 上。「空間足夠時」會保留約 1 GB 的餘裕。與其他模型一起載入的模型只能使用其他模型剩下的記憶體，因此啟動時的上下文可能較短。「空間足夠時」和「一律」絕不會卸載其他 GPU 上的模型。",
         allowOversizedLoad: "允許載入超出記憶體的模型",
         allowOversizedLoadDescription:
           "即使記憶體檢查顯示空間不足，仍載入圖片和影片模型。",
         allowOversizedLoadHint:
-          "適用於 CPU 與 GPU 共用同一記憶體集區的情況（Apple Silicon、內建顯示晶片）。當 Unsloth 估計的模型權重大小超過為作業系統保留空間後剩餘的記憶體時，會拒絕載入。開啟此選項後，仍會嘗試載入這些模型。估計值可能偏高或偏低：超出記憶體的載入可能失敗、耗盡所有記憶體、導致電腦大量使用置換空間或停止回應，或使 Unsloth 停止運作。預設為關閉。",
+          "適用於 CPU 與 GPU 共用同一記憶體集區的情況（Apple Silicon、內建顯示晶片）。當 Traccia Engine 估計的模型權重大小超過為作業系統保留空間後剩餘的記憶體時，會拒絕載入。開啟此選項後，仍會嘗試載入這些模型。估計值可能偏高或偏低：超出記憶體的載入可能失敗、耗盡所有記憶體、導致電腦大量使用置換空間或停止回應，或使 Traccia Engine 停止運作。預設為關閉。",
         mediaIdleUnloadDescription:
           "閒置達此秒數後卸載圖片和影片模型以釋放 VRAM。0 表示保持載入，最小值為 60。",
         mlockVetoed:
@@ -3130,7 +3130,7 @@ export const zhTW = {
         caches: {
           label: "快取檔案",
           description: "快取共占用 {size}，其中 {reclaimable} 可立即清除。",
-          hint: "Unsloth 會在需要時重新建立的套件下載、已編譯核心和傳輸快取。下載的模型、專案、聊天、設定以及您的 Hugging Face 權杖絕不會在此清除。",
+          hint: "Traccia Engine 會在需要時重新建立的套件下載、已編譯核心和傳輸快取。下載的模型、專案、聊天、設定以及您的 Hugging Face 權杖絕不會在此清除。",
           keywords:
             "快取 清除 清理 釋放 空間 磁碟 已編譯 暫存 cache caches purge prune clear clean free space disk uv pip npm bun triton inductor cuda numba matplotlib vllm compiled xet temporary",
           measuring: "正在計算快取大小...",
@@ -3151,7 +3151,7 @@ export const zhTW = {
           confirmDescription: "這將釋放約 {size}。",
           confirmOneTitle: "要清除 {name} 嗎？",
           safety:
-            "Unsloth 會在下次需要時重新建立快取。下載的模型、專案、聊天、設定以及您的 Hugging Face 權杖都不會受到影響。",
+            "Traccia Engine 會在下次需要時重新建立快取。下載的模型、專案、聊天、設定以及您的 Hugging Face 權杖都不會受到影響。",
           hubCost: "這是模型快取。清除後，下次使用這些模型時會重新下載。",
           datasetsCost: "清除後，下次使用這些資料集時會重新下載。",
           npuCost:
@@ -3172,7 +3172,7 @@ export const zhTW = {
             numba: "Numba 編譯快取",
             matplotlib: "Matplotlib 字型快取",
             vllm: "vLLM 快取",
-            unslothCompiled: "Unsloth 已編譯模組",
+            unslothCompiled: "Traccia Engine 已編譯模組",
             hfXet: "Hugging Face 傳輸快取",
             hfAssets: "Hugging Face 資源快取",
             hfDatasets: "Hugging Face 資料集快取",
@@ -3211,7 +3211,7 @@ export const zhTW = {
       vscodeNote:
         "VS Code 是例外：此指令會將提供的模型加入 VS Code 的 Copilot Chat 模型清單（chatLanguageModels.json）。",
       intro:
-        "可將 Claude Code、Codex、DeepSeek Harness、Hermes、OpenClaw、OpenCode 及其他代理程式連接到由 Unsloth 在本機提供的模型，完全離線運作。它會執行與 OpenAI 相容的伺服器，且絕不會更動代理程式的設定檔。",
+        "可將 Claude Code、Codex、DeepSeek Harness、Hermes、OpenClaw、OpenCode 及其他代理程式連接到由 Traccia Engine 在本機提供的模型，完全離線運作。它會執行與 OpenAI 相容的伺服器，且絕不會更動代理程式的設定檔。",
       readDocs: "閱讀說明文件",
       copy: "複製",
       copied: "已複製",
@@ -3235,16 +3235,16 @@ export const zhTW = {
       agentDocs: "開啟 {agent} 設定說明文件",
       copyGeneratedCommand: "複製產生的指令",
       automaticSettingsNote:
-        "若您未設定任何旗標，Unsloth 會自動套用模型的建議設定。",
+        "若您未設定任何旗標，Traccia Engine 會自動套用模型的建議設定。",
       configurationNote: "您也可以調整任何設定。請參閱下方或",
       configurationDocs: "說明文件",
       configurationFlagsSuffix: "以了解可用旗標。",
       modelNote:
-        "Claude Code 和 Codex 需要由 llama-server 提供的 GGUF 模型，或 MLX 模型。其他代理程式也可以使用以 Transformers 為後端的模型；移除 --model 即可使用 Unsloth 中已載入的模型。",
+        "Claude Code 和 Codex 需要由 llama-server 提供的 GGUF 模型，或 MLX 模型。其他代理程式也可以使用以 Transformers 為後端的模型；移除 --model 即可使用 Traccia Engine 中已載入的模型。",
       subagent: {
         title: "將本機模型用作子代理程式",
         description:
-          "讓 {agent} 繼續使用目前的模型，並將選定的任務委派給這個本機 Unsloth 模型。",
+          "讓 {agent} 繼續使用目前的模型，並將選定的任務委派給這個本機 Traccia Engine 模型。",
         setupCommand: "設定指令",
         copySetupCommand: "複製子代理程式設定指令",
         usagePrompt: "接著在 {agent} 中輸入：",
@@ -3255,7 +3255,7 @@ export const zhTW = {
       quickstart: {
         title: "建立指令",
         description:
-          "針對 Unsloth 中目前載入的模型啟動代理程式。請先載入模型，再將 claude 換成下方任一支援的代理程式。",
+          "針對 Traccia Engine 中目前載入的模型啟動代理程式。請先載入模型，再將 claude 換成下方任一支援的代理程式。",
         noneDetected: "在您的 PATH 中找不到支援的代理程式 CLI。",
         installed: "已安裝",
       },
@@ -3274,19 +3274,19 @@ export const zhTW = {
       options: {
         title: "常用選項",
         description:
-          "Unsloth 會先解析自己的旗標；無法辨識的參數會直接傳遞給代理程式。",
+          "Traccia Engine 會先解析自己的旗標；無法辨識的參數會直接傳遞給代理程式。",
         model:
-          "選擇模型。若未指定 --model，unsloth start 會使用 Unsloth 中目前載入的模型，若未載入任何模型則會發生錯誤。",
+          "選擇模型。若未指定 --model，unsloth start 會使用 Traccia Engine 中目前載入的模型，若未載入任何模型則會發生錯誤。",
         contextLength: "設定要求的上下文視窗（別名：--max-seq-length）。",
         ggufVariant: "選擇 GGUF 量化變體。",
         loadIn4bit: "切換 Hugging Face 模型的 4 位元載入。",
         tensorParallel: "切換跨多個 GPU 的張量平行運算。",
         serve: "啟用或停用自動本機伺服器。",
         launch: "啟動代理程式，或只列印指令和環境變數。",
-        persist: "在每次執行之間保留由 Unsloth 管理的代理程式儲存資料。",
+        persist: "在每次執行之間保留由 Traccia Engine 管理的代理程式儲存資料。",
         asSubagent:
-          "讓上層代理程式繼續使用目前的模型，並將 Unsloth 註冊為本機子代理程式（Claude Code、Codex、OpenCode 和 Pi）。",
-        apiKey: "提供您的 Unsloth API 金鑰（或設定 UNSLOTH_API_KEY）。",
+          "讓上層代理程式繼續使用目前的模型，並將 Traccia Engine 註冊為本機子代理程式（Claude Code、Codex、OpenCode 和 Pi）。",
+        apiKey: "提供您的 Traccia Engine API 金鑰（或設定 UNSLOTH_API_KEY）。",
         reasoning:
           "在聊天中使用推理：on、off 或 auto。auto 會依照模型的聊天範本，通常代表開啟。",
         reasoningEffort:
@@ -3294,14 +3294,14 @@ export const zhTW = {
         yolo: "略過核准提示。僅限在受信任的環境中使用。",
       },
       remote: {
-        title: "連線至遠端 Unsloth",
+        title: "連線至遠端 Traccia Engine",
         description:
-          "在啟動前設定以下變數，即可讓 unsloth start 指向在其他位置執行的 Unsloth 執行個體（或直接傳入 --api-key）：",
+          "在啟動前設定以下變數，即可讓 unsloth start 指向在其他位置執行的 Traccia Engine 執行個體（或直接傳入 --api-key）：",
       },
       passthrough: {
         title: "傳遞代理程式參數",
         description:
-          "Unsloth 旗標之後的參數會轉送給代理程式本身，因此 resume 等原生指令仍可正常使用：",
+          "Traccia Engine 旗標之後的參數會轉送給代理程式本身，因此 resume 等原生指令仍可正常使用：",
       },
       dryRun: {
         title: "預覽而不啟動",
@@ -3400,9 +3400,9 @@ export const zhTW = {
         "捲動 自動捲動 跟隨 底部 跳轉 串流 產生 鎖定 自動 手動 scroll autoscroll auto-scroll follow stick bottom jump streaming generating viewport lock hold auto manual",
       replyNotification: "回覆完成時通知",
       replyNotificationDescription:
-        "當 Unsloth 縮到最小或在背景執行時，回覆完成後顯示系統通知。",
+        "當 Traccia Engine 縮到最小或在背景執行時，回覆完成後顯示系統通知。",
       replyNotificationBlocked:
-        "通知已遭封鎖。請在瀏覽器或系統設定中允許 Unsloth 傳送通知，然後再試一次。",
+        "通知已遭封鎖。請在瀏覽器或系統設定中允許 Traccia Engine 傳送通知，然後再試一次。",
       replyNotificationKeywords:
         "通知 提醒 完成 就緒 回應 回覆 背景 最小化 桌面 音效 notify notification alert done finished complete ready response reply background minimized desktop sound",
       showLinkPreviews: "連結預覽",
@@ -3469,7 +3469,7 @@ export const zhTW = {
       toolResultLimitDescription:
         "模型讀取單一 Python、終端機或 MCP 工具結果的字元數。預設為 {count}。",
       toolResultLimitHint:
-        "較長的 Python 和終端機輸出會儲存為檔案，供模型分段讀取。較高的上限適用於在 Unsloth 中執行的模型，上下文視窗較小的模型仍會取得較少內容。除非您調低，否則 API 模型會維持預設值。",
+        "較長的 Python 和終端機輸出會儲存為檔案，供模型分段讀取。較高的上限適用於在 Traccia Engine 中執行的模型，上下文視窗較小的模型仍會取得較少內容。除非您調低，否則 API 模型會維持預設值。",
       toolResultLimitDefault: "{count}（預設）",
       toolResultLimitLocked: "由 UNSLOTH_TOOL_RESULT_MAX_CHARS 設定",
       toolResultLimitLoadError: "無法載入工具輸出長度。",
@@ -3594,7 +3594,7 @@ export const zhTW = {
       importFailed: "匯入失敗。",
       importFromSource: "從 {source} 匯入",
       importFromSourceDescription:
-        "將您的 {source} 對話複製到 Unsloth，並依所屬專案分組。",
+        "將您的 {source} 對話複製到 Traccia Engine，並依所屬專案分組。",
       importingAction: "正在匯入...",
       importedSourceOneChat: "已從 {source} 匯入 1 個對話。",
       importedSourceChatCount: "已從 {source} 匯入 {count} 個對話。",
@@ -3798,11 +3798,11 @@ export const zhTW = {
     },
     remoteLan: {
       title: "遠端與區域網路",
-      description: "透過區域網路或臨時公開 URL，從您的其他裝置存取此 Unsloth。",
+      description: "透過區域網路或臨時公開 URL，從您的其他裝置存取此 Traccia Engine。",
     },
     apiKeys: {
       title: "API",
-      description: "透過與 OpenAI 及 Anthropic 相容的 API 存取 Unsloth。",
+      description: "透過與 OpenAI 及 Anthropic 相容的 API 存取 Traccia Engine。",
       readDocs: "閱讀 API 文件",
       noAccess: "尚無 API 存取權。",
       accessTokens: "存取權杖",
@@ -3823,7 +3823,7 @@ export const zhTW = {
       expiresInDaysHint: "{n} 天後到期",
       accessFull: "完整存取",
       accessInference: "僅推論",
-      accessFullHint: "可以使用整個 Unsloth API，包括載入、下載和刪除模型",
+      accessFullHint: "可以使用整個 Traccia Engine API，包括載入、下載和刪除模型",
       accessInferenceHint: "可以與已載入的模型對話並列出它們，但不能載入、卸載或下載模型，也不能變更設定",
       accessInferenceBadge: "推論",
       accessError: "無法變更此金鑰的存取權限",
@@ -3849,7 +3849,7 @@ export const zhTW = {
       osWindows: "Windows",
       secureHttps: "安全 HTTPS",
       secureHttpsHint:
-        "0.0.0.0 連接埠仍可從任何地方存取。若要完整的安全性，請使用 --secure 啟動 Unsloth，僅公開此 HTTPS 連結。",
+        "0.0.0.0 連接埠仍可從任何地方存取。若要完整的安全性，請使用 --secure 啟動 Traccia Engine，僅公開此 HTTPS 連結。",
       copyTunnelUrl: "複製通道 URL",
       copySnippet: "複製程式碼片段",
       copy: "複製",
@@ -3989,35 +3989,35 @@ export const zhTW = {
       mcp: {
         title: "代理程式存取（MCP）",
         description:
-          "讓 Claude Code 和 Codex 等程式設計代理程式透過 MCP 使用 Unsloth。",
+          "讓 Claude Code 和 Codex 等程式設計代理程式透過 MCP 使用 Traccia Engine。",
         enable: "允許代理程式連線",
-        enableDescription: "為帶有 Unsloth API 金鑰的請求提供 /mcp/ 服務。",
+        enableDescription: "為帶有 Traccia Engine API 金鑰的請求提供 /mcp/ 服務。",
         lockedByEnv: "由 {name} 設定。",
         loadError: "無法載入代理程式存取設定。",
         saveError: "無法儲存代理程式存取設定。",
         agent: "代理程式",
         exportKeyHint:
-          "啟動代理程式前，請將 {name} 設為 Unsloth API 金鑰。",
+          "啟動代理程式前，請將 {name} 設為 Traccia Engine API 金鑰。",
         configFileHint: "將此內容加入 {path}。",
         keywords:
           "mcp model context protocol 模型上下文協定 agents 代理程式 claude codex tools 工具",
       },
     },
     mcp: {
-      title: "Unsloth MCP",
-      keyHint: "代理程式使用 Unsloth API 金鑰登入。",
+      title: "Traccia Engine MCP",
+      keyHint: "代理程式使用 Traccia Engine API 金鑰登入。",
       createKey: "建立 API 金鑰",
       tools: {
         title: "工具",
         count: "已開啟 {on}/{total}",
         choose: "選擇工具",
-        dialogTitle: "Unsloth MCP 工具",
+        dialogTitle: "Traccia Engine MCP 工具",
         allTools: "所有工具",
         selectAll: "全選",
         selectNone: "全不選",
         description:
           "每個開啟的工具都會增加代理程式開始前要讀取的內容，所以請關閉不需要的工具。代理程式永遠看不到已關閉的工具，對它的呼叫會被拒絕。已連線的代理程式在重新連線後才會看到變更。",
-        saveError: "無法儲存 Unsloth MCP 工具設定。",
+        saveError: "無法儲存 Traccia Engine MCP 工具設定。",
         chatNote: "聊天永遠不會取得 {tools}。",
         groups: {
           models: "模型",
@@ -4089,7 +4089,7 @@ export const zhTW = {
     about: {
       title: "關於",
       description: "文件、版本資訊、意見回饋與組建資訊。",
-      studioVersion: "Unsloth 版本",
+      studioVersion: "Traccia Engine 版本",
       packageVersion: "套件版本",
       desktopAppVersion: "桌面應用程式版本",
       desktopAppVersionUnavailable: "無法取得",
@@ -4102,7 +4102,7 @@ export const zhTW = {
       engines: {
         title: "引擎",
         description:
-          "Unsloth 用來執行模型的執行環境。更新會在背景安裝，不需重新啟動。",
+          "Traccia Engine 用來執行模型的執行環境。更新會在背景安裝，不需重新啟動。",
         updatesLabel: "引擎更新",
         notInstalled: "未安裝",
         available: "{version} 可供使用",
@@ -4110,7 +4110,7 @@ export const zhTW = {
         updatesAvailable: "有可用的更新",
         checking: "正在檢查更新...",
         checkFailed: "無法檢查更新。請稍後再試。",
-        unsupported: "此安裝的引擎由 Unsloth 以外的方式管理。",
+        unsupported: "此安裝的引擎由 Traccia Engine 以外的方式管理。",
         checkForUpdates: "檢查更新",
         update: "更新",
         updating: "正在更新...",
@@ -4132,26 +4132,26 @@ export const zhTW = {
       reportIssue: "回報問題",
       license: {
         sectionTitle: "授權",
-        studioLabel: "Unsloth",
+        studioLabel: "Traccia Engine",
         studioLicense: "AGPL-3.0",
         studioDescription: "依 GNU AGPL v3.0 開放原始碼。",
-        libraryLabel: "Unsloth Core",
+        libraryLabel: "Traccia Engine Core",
         libraryLicense: "Apache-2.0",
         libraryDescription: "依 Apache 2.0 授權。",
       },
       dangerZone: "危險區域",
-      shutDownStudio: "關閉 Unsloth",
-      shutDownStudioDescription: "停止 Unsloth 伺服器並結束您的工作階段。",
+      shutDownStudio: "關閉 Traccia Engine",
+      shutDownStudioDescription: "停止 Traccia Engine 伺服器並結束您的工作階段。",
       shutDown: "關閉",
       update: {
-        title: "更新 Unsloth",
+        title: "更新 Traccia Engine",
         commandText: "{label} 文字",
         copied: "已複製",
         copyCommand: "複製指令",
         commandCopied: "已複製 {label}",
         copyNamedCommand: "複製 {label}",
-        checkingInstall: "正在檢查 Unsloth 的安裝方式...",
-        installIntro: "安裝或更新 Unsloth：",
+        checkingInstall: "正在檢查 Traccia Engine 的安裝方式...",
+        installIntro: "安裝或更新 Traccia Engine：",
         localUpdateHeading: "本機更新",
         installCommandUnix: "macOS/Linux 安裝指令",
         installCommandWindows: "Windows 安裝指令",
@@ -4164,7 +4164,7 @@ export const zhTW = {
           "偵測到從原始碼或 VCS 套件安裝。請從原本的本機路徑或 Git URL 重新安裝。",
         repoCheckoutFallback:
           "如果您仍保有存放庫的 checkout，請從中執行本機安裝程式：",
-        restartAfterUpdate: "更新後請重新啟動 Unsloth。",
+        restartAfterUpdate: "更新後請重新啟動 Traccia Engine。",
         desktopReady: "桌面應用程式更新",
         desktopReadyDescription: "檢查是否有較新的桌面應用程式版本。",
         desktopChecking: "正在檢查更新",
@@ -4172,12 +4172,12 @@ export const zhTW = {
         desktopAvailable: "桌面應用程式 {version} 已推出",
         desktopAvailableDescription: "立即更新，完成後桌面應用程式將重新啟動。",
         desktopExternalServer:
-          "已連線到連接埠 {port} 上並非由此應用程式啟動的 Unsloth 伺服器，例如在終端機中執行的 `unsloth studio`。請在啟動它的地方停止它，然後結束並重新開啟應用程式以進行更新。",
+          "已連線到連接埠 {port} 上並非由此應用程式啟動的 Traccia Engine 伺服器，例如在終端機中執行的 `unsloth studio`。請在啟動它的地方停止它，然後結束並重新開啟應用程式以進行更新。",
         desktopManualInstall: "開啟發行頁面以安裝最新的 Linux 套件。",
         desktopCheckFailed: "無法檢查更新",
         desktopCheckFailedDescription: "請檢查您的網路連線，然後再試一次。",
         desktopCurrent: "桌面應用程式已是最新版本",
-        desktopCurrentDescription: "Unsloth 會繼續自動檢查更新。",
+        desktopCurrentDescription: "Traccia Engine 會繼續自動檢查更新。",
         checkForUpdates: "檢查更新",
         checkAgain: "再次檢查",
         retryCheck: "再試一次",
@@ -4185,7 +4185,7 @@ export const zhTW = {
         updateNow: "立即更新",
         openReleasePage: "開啟發行頁面",
         unknownInstall:
-          "無法偵測 Unsloth 的安裝方式。若是透過安裝程式或 PyPI 安裝，請使用上方的指令。",
+          "無法偵測 Traccia Engine 的安裝方式。若是透過安裝程式或 PyPI 安裝，請使用上方的指令。",
         localCheckout:
           "若是從本機 checkout 安裝，請從該 checkout 執行本機安裝程式：",
         docs: "安裝文件：",
@@ -4786,14 +4786,14 @@ export const zhTW = {
         embeddingLearningRateRange: "請輸入大於 0 且小於 1 的嵌入學習率。",
         decisionColumnsMissing:
           "決策模型需要 state、questions 和 gold（或 answers）欄。缺少：{columns}。",
-        decisionOwnerOnly: "只有 Unsloth 擁有者可以微調決策模型。",
+        decisionOwnerOnly: "只有 Traccia Engine 擁有者可以微調決策模型。",
         hfDatasetRequired: "請先選取 Hugging Face 資料集。",
         hfDatasetSplitRequired: "請先選取或輸入訓練分割。",
         localDatasetRequired: "請先選取本機資料集。",
         unsupportedDatasetSource: "不支援的資料集來源。",
       },
       startFailed: "無法開始訓練",
-      startUnconfirmed: "Unsloth 無法確認訓練是否已開始。正在背景檢查狀態。",
+      startUnconfirmed: "Traccia Engine 無法確認訓練是否已開始。正在背景檢查狀態。",
       stopFailed: "無法停止訓練",
       trainingStillActiveTitle: "訓練仍在進行中",
       stopBeforeConfig: "請先停止訓練，再返回設定。",
@@ -5071,7 +5071,7 @@ export const zhTW = {
     noMatch: "沒有符合「{query}」的技能",
     clearSearch: "清除搜尋",
     readOnlyClaude: "唯讀：位於 ~/.claude/skills。請在該處編輯檔案。",
-    readOnlyBundled: "唯讀：隨 Unsloth 內建。",
+    readOnlyBundled: "唯讀：隨 Traccia Engine 內建。",
     readOnlyLinked: "唯讀：此項目是連結。請在檔案的實際位置編輯。",
     characters: "{count} 個字元",
     unsaved: "未儲存的變更",
@@ -5085,7 +5085,7 @@ export const zhTW = {
     sectionClaude: "Claude 技能",
     sectionClaudeHint: "位於 ~/.claude/skills。在此為唯讀；請在該處編輯檔案。",
     sectionBundled: "內建",
-    sectionBundledHint: "隨 Unsloth 提供。唯讀。",
+    sectionBundledHint: "隨 Traccia Engine 提供。唯讀。",
     linked: "連結",
     discardTitle: "要捨棄變更嗎？",
     discardDescription: "{name} 未儲存的編輯內容將會遺失。",
@@ -5305,15 +5305,15 @@ export const zhTW = {
       model: "模型",
       modelLoaded: "目前載入的任何模型",
       modelOnDevice: "在此裝置上",
-      modelNote: "如果任務執行時尚未載入此模型，Unsloth 會先詢問。",
+      modelNote: "如果任務執行時尚未載入此模型，Traccia Engine 會先詢問。",
       modelNoteAllowed:
-        "只在您離開 Unsloth 時載入此模型，之後再換回原本的模型。",
+        "只在您離開 Traccia Engine 時載入此模型，之後再換回原本的模型。",
       modelEmpty: "在模型中心下載模型或新增連線，即可選擇其他模型。",
       modelMissing: "{model}（不在此裝置上）",
       modelIncompatible: "{model}（不支援文字輸出）",
       allowLoad: "我離開時自動切換",
       allowLoadHint:
-        "當此任務到期且您已 5 分鐘未使用 Unsloth 時，會直接載入此模型、執行任務，然後切換回原本的模型。如果當時您正在使用 Unsloth 或正在訓練，就會略過這次執行，不會更動您的模型。關閉時，Unsloth 會在載入前先詢問。",
+        "當此任務到期且您已 5 分鐘未使用 Traccia Engine 時，會直接載入此模型、執行任務，然後切換回原本的模型。如果當時您正在使用 Traccia Engine 或正在訓練，就會略過這次執行，不會更動您的模型。關閉時，Traccia Engine 會在載入前先詢問。",
       reasoning: "思考強度",
       reasoningDefault: "預設",
       reasoningOff: "關閉",
@@ -5330,11 +5330,11 @@ export const zhTW = {
       modelNotLoaded:
         "未載入此任務的模型。請在「聊天」中載入，然後再次執行任務。",
       modelLoadFailed: "無法載入此任務的模型。請確認模型仍已下載於模型中心。",
-      modelBusy: "您當時正在使用 Unsloth，因此已略過，未更動您的模型。",
+      modelBusy: "您當時正在使用 Traccia Engine，因此已略過，未更動您的模型。",
       connectionUnavailable: "此任務的連線遺失或已關閉。請在「連線」中檢查。",
       timeout: "模型回應時間過長。",
       cancelled: "執行在完成前已停止。",
-      interrupted: "Unsloth 在執行完成前已關閉。",
+      interrupted: "Traccia Engine 在執行完成前已關閉。",
       empty: "模型傳回空白的回答。",
       unknown: "執行失敗。",
       saveFailed: "無法儲存任務",
@@ -5346,7 +5346,7 @@ export const zhTW = {
       title: "要載入 {model} 嗎？",
       description:
         "「{title}」使用 {model} 執行，但該模型尚未載入。執行時會載入 {model} 直到完成，之後再換回原本的模型。",
-      always: "不再詢問。只在我離開 Unsloth 時切換。",
+      always: "不再詢問。只在我離開 Traccia Engine 時切換。",
       notNow: "暫時不要",
       load: "載入並執行",
     },
@@ -5357,7 +5357,7 @@ export const zhTW = {
       open: "開啟",
       view: "檢視",
     },
-    notificationBody: "排程任務已完成。開啟 Unsloth 即可閱讀回答。",
+    notificationBody: "排程任務已完成。開啟 Traccia Engine 即可閱讀回答。",
   },
   library: {
     tabs: {
@@ -5507,7 +5507,7 @@ export const zhTW = {
       audioTitle: "尚無音訊",
       audioDescription: "您在「音訊」頁面製作的語音、音樂和分軌會顯示在這裡。",
       modelsTitle: "尚無微調模型",
-      modelsDescription: "您在 Unsloth 中訓練或匯出的模型會顯示在這裡。",
+      modelsDescription: "您在 Traccia Engine 中訓練或匯出的模型會顯示在這裡。",
       createFolder: "建立資料夾",
       generateImage: "生成圖片",
       generateVideo: "生成影片",
@@ -5979,7 +5979,7 @@ export const zhTW = {
     bootstrapping: "驗證系統仍在初始化預設的管理員帳號。",
     signInToChange: "請先使用預設的登入資訊登入一次，以變更密碼。",
     alreadyUpdated: "密碼已更新。請使用登入畫面。",
-    busy: "Unsloth 忙碌中。請稍後再試。",
+    busy: "Traccia Engine 忙碌中。請稍後再試。",
     updateFailed: "密碼更新失敗。",
     loadFailed: "載入失敗。",
     failed: "驗證失敗。",
@@ -6060,7 +6060,7 @@ export const zhTW = {
   },
   desktopStartup: {
     checking: "正在檢查…",
-    installPrompt: "若要安裝 Unsloth，請按一下「開始使用」。",
+    installPrompt: "若要安裝 Traccia Engine，請按一下「開始使用」。",
     getStarted: "開始使用",
     chatOnly: "僅聊天：安裝較小，不含訓練功能",
     installLocation: "安裝位置：",
@@ -6078,7 +6078,7 @@ export const zhTW = {
       preparingDetail: "正在檢查這台電腦需要的項目。",
       downloading: "正在下載必要元件…",
       downloadingDetail: "正在建立您的本機環境。",
-      installing: "正在安裝 Unsloth…",
+      installing: "正在安裝 Traccia Engine…",
       installingDetail: "正在設定本機 AI 工具…",
       finishing: "正在完成設定…",
       finishingDetail: "一切即將就緒。",
@@ -6103,7 +6103,7 @@ export const zhTW = {
       upgradeFailed: "無法升級為完整安裝",
       updateFailed: "更新失敗",
     },
-    closing: "正在關閉 Unsloth Desktop…",
+    closing: "正在關閉 Traccia Engine…",
     closingDetail: "正在關閉後端。",
     diskFull: "磁碟空間不足",
     setupFailed: "設定時發生問題",
@@ -6114,7 +6114,7 @@ export const zhTW = {
       packages: "需要安裝下列系統套件：",
       allow: "允許",
     },
-    starting: "正在啟動 Unsloth…",
+    starting: "正在啟動 Traccia Engine…",
     loadingProjects: "正在載入專案…",
     loadingModels: "正在載入模型…",
     nearlyDone: "即將完成…",
@@ -6145,7 +6145,7 @@ export const zhTW = {
     banner: {
       dismiss: "關閉應用程式更新通知",
       failedTitle: "應用程式更新失敗",
-      newVersion: "Unsloth 新版本",
+      newVersion: "Traccia Engine 新版本",
       backendRecovered: "後端已復原。仍可取得診斷資訊。",
       linuxManual: "開啟 GitHub 發行頁面以安裝 Linux 套件",
       available: "有新的應用程式更新可用",
@@ -6201,8 +6201,8 @@ export const zhTW = {
     bundleTitle: "{count} 項執行環境更新",
     newBackend: "新的執行環境後端",
     newUpdate: "新的執行環境更新",
-    hideUpdate: "在重新開啟 Unsloth 前隱藏 {component} 更新",
-    hideUpdates: "在重新開啟 Unsloth 前隱藏 {components} 更新",
+    hideUpdate: "在重新開啟 Traccia Engine 前隱藏 {component} 更新",
+    hideUpdates: "在重新開啟 Traccia Engine 前隱藏 {components} 更新",
     whatsNew: "新功能",
     hideWhatsNew: "隱藏新功能",
     later: "稍後",
@@ -6266,7 +6266,7 @@ export const zhTW = {
     },
   },
   onboarding: {
-    dialogTitle: "設定 Unsloth",
+    dialogTitle: "設定 Traccia Engine",
     close: "關閉",
     back: "返回",
     continue: "繼續",
@@ -6274,7 +6274,7 @@ export const zhTW = {
     getStarted: "開始使用",
     progress: "第 {current} 步，共 {total} 步",
     welcome: {
-      title: "歡迎使用 Unsloth",
+      title: "歡迎使用 Traccia Engine",
       titleName: "歡迎，{name}",
       body: "在你自己的電腦上執行與訓練開放模型。",
     },
